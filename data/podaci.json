@@ -1,5 +1,5 @@
 {
- "generisano": "2026-11-28T15:17+00:00",
+ "generisano": "2026-11-29T06:48+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -81,6 +81,16 @@
   },
   {
    "datum": "2026-11-28",
+   "izvor": "RTV / Forbes",
+   "kategorija": "institucije",
+   "naslov": "Forbs: kako je Poštanska štedionica dovedena u probleme sa likvidnošću",
+   "red": 45,
+   "sazetak": "Prema saznanjima novinarke Forbsa Petrice Đaković, likvidnost najveće državne banke narušili su povlačenje novca Akcijskog fonda za predizbornu pomoć od 6.000 dinara, stambeni krediti za mlade, kreditiranje državnih preduzeća i infrastrukturnih projekata i povlačenje depozita javnih preduzeća. U rešavanje problema uključeni su NBS, Ministarstvo finansija i MMF.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kako-je-postanska-stedionica-dovedena-na-ivicu-problema-od-predizbornih-6.000-dinara-do-finansiranja-drzavnih-projekata_1762059.html",
+   "id": "v679"
+  },
+  {
+   "datum": "2026-11-28",
    "izvor": "Razglas / Beta",
    "kategorija": "izbori",
    "naslov": "Počinje prikupljanje potpisa za kandidaturu Radomira Saičića; podršku dala i Romska partija",
@@ -88,6 +98,36 @@
    "sazetak": "Grupa građana „Studenti ponovo pobeđuju” 29. novembra prikuplja overene potpise u Nišu, Leskovcu, Prokuplju i Vranju, a isto i u Novom Sadu. Kandidaturu Saičića podržala je i Romska partija.",
    "url": "https://razglas-news.com/2026/11/28/prikupljanje-potpisa-za-saicicevu-kandidaturu-sutra-u-cetiri-grada-na-jugu-srbije/",
    "id": "v675"
+  },
+  {
+   "datum": "2026-11-28",
+   "izvor": "N1 / KoSSev",
+   "kategorija": "institucije",
+   "naslov": "Gašić (Studentska lista): nema saradnje sa Srpskom listom, razgovori sa srpskom opozicijom na Kosovu",
+   "red": 40,
+   "sazetak": "Poslanik Studentske liste Jugoslav Gašić rekao je da nova vlast neće sarađivati sa Srpskom listom i da je Studentska lista održala sastanak sa predstavnicima srpske opozicije sa Kosova; ponovio je da lista neće priznati Kosovo i upozorio da bi gubitak srpskog zdravstva i prosvete pokrenuo iseljavanje. Srpska lista je odgovorila da se o njoj iznose laži.",
+   "url": "https://n1info.rs/vesti/gasic-nema-saradnje-sa-srpskom-listom-razgovaramo-sa-opozicijom/",
+   "id": "v677"
+  },
+  {
+   "datum": "2026-11-28",
+   "izvor": "Studenti",
+   "kategorija": "izbori",
+   "naslov": "Birači u inostranstvu moraju se ponovo prijaviti za predsedničke izbore, rok 5. decembar",
+   "red": 35,
+   "sazetak": "Studentski pokret podseća da prijava za glasanje u inostranstvu sa parlamentarnih izbora ne važi za predsedničke izbore 27. decembra; novi zahtev se podnosi preko diplomatsko-konzularnog predstavništva do 5. decembra u 23.59, a mesto glasanja važi i za eventualni drugi krug.",
+   "url": "https://studenti.org.rs/vesti/dijaspora_rs/",
+   "id": "v680"
+  },
+  {
+   "datum": "2026-11-28",
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Bratina na tribini ANS: hapšenje Dragana J. Vučićevića je „gušenje slobodne reči”; SNS traži skupštinsku raspravu",
+   "red": 30,
+   "sazetak": "Ministar informisanja u tehničkom mandatu Boris Bratina izjavio je na tribini „Novinar ne može biti politički zatvorenik” da hapšenje i pritvor od 30 dana uredniku Informera predstavljaju gušenje slobodne reči. Prema N1, SNS traži skupštinsku raspravu o „progonu novinara”, dok medijski stručnjaci ocenjuju da slučaj nema veze sa slobodom medija.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6094939/asocijacija-novinara-srbije-ans-vucicevic-tribina.html",
+   "id": "v678"
   },
   {
    "datum": "2026-11-27",
@@ -291,6 +331,16 @@
   },
   {
    "datum": "2026-11-27",
+   "izvor": "Transparentnost Srbija",
+   "kategorija": "korupcija",
+   "naslov": "Tehnička vlada preko budžetske rezerve rasporedila 3,43 mlrd dinara za transfere 74 lokalne samouprave",
+   "red": 30,
+   "sazetak": "Vlada je 16. novembra rešenjem objavljenim u Službenom glasniku 113/2026 preko tekuće budžetske rezerve rasporedila Ministarstvu finansija 3.432.100.000 dinara za transfere 74 jedinice lokalne samouprave, preusmerene sa eksproprijacije za kapitalne projekte i nove zgrade Prirodnjačkog muzeja. Transparentnost Srbija ocenjuje rizik kao povišen jer iznos višestruko prelazi 100 miliona dinara.",
+   "url": "https://tehnickavlada.rs/akt/31165",
+   "id": "v681"
+  },
+  {
+   "datum": "2026-11-27",
    "izvor": "N1",
    "kategorija": "mediji",
    "naslov": "Kragujevac: gradska skupština odbila predlog opozicije da se preispita finansiranje RTK",
@@ -298,6 +348,26 @@
    "sazetak": "Opozicioni odbornici navode da RTK od neuspele privatizacije 2017. dobija direktne subvencije grada, po njihovoj tvrdnji oko pola milijarde dinara za devet godina, i da je reemitovala program Informera. Odbornici SNS nisu komentarisali finansiranje.",
    "url": "https://n1info.rs/vesti/rtk-godinama-dobija-novac-iz-budzeta-reemituje-informer-i-ceka-privatizaciju-skupstina-odbila-preispitivanje-finansiranja/",
    "id": "v670"
+  },
+  {
+   "datum": "2026-11-27",
+   "izvor": "Transparentnost Srbija",
+   "kategorija": "korupcija",
+   "naslov": "Tehnička vlada preusmerila 1,32 mlrd dinara za pokrivanje gubitaka EMS i Elektrodistribucije",
+   "red": 25,
+   "sazetak": "Vlada je 16. novembra preko tekuće budžetske rezerve preusmerila 1.320.000.000 dinara unutar Ministarstva rudarstva i energetike za naknadu troškova električne energije za pokrivanje gubitaka u prenosnom sistemu Elektromreže Srbije i Elektrodistribucije Srbije (Službeni glasnik 113/2026). Transparentnost Srbija ocenjuje rizik kao povišen.",
+   "url": "https://tehnickavlada.rs/akt/31167",
+   "id": "v682"
+  },
+  {
+   "datum": "2026-11-27",
+   "izvor": "Transparentnost Srbija",
+   "kategorija": "korupcija",
+   "naslov": "EPS posle izbora raspisao nabavku goriva za proizvodnju uglja procenjenu na 1,65 mlrd dinara",
+   "red": 22,
+   "sazetak": "Elektroprivreda Srbije objavila je 25. novembra javni poziv za nabavku goriva za proizvodnju uglja procenjene vrednosti 1.653.055.432,97 dinara bez PDV-a, sa rokom za ponude do 30. decembra. Transparentnost Srbija ocenjuje rizik kao povišen jer je vrednost visoka, a poziv objavljen posle izbora.",
+   "url": "https://tehnickavlada.rs/akt/35992",
+   "id": "v683"
   },
   {
    "datum": "2026-11-26",
@@ -8743,9 +8813,9 @@
    "id": "o13"
   },
   {
-   "azurirano": "2026-11-02",
+   "azurirano": "2026-11-28",
    "datum": "2026-11-02",
-   "napomena": "2. nov: lista pozvala izvršitelje da odustanu od iseljenja u Zemunu i na Vračaru.",
+   "napomena": "28. nov: studentski pokret ponovo apelovao na izvršitelje da se uzdrže od prinudnih iseljenja iz jedinih domova (povod: najavljeno iseljenje porodice Peruničić na Novom Beogradu) i najavio sistem izvršenja zasnovan na humanosti i pravičnosti; izmena zakona još nije predložena.",
    "naslov": "Zaštita jedinog doma: izmena Zakona o izvršenju i obezbeđenju",
    "opis": "Studentska lista najavljuje izmenu Zakona o izvršenju i obezbeđenju radi zaštite jedinog doma domaćinstva, sudske kontrole i sprečavanja zloupotreba u postupcima izvršenja.",
    "status": "najavljeno",
