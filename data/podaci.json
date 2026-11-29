@@ -1,5 +1,5 @@
 {
- "generisano": "2026-11-29T06:48+00:00",
+ "generisano": "2026-11-29T15:13+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -39,6 +39,76 @@
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-11-29",
+   "izvor": "N1 / RTV",
+   "kategorija": "izbori",
+   "naslov": "Vučić: Glavni odbor SNS 3. decembra odlučuje o predsedničkim izborima; najavljeno raspuštanje četiri gradska odbora",
+   "red": 60,
+   "sazetak": "Aleksandar Vučić rekao je da će Glavni odbor SNS u četvrtak 3. decembra odlučiti da li stranka izlazi na predsedničke izbore sa svojim kandidatom, podržava nekog nezavisnog kandidata ili ne izlazi, i da se on zalaže za treću opciju. Najavio je i osnivanje političkog saveta i raspuštanje gradskih odbora u Beogradu, Novom Sadu, Nišu i Kragujevcu posle skupštine SNS 13. decembra, kao i predlog zaključka poslaničke grupe „Srbija pobeđuje” o „zaštiti slobode medija”.",
+   "url": "https://n1info.rs/vesti/vucic-kaze-da-je-za-ignorisanje-predsendickih-izbora-ali-da-je-raspolozenje-u-stranci-drugacije/",
+   "id": "v684"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "Studenti / N1",
+   "kategorija": "izbori",
+   "naslov": "Širom Srbije prikupljeni potpisi podrške kandidaturi Radomira Saičića",
+   "red": 58,
+   "sazetak": "Grupa građana „Studenti ponovo pobeđuju!” prikupljala je 29. novembra na lokacijama širom Srbije potpise podrške kandidaturi akademika Radomira Saičića za predsednika Republike; potpise su dali i poslanici Studentske liste. Saičić je posetio punkt u beogradskom naselju Braća Jerković i rekao da je dirnut brojem građana.",
+   "url": "https://studenti.org.rs/vesti/rs_potpis/",
+   "id": "v686"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "N1 / Razglas",
+   "kategorija": "bezbednost",
+   "naslov": "Vučić optužio Studentsku listu za seriju požara i bacanja bombi; tužilaštva već vode istrage o pojedinim napadima",
+   "red": 55,
+   "sazetak": "Vučić je na konferenciji za medije optužio pristalice Studentske liste za paljenje automobila i bacanje bombi u poslednjih mesec dana i tvrdio da policija i tužilaštvo ćute; N1 navodi da je za požar u objektu Tehnomanije već saopšteno hapšenje osumnjičenih. Viša javna tužilaštva u Beogradu i Novom Sadu saopštila su 27. i 28. novembra da su protiv osumnjičenih za bacanje bombi i paljenje vozila pokrenute istrage i predložen, odnosno određen pritvor, bez navoda o političkoj pripadnosti.",
+   "url": "https://n1info.rs/vesti/vucic-optuzio-studentsku-listu-za-seriju-pozara-i-bombi/",
+   "id": "v685"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "N1 / FoNet",
+   "kategorija": "izbori",
+   "naslov": "Nemanja Šarović najavio kandidaturu za predsednika; Zorana Mihajlović razmišlja o kandidaturi",
+   "red": 45,
+   "sazetak": "Lider pokreta „Ljubav, vera, nada” Nemanja Šarović najavio je da će biti kandidat na predsedničkim izborima 27. decembra. Bivša ministarka Zorana Mihajlović rekla je za FoNet da razmišlja o kandidaturi i da je Vučića pitala za eventualnu podršku, a odluku će saopštiti naknadno.",
+   "url": "https://n1info.rs/vesti/nemanja-sarovic-ulazi-u-trku-za-predsednika-srbije-smatram-da-sam-najkvalifikovaniji-kandidat/",
+   "id": "v687"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "Danas / N1",
+   "kategorija": "korupcija",
+   "naslov": "Srušen bioskop Muzeja kinoteke u Kosovskoj ulici zbog rekonstrukcije hotela „Union” u vlasništvu firme braće Macura",
+   "red": 42,
+   "sazetak": "Bioskop Muzeja Jugoslovenske kinoteke u Kosovskoj ulici srušen je u okviru rekonstrukcije hotela „Union”, što je za Danas potvrdio v.d. direktora Kinoteke Aleksandar Erdeljanović. Hotel je od 2025. u vlasništvu firme Procoopac Alta grupe, čiji je direktor uhapšeni Dubravko Macura; radovi su obustavljeni posle izbora.",
+   "url": "https://n1info.rs/vesti/srusen-bioskop-muzeja-kinoteke-u-kosovskoj-ulici-zbog-rekonstrukcije-hotela-brace-macura/",
+   "id": "v689"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "N1 / Razglas",
+   "kategorija": "izbori",
+   "naslov": "RIK utvrdio finansijski plan za predsedničke izbore od 1,76 milijardi dinara",
+   "red": 40,
+   "sazetak": "Republička izborna komisija utvrdila je finansijski plan za sprovođenje predsedničkih izbora 27. decembra ukupne vrednosti 1,76 milijardi dinara. Zbog kratkih rokova izborni materijal nabavljaće se u pregovaračkim postupcima umesto u redovnim javnim nabavkama.",
+   "url": "https://n1info.rs/vesti/rik-utvrdio-finansijski-plan-za-predsednicke-izbore-i-najavio-postupke-za-nabavku-materijala/",
+   "id": "v688"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "Nova / Razglas",
+   "kategorija": "institucije",
+   "naslov": "Radnici TENT-a: havarija zbog koje je Obrenovac bez grejanja izazvana isporukom „blata umesto uglja”",
+   "red": 35,
+   "sazetak": "Zaposleni u TE „Nikola Tesla” tvrde za Nova.rs da je do ispada blokova i prekida grejanja u velikom delu Obrenovca došlo i zato što je umesto uglja isporučeno blato, i upozoravaju na godine neulaganja i nameštenih tendera. EPS do objavljivanja teksta nije odgovorio; reč je o navodima radnika.",
+   "url": "https://razglas-news.com/2026/11/29/radnici-tent-a-o-havariji-zbog-koje-je-obrenovac-ostao-bez-grejanja-umesto-uglja-stiglo-nam-je-blato/",
+   "id": "v690"
+  },
   {
    "datum": "2026-11-28",
    "izvor": "N1",
