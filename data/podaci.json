@@ -1,5 +1,5 @@
 {
- "generisano": "2026-11-30T07:01+00:00",
+ "generisano": "2026-11-30T15:13+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -39,6 +39,126 @@
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-11-30",
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović podneo disciplinsku prijavu protiv vrhovne javne tužiteljke Zagorke Dolovac",
+   "red": 60,
+   "sazetak": "Glavni javni tužilac VJT u Beogradu Nenad Stefanović podneo je disciplinskom tužiocu Visokog saveta tužilaštva prijavu protiv Zagorke Dolovac, navodeći da je Opštim obaveznim uputstvom od 27. oktobra 2026. zloupotrebila hijerarhijska ovlašćenja. Prema saopštenju VJT, to uputstvo poslužilo je kao osnov za izveštaj Komisije i za dva obavezna uputstva izdata TOK-u 27. novembra.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1516/",
+   "id": "v697"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1 / Insajder",
+   "kategorija": "korupcija",
+   "naslov": "Treće OJT ispituje radove i dozvole za Nacionalni stadion u Surčinu",
+   "red": 58,
+   "sazetak": "Treće osnovno javno tužilaštvo u Beogradu potvrdilo je Insajderu da prikuplja dokumentaciju i da će odrediti veštačenje vrste i obima izvedenih radova na Nacionalnom stadionu i njihove usklađenosti sa dozvolama. Predistražni postupak vodi se po krivičnoj prijavi RERI protiv ministra finansija Siniše Malog.",
+   "url": "https://n1info.rs/vesti/tuzilastvo-ispituje-radove-i-dozvole-za-izgradnju-nacionalnog-stadiona-u-surcinu/",
+   "id": "v702"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTS / Studenti",
+   "kategorija": "institucije",
+   "naslov": "Administrativni odbor usvojio ostavke četiri poslanika, među njima akademika Slobodana Vukosavića; Dejan Pavlović šef kabineta predsednika Skupštine",
+   "red": 55,
+   "sazetak": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja usvojio je ostavke Dejana Bodiroge i Slobodana Vukosavića (Studentska lista), Marka Koraća (SNS lista) i Dženana Palamara (SDP) i predložiće Skupštini da konstatuje prestanak mandata. Vukosavić je naveo da će zajedničkim ciljevima više doprineti izvan Skupštine. Odbor je podržao i postavljenje Dejana Pavlovića za šefa kabineta predsednika Skupštine.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6095735/administrativni-odbor-usvojio-ostavke-cetiri-poslanika-pavlovic-novi-sef-kabineta-predsednika-parlamenta.html",
+   "id": "v698"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Sanja Savčić i Aleksandra Ilić (Studentska lista) izabrane za predsednice odbora za ustavna pitanja i za pravosuđe",
+   "red": 54,
+   "sazetak": "Savčić vodi Odbor za ustavna pitanja i zakonodavstvo (zamenik Mirza Ramusović), a Ilić Odbor za pravosuđe, državnu upravu i lokalnu samoupravu (zamenik Feđa Dimović). Poslanička grupa SNS ne učestvuje u radu odbora.",
+   "url": "https://www.rtv.rs/sr_lat/politika/izabrana-rukovodstva-skupstinskih-odbora-savcic-za-ustavna-pitanja-ilic-za-pravosudje_1762451.html",
+   "id": "v699"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTS",
+   "kategorija": "korupcija",
+   "naslov": "Aleksić (NPS): porodice Veselinovića i Radoičića posle izbora prebacile milione evra iz Poštanske štedionice u Alta banku",
+   "red": 52,
+   "sazetak": "Lider NPS Miroslav Aleksić tvrdi da su članovi porodica Zvonka Veselinovića i Milana Radoičića neposredno posle izbora prebacivali i podizali milione evra preko Alta banke i najavio da će obavestiti tužilaštvo. Reč je o navodima koje nadležni organi još nisu potvrdili.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6095978/aleksic-ispitati-transfere-miliona-evra-porodica-veselinovica-i-radoicica-iz-postanske-stedionice-u-alta-banku.html",
+   "id": "v701"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTS",
+   "kategorija": "program",
+   "naslov": "Studentski pokret: Vlada u tehničkom mandatu da izmiri obaveze za 2026. i ne preuzima obaveze za 2027.",
+   "red": 50,
+   "sazetak": "Studenti u blokadi pozvali su tehničku Vladu da postupa u skladu sa Zakonom o budžetskom sistemu i upozorili da nezakonito preuzimanje budžetskih obaveza može povlačiti krivičnu odgovornost. Kao goruća pitanja naveli su regres za sertifikovano seme poljoprivrednicima i zarade u javnom sektoru.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6095917/studenti-blokada-pokret-vlada-srije-saopstenje.html",
+   "id": "v700"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "„Marš sa Drine” podneo krivičnu prijavu TOK-u protiv Aleksandra Antića zbog projekta Jadar",
+   "red": 48,
+   "sazetak": "Inicijativa sumnjiči bivšeg ministra rudarstva i energetike, sada direktora „Koridora Srbije”, da je zloupotrebom položaja omogućio kompaniji Rio Sava Exploration da zadrži istražni prostor u dolini Jadra duže od zakonom dozvoljenih osam godina.",
+   "url": "https://n1info.rs/vesti/inicijativa-mars-sa-drine-podnela-krivicnu-prijavu-protiv-aleksandra-antica-zbog-projekta-jadar/",
+   "id": "v703"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "Razglas / FoNet",
+   "kategorija": "hapsenje",
+   "naslov": "Viši sud produžio pritvor do 30 dana Marku Kričku i Bošku Sekuloviću",
+   "red": 46,
+   "sazetak": "Pritvor načelniku UKP i načelniku Službe za suzbijanje kriminala, osumnjičenima u slučaju „Senjak”, produžen je zbog opasnosti od uticaja na svedoka i ponavljanja dela, potvrdila je portparolka Višeg suda u Beogradu.",
+   "url": "https://razglas-news.com/2026/11/30/produzen-pritvor-kricku-i-sekulovicu/",
+   "id": "v706"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "REM na vanrednoj sednici pokrenuo ispitni postupak protiv televizije Informer",
+   "red": 45,
+   "sazetak": "Predsednik Saveta REM Stevica Smederevac rekao je da je postupak pokrenut zbog ponašanja Informera posle ranije izrečenih mera; izveštaj će biti razmatran na jednoj od narednih redovnih sednica.",
+   "url": "https://n1info.rs/vesti/smederevac-rem-na-vanrednoj-sednici-pokrenuo-ispitni-postupak-protiv-televizije-informer/",
+   "id": "v704"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Kreni-promeni podnosi REM-u inicijativu za oduzimanje nacionalne frekvencije TV Pink",
+   "red": 40,
+   "sazetak": "Lider pokreta Savo Manojlović tvrdi da je TV Pink prekršila zakon i uslove pod kojima je dobila dozvolu za nacionalno pokrivanje.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6095407/kreni-promeni-savo-manojlovic-televizija-pink.html",
+   "id": "v705"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Jugoslovenska kinoteka: sala u Kosovskoj 11 nije srušena, već se renovira",
+   "red": 25,
+   "sazetak": "Kinoteka je reagovala na tekst Danasa o rušenju bioskopa zbog rekonstrukcije hotela braće Macura i navela da se izvode radovi tekućeg održavanja.",
+   "url": "https://n1info.rs/vesti/jugoslovenska-kinoteka-sala-u-kosovskoj-11-nije-srusena-vec-je-u-fazi-renoviranja/",
+   "id": "v707"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Novi DSS neće učestvovati na predsedničkim izborima",
+   "red": 22,
+   "sazetak": "Potpredsednik NDSS Predrag Marsenić rekao je da će se koalicija okupljena oko te stranke posvetiti lokalnim izborima.",
+   "url": "https://n1info.rs/vesti/novi-dss-nece-ucestvovati-na-predsednickim-izborima/",
+   "id": "v708"
+  },
   {
    "datum": "2026-11-29",
    "izvor": "N1 / RTV",
@@ -8324,10 +8444,11 @@
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1477/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1478/",
     "https://www.rts.rs/lat/vesti/politika/6075610/mup-doneta-resenja-o-privremenom-udaljenju-sa-rada-kricka-i-sekulovica-.html",
-    "https://n1info.rs/vesti/visi-sud-u-beogradu-usvojio-zalbu-vjt-a-u-slucaju-marka-kricka-i-sekulovica/"
+    "https://n1info.rs/vesti/visi-sud-u-beogradu-usvojio-zalbu-vjt-a-u-slucaju-marka-kricka-i-sekulovica/",
+    "https://razglas-news.com/2026/11/30/produzen-pritvor-kricku-i-sekulovicu/"
    ],
    "naslov": "VJT: uhapšeni načelnik UKP Marko Kričak i Boško Sekulović zbog slučaja „Senjak”",
-   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela.",
+   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela. 30. nov: Viši sud produžio pritvor obojici za još do 30 dana.",
    "osobe": "Marko Kričak (načelnik UKP) · Boško Sekulović (načelnik Službe za suzbijanje kriminala) · Nenad Stefanović · VJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
@@ -9267,6 +9388,30 @@
    "uloga": "Predsednik Odbora za administrativno-budžetska i mandatno-imunitetska pitanja",
    "url": "https://www.rts.rs/lat/vesti/politika/6092773/skupstina-administrativni-odbor-stanko-fustar-predsednik-2026.html",
    "id": "f20"
+  },
+  {
+   "ime": "Sanja Savčić",
+   "lista": "Studentska lista",
+   "napomena": "Zamenik predsednice je Mirza Ramusović (Studentska lista).",
+   "od": "2026-11-30",
+   "organ": "skupstina",
+   "red": 40,
+   "status": "izabran",
+   "uloga": "Predsednica Odbora za ustavna pitanja i zakonodavstvo",
+   "url": "https://www.rtv.rs/sr_lat/politika/izabrana-rukovodstva-skupstinskih-odbora-savcic-za-ustavna-pitanja-ilic-za-pravosudje_1762451.html",
+   "id": "f21"
+  },
+  {
+   "ime": "Aleksandra Ilić",
+   "lista": "Studentska lista",
+   "napomena": "Zamenik predsednice je Feđa Dimović (Studentska lista).",
+   "od": "2026-11-30",
+   "organ": "skupstina",
+   "red": 40,
+   "status": "izabran",
+   "uloga": "Predsednica Odbora za pravosuđe, državnu upravu i lokalnu samoupravu",
+   "url": "https://n1info.rs/vesti/aleksandra-ilic-izabrana-za-predsednicu-skupstinskog-odbora-za-pravosudje/",
+   "id": "f22"
   },
   {
    "do": "2026-11-17",
