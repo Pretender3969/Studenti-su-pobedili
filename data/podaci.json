@@ -1,5 +1,5 @@
 {
- "generisano": "2026-11-29T15:13+00:00",
+ "generisano": "2026-11-30T07:01+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -51,6 +51,16 @@
   },
   {
    "datum": "2026-11-29",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Bakić: želeo bih da preuzmem MUP; svi zaposleni u BIA da budu provereni posebnim zakonom",
+   "red": 60,
+   "sazetak": "Šef poslaničke grupe Studentske liste Jovo Bakić rekao je u „Utisku nedelje” da bi želeo da preuzme Ministarstvo unutrašnjih poslova i da MUP, BIA, VBA i VOA moraju biti temeljno reformisani; za BIA je pomenuo leks specijalis o privremenom zaposlenju i proveru svih pripadnika. O mogućem hapšenju Aleksandra Vučića rekao je da „u ovom trenutku ne veruje”, ali da je kasnije „vrlo verovatno”, uz napomenu da o krivičnim prijavama mora da odluči nezavisno pravosuđe.",
+   "url": "https://www.rtv.rs/sr_lat/politika/jovo-bakic-hapsenje-vucica-vrlo-verovatno-u-nekom-sledecem-trenutku_1762289.html",
+   "id": "v691"
+  },
+  {
+   "datum": "2026-11-29",
    "izvor": "Studenti / N1",
    "kategorija": "izbori",
    "naslov": "Širom Srbije prikupljeni potpisi podrške kandidaturi Radomira Saičića",
@@ -81,6 +91,16 @@
   },
   {
    "datum": "2026-11-29",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Zvezdanović (bivši inspektor BIA): Agencija je pisala transparente protiv Vučićeve dece da bi ih pripisala protestima",
+   "red": 45,
+   "sazetak": "Bivši inspektor BIA Milan Zvezdanović tvrdi da su svi resursi Agencije bili usmereni na studente i kritičare vlasti i da je BIA i „kreirala događaje”, među njima transparente sa uvredama protiv Vučićeve dece koje su potom prenosili provladini mediji. Reč je o njegovim navodima, koje nadležni nisu potvrdili.",
+   "url": "https://n1info.rs/vesti/zvezdanovic-bia-pisala-transparente-protiv-vuciceve-dece/",
+   "id": "v692"
+  },
+  {
+   "datum": "2026-11-29",
    "izvor": "Danas / N1",
    "kategorija": "korupcija",
    "naslov": "Srušen bioskop Muzeja kinoteke u Kosovskoj ulici zbog rekonstrukcije hotela „Union” u vlasništvu firme braće Macura",
@@ -101,6 +121,36 @@
   },
   {
    "datum": "2026-11-29",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Brnabić: SNS predaje Skupštini predlog zaključka o slobodi medija posle pritvora Draganu J. Vučićeviću",
+   "red": 40,
+   "sazetak": "Poslanica SNS liste Ana Brnabić najavila je da će predsedniku Skupštine biti predat predlog zaključka o zaštiti slobode medija i sprečavanju progona novinara. Pritvor vlasniku Informera Draganu J. Vučićeviću nazvala je političkim progonom.",
+   "url": "https://n1info.rs/vesti/brnabic-skupstini-sutra-predajemo-predlog-zakljucka-o-slobodi-medija/",
+   "id": "v693"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "RTS",
+   "kategorija": "program",
+   "naslov": "Komora javnih izvršitelja posle apela studenata: dužnici mogu da traže od suda izuzeće jedinog doma",
+   "red": 40,
+   "sazetak": "Posle apela Studentskog pokreta da se obustave prinudna iseljenja iz jedinih domova, Komora javnih izvršitelja pozvala je građane da koriste postojeća pravna sredstva i zatraže od suda da njihova jedina nepokretnost bude izuzeta od izvršenja.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6095186/javni-izvrsitelji-duznici-mogu-da-traze-od-suda-da-njihov-jedini-dom-bude-izuzet-od-izvrsenja.html",
+   "id": "v694"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "RTS",
+   "kategorija": "bezbednost",
+   "naslov": "„Bajkeri uz studente” čekaju istragu o napadu u Ovči na dan izbora; predmet vraćen policiji na dopunu",
+   "red": 38,
+   "sazetak": "Članovi studentskih mobilnih timova napadnuti su na dan izbora kod Ovče, trojica su teško povređena. Prvo OJT u Beogradu vratilo je predmet policiji radi dodatnih obaveštenja i uporednog veštačenja snimaka; za slične napade u Nišu i Rumi osumnjičeni su već u pritvoru.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6095225/bajkeri-uz-studente-cekaju-rezultate-istrage-o-napadu-u-ovci-predmet-vracen-policiji-na-dopunu.html",
+   "id": "v696"
+  },
+  {
+   "datum": "2026-11-29",
    "izvor": "Nova / Razglas",
    "kategorija": "institucije",
    "naslov": "Radnici TENT-a: havarija zbog koje je Obrenovac bez grejanja izazvana isporukom „blata umesto uglja”",
@@ -108,6 +158,16 @@
    "sazetak": "Zaposleni u TE „Nikola Tesla” tvrde za Nova.rs da je do ispada blokova i prekida grejanja u velikom delu Obrenovca došlo i zato što je umesto uglja isporučeno blato, i upozoravaju na godine neulaganja i nameštenih tendera. EPS do objavljivanja teksta nije odgovorio; reč je o navodima radnika.",
    "url": "https://razglas-news.com/2026/11/29/radnici-tent-a-o-havariji-zbog-koje-je-obrenovac-ostao-bez-grejanja-umesto-uglja-stiglo-nam-je-blato/",
    "id": "v690"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Tužilac Surla: na sastanku u BIA tokom izbora za VST bio i ministar pravde Vujić; UST odbacuje njegove tvrdnje",
+   "red": 35,
+   "sazetak": "Javni tužilac VJT u Kruševcu Miodrag Surla tvrdi da je među organizatorima sastanka u BIA na koji su pozivani tužioci tokom izbora za Visoki savet tužilaštva bio i ministar pravde Nenad Vujić, i da je cilj bio razrešenje vrhovne javne tužiteljke Zagorke Dolovac. Udruženje sudija i tužilaca (UST) navodi da Surla iznosi neistine.",
+   "url": "https://n1info.rs/vesti/surla-o-pozivanju-tuzilaca-u-bia-tokom-izbora-za-vst-plan-bio-da-stefanovicev-ust-dobije-vecinu-i-razresi-dolovac-nije-im-uspelo/",
+   "id": "v695"
   },
   {
    "datum": "2026-11-28",
@@ -8883,9 +8943,9 @@
    "id": "o13"
   },
   {
-   "azurirano": "2026-11-28",
+   "azurirano": "2026-11-30",
    "datum": "2026-11-02",
-   "napomena": "28. nov: studentski pokret ponovo apelovao na izvršitelje da se uzdrže od prinudnih iseljenja iz jedinih domova (povod: najavljeno iseljenje porodice Peruničić na Novom Beogradu) i najavio sistem izvršenja zasnovan na humanosti i pravičnosti; izmena zakona još nije predložena.",
+   "napomena": "28. nov: studentski pokret ponovo apelovao na izvršitelje da se uzdrže od prinudnih iseljenja iz jedinih domova (povod: najavljeno iseljenje porodice Peruničić na Novom Beogradu). 29. nov: Komora javnih izvršitelja odgovorila da dužnici već mogu da traže od suda izuzeće jedinog doma. Izmena zakona još nije predložena.",
    "naslov": "Zaštita jedinog doma: izmena Zakona o izvršenju i obezbeđenju",
    "opis": "Studentska lista najavljuje izmenu Zakona o izvršenju i obezbeđenju radi zaštite jedinog doma domaćinstva, sudske kontrole i sprečavanja zloupotreba u postupcima izvršenja.",
    "status": "najavljeno",
