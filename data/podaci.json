@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-01T06:46+00:00",
+ "generisano": "2026-12-01T16:28+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -41,6 +41,16 @@
  "vesti": [
   {
    "datum": "2026-12-01",
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović podneo TOK-u krivičnu prijavu protiv vrhovne javne tužiteljke Zagorke Dolovac",
+   "red": 75,
+   "sazetak": "Glavni javni tužilac VJT u Beogradu Nenad Stefanović podneo je Tužilaštvu za organizovani kriminal krivičnu prijavu protiv Zagorke Dolovac zbog sumnje na zloupotrebu službenog položaja u periodu od 27. oktobra do 27. novembra 2026, između ostalog izdavanjem opšteg obaveznog uputstva i odluke o formiranju nadzorne komisije. TOK se o prijavi još nije oglasio.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1519/",
+   "id": "v715"
+  },
+  {
+   "datum": "2026-12-01",
    "izvor": "Studenti",
    "kategorija": "izbori",
    "naslov": "Prikupljeno 62.186 potpisa za kandidaturu Radomira Saičića; predaja RIK-u 1. decembra",
@@ -48,6 +58,96 @@
    "sazetak": "Studentski pokret saopštio je da je u nedelju prikupljeno 62.186 potpisa podrške kandidaturi akademika Radomira N. Saičića, od toga 45.759 van Beograda. Potpisi se 1. decembra predaju Republičkoj izbornoj komisiji posle okupljanja u Pionirskom parku u 17.15.",
    "url": "https://studenti.org.rs/vesti/ponovo_pobednik/",
    "id": "v709"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "KRIK / N1",
+   "kategorija": "korupcija",
+   "naslov": "KRIK: troškovi rekonstrukcije državne vile na Dedinju za Anu Brnabić označeni kao „strogo poverljivo”",
+   "red": 65,
+   "sazetak": "Vlada koju je vodila Ana Brnabić proglasila je strogo poverljivim zaključak o troškovima, vrednosti radova i izvođačima rekonstrukcije vile u Bulevaru kneza Aleksandra Karađorđevića 75. Uprava za zajedničke poslove potvrdila je KRIK-u tajnost i navela da je samo održavanje od 2020. do 1. aprila koštalo oko 44 miliona dinara; ukupan trošak rekonstrukcije nije objavljen.",
+   "url": "https://n1info.rs/vesti/tajni-troskovi-rekonstrukcije-vile-ane-brnabic-oznaceni-kao-strogo-poverljivo/",
+   "id": "v716"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "REM pokrenuo ispitni postupak protiv TV Pink",
+   "red": 60,
+   "sazetak": "Savet REM-a je na 10. redovnoj sednici, na osnovu dva od tri izveštaja službe, odlučio da pokrene ispitni postupak protiv TV Pink zbog emisije „Državnik”, preuzete sa TV Informer.",
+   "url": "https://n1info.rs/vesti/rem-po-dva-od-tri-izvestaja-sluzbe-odlucio-da-pokrene-ispitni-postupak-protiv-tv-pink/",
+   "id": "v717"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "RTV / Tanjug",
+   "kategorija": "korupcija",
+   "naslov": "Aleksić (NPS) predao TOK-u krivičnu prijavu zbog prebacivanja 12,7 miliona evra u Alta banku",
+   "red": 58,
+   "sazetak": "Miroslav Aleksić predao je Tužilaštvu za organizovani kriminal krivičnu prijavu protiv više lica i izvode računa o transferu 12,7 miliona evra sa računa Zvonka Veselinovića i Milana Radoičića u Poštanskoj štedionici, preko računa članova porodica, u Alta banku u roku od tri dana posle izbora. Navodi nisu potvrđeni od nadležnih organa.",
+   "url": "https://www.rtv.rs/sr_lat/politika/aleksic-predao-tuzilastvu-krivicnu-prijavu-zbog-prebacivanja-12-7-miliona-evra-u-alta-banku_1762742.html",
+   "id": "v718"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "RTV / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Poslanička grupa „Srbija pobeđuje” predala predlog za razrešenje potpredsednice Skupštine Sare Valentik",
+   "red": 55,
+   "sazetak": "Milenko Jovanov rekao je da je SNS predao predlog za razrešenje Sare Valentik (Studentska lista) zbog njene izjave da SNS „nema pravo govora” i da ima poslanike i potpredsednike, za koju se ona kasnije izvinila. O predlogu odlučuje Skupština.",
+   "url": "https://www.rtv.rs/sr_lat/politika/poslanicka-grupa-srbija-pobedjuje-predala-predlog-za-razresenje-sare-valentik_1762717.html",
+   "id": "v719"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1 / Beta",
+   "kategorija": "institucije",
+   "naslov": "Vučić tvrdi da će biti saslušan zbog izjava u rubrici „Hit tvit”",
+   "red": 54,
+   "sazetak": "Šef poslaničke grupe „Srbija pobeđuje” Aleksandar Vučić naveo je na Instagramu da je čuo da postoji nalog da bude saslušan zbog reči izgovorenih u emisiji „Hit tvit”, bez navođenja ko je izdao nalog i gde. Nijedan nadležni organ to nije potvrdio.",
+   "url": "https://n1info.rs/vesti/vucic-tvrdi-da-ce-biti-saslusan-ne-zna-se-ni-gde-ni-zbog-cega-tacno/",
+   "id": "v720"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "MUP potvrdio incident u bazi SAJ i najavio mere",
+   "red": 50,
+   "sazetak": "MUP je potvrdio da se u ponedeljak u prostorijama SAJ dogodio incident između zaposlenih i da su obavešteni Direkcija policije i Sektor unutrašnje kontrole. Prema neimenovanim izvorima N1, savetnica komandanta napala je zamenika komandanta posle njegovog pokušaja da zaustavi peticiju za puštanje uhapšenog Igora Žmirića; to MUP nije potvrdio.",
+   "url": "https://n1info.rs/vesti/mup-potvrdio-incident-u-saj-najavio-mere/",
+   "id": "v721"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1 / Južne vesti",
+   "kategorija": "izbori",
+   "naslov": "Prokuplje: gradska vlast nije obezbedila overitelje za potpise podrške Saičiću",
+   "red": 45,
+   "sazetak": "Prema Južnim vestima, gradska uprava Prokuplja 29. novembra nije obezbedila overitelje za prikupljanje potpisa za kandidaturu Radomira Saičića; organizatori su uz sopstvene overitelje prikupili skoro 900 potpisa. Zvanična izjava grada nije objavljena.",
+   "url": "https://n1info.rs/vesti/juzne-vesti-vlast-u-prokuplju-uskratila-overitelje-za-potpise-podrske-saicicu/",
+   "id": "v722"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1 / Euronews",
+   "kategorija": "izbori",
+   "naslov": "Zorana Mihajlović potvrdila kandidaturu za predsednicu Srbije",
+   "red": 44,
+   "sazetak": "Bivša potpredsednica Vlade Zorana Mihajlović potvrdila je da će se kandidovati na predsedničkim izborima 27. decembra kao nezavisna kandidatkinja.",
+   "url": "https://n1info.rs/vesti/zorana-mihajlovic-potvrdila-da-ce-se-kandidovati-za-predsednicu-srbije-zelim-da-budem-bedem-jednoumlju/",
+   "id": "v723"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "Prvo OJT / N1",
+   "kategorija": "institucije",
+   "naslov": "Prvo OJT formiralo predmet zbog pucanja zidova u GAK „Višegradska”",
+   "red": 40,
+   "sazetak": "Prvo osnovno javno tužilaštvo u Beogradu formiralo je predmet povodom navoda o pucanju zidova na Klinici za ginekologiju i akušerstvo UKCS i naložilo policiji da utvrdi da li se izvode radovi, da li postoje dozvole i da li je građevinska inspekcija vršila nadzor.",
+   "url": "https://n1info.rs/vesti/puvanje-zidova-u-visegradskoj-tuzilastvo-formiralo-predmet/",
+   "id": "v724"
   },
   {
    "datum": "2026-11-30",
@@ -7211,6 +7311,21 @@
    "id": "h66"
   },
   {
+   "datum": "2026-12-01",
+   "iznos": "≈ 12,7 mil. €",
+   "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/aleksic-predao-tuzilastvu-krivicnu-prijavu-zbog-prebacivanja-12-7-miliona-evra-u-alta-banku_1762742.html",
+    "https://www.rts.rs/lat/vesti/politika/6095978/aleksic-ispitati-transfere-miliona-evra-porodica-veselinovica-i-radoicica-iz-postanske-stedionice-u-alta-banku.html"
+   ],
+   "naslov": "Krivična prijava TOK-u zbog prebacivanja 12,7 miliona evra porodica Veselinovića i Radoičića u Alta banku",
+   "opis": "Lider NPS Miroslav Aleksić predao je TOK-u krivičnu prijavu protiv više lica i dokaze o transferu 12,7 miliona evra sa računa Zvonka Veselinovića i Milana Radoičića u Poštanskoj štedionici, preko računa članova porodica, u Alta banku u roku od tri dana posle izbora. Tužilaštvo se o prijavi nije oglasilo.",
+   "osobe": "Miroslav Aleksić · Zvonko Veselinović · Milan Radoičić · Poštanska štedionica · Alta banka",
+   "red": 60,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h122"
+  },
+  {
    "datum": "2026-11-27",
    "izvori": [
     "https://studenti.org.rs/vesti/nas_predsednik/",
@@ -8845,10 +8960,11 @@
    "izvori": [
     "https://www.krik.rs/zagorka-dolovac-nalozila-kontrolu-svih-tuzilastava-prve-provere-u-visem-tuzilastvu-u-beogradu/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1470/",
-    "https://vreme.com/vesti/komisija-preuzela-34-predmeta-vise-javno-tuzilastvo-u-beogradu/"
+    "https://vreme.com/vesti/komisija-preuzela-34-predmeta-vise-javno-tuzilastvo-u-beogradu/",
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1519/"
    ],
    "naslov": "Komisija Vrhovnog javnog tužilaštva kontroliše rad svih tužilaštava",
-   "opis": "Zagorka Dolovac formirala je 27. oktobra komisiju i obaveznim uputstvom naložila svim tužilaštvima da joj omoguće uvid u predmete. Prve provere počele su u Višem tužilaštvu u Beogradu, koje je nadzor nazvalo napadom na tužilaštvo. 6. nov: prema izvoru Danasa, Komisija je od VJT u Beogradu preuzela 34 predmeta, među njima „Rektorat”, „Zvučni top”, „Pomilovanja”, „Vista Rica” i „FDU napad na studente”, a izveštaj o prvoj grupi mogao bi da bude predstavljen 9. novembra. Taj podatak nije zvanično potvrđen.",
+   "opis": "Zagorka Dolovac formirala je 27. oktobra komisiju i obaveznim uputstvom naložila svim tužilaštvima da joj omoguće uvid u predmete. Prve provere počele su u Višem tužilaštvu u Beogradu, koje je nadzor nazvalo napadom na tužilaštvo. 6. nov: prema izvoru Danasa, Komisija je od VJT u Beogradu preuzela 34 predmeta, među njima „Rektorat”, „Zvučni top”, „Pomilovanja”, „Vista Rica” i „FDU napad na studente”, a izveštaj o prvoj grupi mogao bi da bude predstavljen 9. novembra. Taj podatak nije zvanično potvrđen. 1. dec: glavni tužilac VJT u Beogradu Nenad Stefanović podneo je TOK-u krivičnu prijavu protiv Dolovac zbog sumnje na zloupotrebu službenog položaja (izdavanje opšteg obaveznog uputstva i formiranje nadzorne komisije), posle disciplinske prijave od 30. novembra.",
    "osobe": "Zagorka Dolovac · Nenad Stefanović · VJT · VJT u Beogradu",
    "red": 70,
    "status": "zvanicno",
