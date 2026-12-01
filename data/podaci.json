@@ -1,5 +1,5 @@
 {
- "generisano": "2026-11-30T15:13+00:00",
+ "generisano": "2026-12-01T06:46+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -40,6 +40,16 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-01",
+   "izvor": "Studenti",
+   "kategorija": "izbori",
+   "naslov": "Prikupljeno 62.186 potpisa za kandidaturu Radomira Saičića; predaja RIK-u 1. decembra",
+   "red": 70,
+   "sazetak": "Studentski pokret saopštio je da je u nedelju prikupljeno 62.186 potpisa podrške kandidaturi akademika Radomira N. Saičića, od toga 45.759 van Beograda. Potpisi se 1. decembra predaju Republičkoj izbornoj komisiji posle okupljanja u Pionirskom parku u 17.15.",
+   "url": "https://studenti.org.rs/vesti/ponovo_pobednik/",
+   "id": "v709"
+  },
+  {
    "datum": "2026-11-30",
    "izvor": "VJT u Beogradu",
    "kategorija": "institucije",
@@ -68,6 +78,16 @@
    "sazetak": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja usvojio je ostavke Dejana Bodiroge i Slobodana Vukosavića (Studentska lista), Marka Koraća (SNS lista) i Dženana Palamara (SDP) i predložiće Skupštini da konstatuje prestanak mandata. Vukosavić je naveo da će zajedničkim ciljevima više doprineti izvan Skupštine. Odbor je podržao i postavljenje Dejana Pavlovića za šefa kabineta predsednika Skupštine.",
    "url": "https://www.rts.rs/lat/vesti/politika/6095735/administrativni-odbor-usvojio-ostavke-cetiri-poslanika-pavlovic-novi-sef-kabineta-predsednika-parlamenta.html",
    "id": "v698"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "N1 / RSE",
+   "kategorija": "korupcija",
+   "naslov": "Treće OJT vodi predistražni postupak zbog radova na Starom železničkom mostu",
+   "red": 55,
+   "sazetak": "Treće osnovno javno tužilaštvo u Beogradu naložilo je policiji da sa građevinskim inspektorima izađe na gradilište i utvrdi vrstu i obim radova, da li su za njih potrebni odobrenje ili dozvola i da li postoje obeležja krivičnog dela. Prema istraživanju RSE, rekonstrukcija mosta, koju finansira kompanija „Beograd na vodi”, izvodi se bez odobrenja, a Ministarstvo građevinarstva je zahtev za odobrenje tri puta odbacilo.",
+   "url": "https://n1info.rs/vesti/trece-osnovno-tuzilastvo-vodi-predistrazni-postupak-zbog-radova-na-starom-zeleznickom-mostu/",
+   "id": "v710"
   },
   {
    "datum": "2026-11-30",
@@ -138,6 +158,36 @@
    "sazetak": "Lider pokreta Savo Manojlović tvrdi da je TV Pink prekršila zakon i uslove pod kojima je dobila dozvolu za nacionalno pokrivanje.",
    "url": "https://www.rts.rs/lat/vesti/politika/6095407/kreni-promeni-savo-manojlovic-televizija-pink.html",
    "id": "v705"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "Radar: za Đerdap 3 vredan oko 2,6 mlrd evra kvalifikovan konzorcijum čija je britanska firma do juna bila neaktivna",
+   "red": 40,
+   "sazetak": "Radar navodi da je vladina radna grupa zaključila da je konzorcijum Behtel-Enka jedini kvalifikovan za razvoj reverzibilne hidroelektrane Đerdap 3, a da je britanska firma koja ga predvodi do juna bila neaktivna, sa jednom deonicom od jedne funte, i preimenovana tri nedelje pre isteka roka za prijave. Na projektu je angažovan i Institut „Jaroslav Černi”, čiji većinski vlasnik Milenijum tim plaća lobiste u Vašingtonu.",
+   "url": "https://radar.nova.rs/ekonomija/sporazum-srbija-milenijum-tim-lobisti-sad/",
+   "id": "v711"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Ministarstvo poljoprivrede: druga rata podsticaja do 17.000 dinara po hektaru nije predviđena budžetom za 2026.",
+   "red": 35,
+   "sazetak": "Ministarstvo poljoprivrede u tehničkom mandatu saopštilo je da isplata druge rate podsticaja u biljnoj proizvodnji nije obećana niti su za nju predviđena sredstva. Studentski pokret je istog dana tražio da se Vlada izjasni da li su poljoprivrednici u predizborne svrhe dovedeni u zabludu.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6096167/subvencije-poljoprivrednici-ministarstvo-isplata-druge-rate-budzet.html",
+   "id": "v713"
+  },
+  {
+   "datum": "2026-11-30",
+   "izvor": "Danas / N1",
+   "kategorija": "institucije",
+   "naslov": "DS traži od pravobranilaštva da pokrene postupak protiv SNS za naknadu štete u Pionirskom parku",
+   "red": 35,
+   "sazetak": "Demokratska stranka podnela je javnom pravobranilaštvu inicijativu da se od SNS, kao organizatora višemesečnog skupa u Pionirskom parku („Ćacilend”), traži naknada štete. Pravni stručnici za Danas navode da odgovornost može snositi država, koja potom ima pravo regresa od organizatora.",
+   "url": "https://n1info.rs/vesti/zasto-sns-treba-da-plati-stetu-u-pionirskom-parku/",
+   "id": "v714"
   },
   {
    "datum": "2026-11-30",
@@ -218,6 +268,16 @@
    "sazetak": "Bivši inspektor BIA Milan Zvezdanović tvrdi da su svi resursi Agencije bili usmereni na studente i kritičare vlasti i da je BIA i „kreirala događaje”, među njima transparente sa uvredama protiv Vučićeve dece koje su potom prenosili provladini mediji. Reč je o njegovim navodima, koje nadležni nisu potvrdili.",
    "url": "https://n1info.rs/vesti/zvezdanovic-bia-pisala-transparente-protiv-vuciceve-dece/",
    "id": "v692"
+  },
+  {
+   "datum": "2026-11-29",
+   "izvor": "Radar",
+   "kategorija": "izbori",
+   "naslov": "Radar: krivične prijave protiv rukovodstva „Prvog partizana” zbog kol-centra SNS u fabrici",
+   "red": 45,
+   "sazetak": "Predstavnik grupe zaposlenih podneo je 19. novembra Višem javnom tužilaštvu u Užicu krivične prijave protiv generalnog direktora Dobrosava Andrića i drugih rukovodilaca, kao i prijavu Agenciji za sprečavanje korupcije. Navodi se da su zaposleni razvrstavani po političkim stavovima i da je na dan izbora u upravnoj zgradi radio kol-centar SNS; tužilaštvo se o prijavi nije oglasilo.",
+   "url": "https://radar.nova.rs/drustvo/prvi-partizan-menadzment-krivina-prijava/",
+   "id": "v712"
   },
   {
    "datum": "2026-11-29",
@@ -7154,10 +7214,11 @@
    "datum": "2026-11-27",
    "izvori": [
     "https://studenti.org.rs/vesti/nas_predsednik/",
-    "https://razglas-news.com/2026/11/27/akademik-radomir-saicic-kandidat-studentskog-pokreta-za-predsednika-srbije-video/"
+    "https://razglas-news.com/2026/11/27/akademik-radomir-saicic-kandidat-studentskog-pokreta-za-predsednika-srbije-video/",
+    "https://studenti.org.rs/vesti/ponovo_pobednik/"
    ],
    "naslov": "Radomir Saičić kandidat studentskog pokreta za predsednika Republike",
-   "opis": "Studentski pokret na konferenciji za medije predstavio je akademika Radomira N. Saičića, profesora Hemijskog fakulteta, člana SANU i poslanika Studentske liste, kao kandidata na predsedničkim izborima 27. decembra. Kandidaturu predlaže grupa građana „Studenti ponovo pobeđuju!”; predlog kandidata RIK-u podnosi se do 6. decembra.",
+   "opis": "Studentski pokret na konferenciji za medije predstavio je akademika Radomira N. Saičića, profesora Hemijskog fakulteta, člana SANU i poslanika Studentske liste, kao kandidata na predsedničkim izborima 27. decembra. Kandidaturu predlaže grupa građana „Studenti ponovo pobeđuju!”; predlog kandidata RIK-u podnosi se do 6. decembra. 29. nov: prikupljeno 62.186 potpisa podrške; predaja potpisa RIK-u najavljena za 1. decembar.",
    "osobe": "Radomir N. Saičić · Studentska lista · grupa građana „Studenti ponovo pobeđuju!”",
    "red": 85,
    "status": "zvanicno",
