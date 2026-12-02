@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-01T16:28+00:00",
+ "generisano": "2026-12-02T06:48+00:00",
  "stanje": {
   "azurirano": "2026-11-26",
   "izbori": "2026-10-25",
@@ -40,6 +40,36 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "RERI: Ministarstvo zaštite životne sredine u tehničkom mandatu razmatra zahteve Ziđina za proširenje rudarskih zona u Boru i Zaječaru",
+   "red": 55,
+   "sazetak": "Prema RERI-ju, Ziđin Koper i Ziđin Majning podneli su od kraja septembra do kraja novembra niz zahteva za proširenje rudnika i geoloških istraživanja. Darjana Macanović (RERI) ocenila je da „deluje sumnjivo” što su zahtevi poslati baš u prelaznom periodu.",
+   "url": "https://n1info.rs/vesti/macanovic-reri-o-zahtevima-zidjina-o-sirenju-rudarskih-zona-deluje-sumnjivo/",
+   "id": "v730"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Tužilac: Vladimir Mandić napustio Srbiju dve nedelje pre pokretanja istrage",
+   "red": 50,
+   "sazetak": "Rukovodilac Posebnog odeljenja za suzbijanje korupcije VJT u Nišu Aleksandar Radosavljević rekao je za RTS da je Mandić, za kojim je raspisana poternica zbog IPA projekta vrednog oko 275.000 evra, 9. novembra prešao u BiH preko prelaza Sremska Rača.",
+   "url": "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/",
+   "id": "v729"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "Danas",
+   "kategorija": "program",
+   "naslov": "Studentski pokret utvrdio način izbora mandatara; ime kandidata za premijera očekuje se za desetak dana",
+   "red": 80,
+   "sazetak": "Prema nezvaničnim saznanjima Danasa, kandidat za premijera mora biti sa Studentske liste, a biraće se u više krugova glasanja na plenumima skoro stotinu fakulteta. Kandidati koji su u postupku vetiranja imali više glasova za veto nego protiv ne mogu biti predloženi; nezvanično, to isključuje Dejana Šoškića i Vladana Đokića.",
+   "url": "https://razglas-news.com/2026/12/01/studentski-pokret-utvrdio-nacin-izbora-premijera-ime-ce-biti-poznato-kroz-desetak-dana/",
+   "id": "v725"
+  },
+  {
    "datum": "2026-12-01",
    "izvor": "VJT u Beogradu",
    "kategorija": "institucije",
@@ -61,6 +91,16 @@
   },
   {
    "datum": "2026-12-01",
+   "izvor": "VJT Novi Sad",
+   "kategorija": "korupcija",
+   "naslov": "VJT u Novom Sadu proširio istragu protiv pokrajinskog sekretara P.V. za još 10,5 miliona dinara",
+   "red": 70,
+   "sazetak": "Posebno odeljenje za suzbijanje korupcije proširilo je istragu protiv pokrajinskog sekretara za socijalnu politiku P.V. i bivše podsekretarke D.M. zbog sumnje da su za 2024. i 2025. dodelili 10,5 miliona dinara bespovratnih sredstava za stambeno pitanje licima koja nisu ispunjavala uslove.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/1-12-2026-saopstenje-za-javnost/",
+   "id": "v728"
+  },
+  {
+   "datum": "2026-12-01",
    "izvor": "KRIK / N1",
    "kategorija": "korupcija",
    "naslov": "KRIK: troškovi rekonstrukcije državne vile na Dedinju za Anu Brnabić označeni kao „strogo poverljivo”",
@@ -68,6 +108,16 @@
    "sazetak": "Vlada koju je vodila Ana Brnabić proglasila je strogo poverljivim zaključak o troškovima, vrednosti radova i izvođačima rekonstrukcije vile u Bulevaru kneza Aleksandra Karađorđevića 75. Uprava za zajedničke poslove potvrdila je KRIK-u tajnost i navela da je samo održavanje od 2020. do 1. aprila koštalo oko 44 miliona dinara; ukupan trošak rekonstrukcije nije objavljen.",
    "url": "https://n1info.rs/vesti/tajni-troskovi-rekonstrukcije-vile-ane-brnabic-oznaceni-kao-strogo-poverljivo/",
    "id": "v716"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "Razglas",
+   "kategorija": "hapsenje",
+   "naslov": "Davoru Macuri i dvojici zaposlenih u Alta banci produžen pritvor za 30 dana",
+   "red": 65,
+   "sazetak": "Viši sud u Beogradu produžio je pritvor Davoru Macuri, odgovornom licu Alta banke, i dvojici zaposlenih, osumnjičenima u slučaju iznošenja više od 45 milijardi dinara iz trezora banke.",
+   "url": "https://razglas-news.com/2026/12/01/davoru-macuri-i-dvojici-zaposlenih-u-alta-banci-produzen-pritvor/",
+   "id": "v727"
   },
   {
    "datum": "2026-12-01",
@@ -101,6 +151,16 @@
   },
   {
    "datum": "2026-12-01",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Ivica Dačić kandidat SPS-a na predsedničkim izborima",
+   "red": 55,
+   "sazetak": "Glavni odbor SPS-a jednoglasno je podržao kandidaturu Ivice Dačića za predsednika Republike na izborima 27. decembra.",
+   "url": "https://n1info.rs/vesti/ivica-dacic-kandidat-sps-a-na-predsednickim-izborima/",
+   "id": "v726"
+  },
+  {
+   "datum": "2026-12-01",
    "izvor": "N1 / Beta",
    "kategorija": "institucije",
    "naslov": "Vučić tvrdi da će biti saslušan zbog izjava u rubrici „Hit tvit”",
@@ -121,6 +181,16 @@
   },
   {
    "datum": "2026-12-01",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "GAK „Višegradska”: inspekcija naložila obustavu radova, pacijenti izmešteni",
+   "red": 50,
+   "sazetak": "Republička građevinska inspekcija procenila je da pukotine ne ugrožavaju stabilnost objekta, ali je naložila obustavu radova na rekonstrukciji vrednoj 4,6 milijardi dinara; pacijenti i zaposleni izmeštaju se u druge ustanove. Građevinski fakultet je za N1 naveo da nikada nije ispitivao statiku zgrade.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6097198/gak-visegradska-izmedju-rekonstrukcije-i-iseljenja---sta-je-uzrok-pukotina-na-zgradi.html",
+   "id": "v731"
+  },
+  {
+   "datum": "2026-12-01",
    "izvor": "N1 / Južne vesti",
    "kategorija": "izbori",
    "naslov": "Prokuplje: gradska vlast nije obezbedila overitelje za potpise podrške Saičiću",
@@ -128,6 +198,16 @@
    "sazetak": "Prema Južnim vestima, gradska uprava Prokuplja 29. novembra nije obezbedila overitelje za prikupljanje potpisa za kandidaturu Radomira Saičića; organizatori su uz sopstvene overitelje prikupili skoro 900 potpisa. Zvanična izjava grada nije objavljena.",
    "url": "https://n1info.rs/vesti/juzne-vesti-vlast-u-prokuplju-uskratila-overitelje-za-potpise-podrske-saicicu/",
    "id": "v722"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "Razglas",
+   "kategorija": "izbori",
+   "naslov": "Čupić pozvao međunarodne institucije da posmatraju predsedničke izbore",
+   "red": 45,
+   "sazetak": "Predsednik Skupštine i v.d. predsednika Republike Aleksandar Čupić uputio je poziv PSSE, parlamentarnoj skupštini i izbornim telima OEBS-a i drugim međunarodnim institucijama da posmatraju izbore 27. decembra.",
+   "url": "https://razglas-news.com/2026/12/01/cupic-uputio-poziv-medunarodnim-institucijama-za-posmatranje-predsednickih-izbora-u-srbiji/",
+   "id": "v732"
   },
   {
    "datum": "2026-12-01",
@@ -148,6 +228,26 @@
    "sazetak": "Prvo osnovno javno tužilaštvo u Beogradu formiralo je predmet povodom navoda o pucanju zidova na Klinici za ginekologiju i akušerstvo UKCS i naložilo policiji da utvrdi da li se izvode radovi, da li postoje dozvole i da li je građevinska inspekcija vršila nadzor.",
    "url": "https://n1info.rs/vesti/puvanje-zidova-u-visegradskoj-tuzilastvo-formiralo-predmet/",
    "id": "v724"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "CEP: Srbija bi do kraja godine mogla da izgubi 265 miliona evra iz Plana rasta EU",
+   "red": 40,
+   "sazetak": "Prema analizi Centra za evropske politike, Srbija bi do kraja 2026. mogla ostati bez 265 miliona evra iz Plana rasta EU; analiza razmatra i na šta nova vlada može da računa.",
+   "url": "https://www.rtv.rs/sr_lat/politika/analiza-cep-srbija-bi-do-kraja-godine-mogla-da-izgubi-265-miliona-evra-iz-plana-rasta-eu;-na-sta-moze-da-racuna-nova-vlada_1762701.html",
+   "id": "v733"
+  },
+  {
+   "datum": "2026-12-01",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "EXPO 2027: odložen početak primopredaje paviljona",
+   "red": 35,
+   "sazetak": "EXPO 2027 d.o.o. saopštio je za N1 da se početak primopredaje paviljona, planiran za 1. decembar, odlaže dok se ne završe tehničke i administrativne procedure.",
+   "url": "https://razglas-news.com/2026/12/01/expo-2027-odlozen-pocetak-primopredaje-paviljona-zbog-tehnickih-i-administrativnih-procedura/",
+   "id": "v734"
   },
   {
    "datum": "2026-11-30",
@@ -7460,10 +7560,11 @@
    "izvori": [
     "https://nis.vjt.rs/aktuelnosti/saopstenje-za-javnost-1397/",
     "https://n1info.rs/vesti/tuzilastvo-trazi-hapsenje-vladimira-mandica/",
-    "https://www.rts.rs/lat/vesti/hronika/6093006/poternica-vladimir-mandic-zloupotreba.html"
+    "https://www.rts.rs/lat/vesti/hronika/6093006/poternica-vladimir-mandic-zloupotreba.html",
+    "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/"
    ],
    "naslov": "Niš: poternica za vlasnikom firme „Manco plus” Vladimirom Mandićem zbog EU projekta",
-   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem.",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH.",
    "osobe": "Vladimir Mandić · „Manco plus” · VJT Niš",
    "red": 60,
    "status": "zvanicno",
@@ -8228,10 +8329,11 @@
     "https://novisad.vjt.rs/aktuelnosti/6-11-2026-saopstenje-za-javnost/",
     "https://n1info.rs/vesti/pokrajinski-sekretar-predrag-vuletic-pritvor/",
     "https://www.rts.rs/vesti/drustvo/6078660/odredjen-pritvor-pokrajinskom-sekretaru-i-predsednici-komisije-zbog-sumnje-na-zloupotrebu-polozaja.html",
-    "https://www.021.rs/novi-sad/vesti/460619/predragu-vuleticu-i-diani-milovic-odredjen-pritvor-do-30-dana"
+    "https://www.021.rs/novi-sad/vesti/460619/predragu-vuleticu-i-diani-milovic-odredjen-pritvor-do-30-dana",
+    "https://novisad.vjt.rs/aktuelnosti/1-12-2026-saopstenje-za-javnost/"
    ],
    "naslov": "Uhapšen pokrajinski sekretar za socijalnu politiku, određen pritvor zbog sumnje na štetu od 130,9 miliona dinara",
-   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu uhapšeni su pokrajinski sekretar P.V. (Predrag Vuletić) i predsednik komisije sekretarijata D.M. zbog produžene zloupotrebe službenog položaja. Sumnjiče se da su sredstva za stambeno pitanje porodica s trećim ili četvrtim detetom za 2021–2024. dodeljena licima koja nisu ispunjavala osnovni uslov konkursa. 6. nov: VJT predložilo pritvor posle saslušanja. Viši sud u Novom Sadu odredio je obojici pritvor do 30 dana: P.V. zbog opasnosti od uticaja na svedoke i ponavljanja dela, a D.M. zbog opasnosti od bekstva i uticaja na svedoke (RTS i N1 objavili 7. nov). Iznos je sumnja tužilaštva, a ne sudski nalaz. Mediji D.M. navode različito: N1, Danas i Vreme kao Draganu Milisavljević, Insajder kao Dragana Milisavljevića, 021 kao Dianu Milović.",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu uhapšeni su pokrajinski sekretar P.V. (Predrag Vuletić) i predsednik komisije sekretarijata D.M. zbog produžene zloupotrebe službenog položaja. Sumnjiče se da su sredstva za stambeno pitanje porodica s trećim ili četvrtim detetom za 2021–2024. dodeljena licima koja nisu ispunjavala osnovni uslov konkursa. 6. nov: VJT predložilo pritvor posle saslušanja. Viši sud u Novom Sadu odredio je obojici pritvor do 30 dana: P.V. zbog opasnosti od uticaja na svedoke i ponavljanja dela, a D.M. zbog opasnosti od bekstva i uticaja na svedoke (RTS i N1 objavili 7. nov). Iznos je sumnja tužilaštva, a ne sudski nalaz. Mediji D.M. navode različito: N1, Danas i Vreme kao Draganu Milisavljević, Insajder kao Dragana Milisavljevića, 021 kao Dianu Milović. 1. dec: VJT u Novom Sadu proširio je istragu protiv P.V. i D.M. zbog sumnje da su kao članovi komisije za 2024. i 2025. dodelili 10,5 miliona dinara licima koja nisu ispunjavala uslove konkursa.",
    "osobe": "Predrag Vuletić (P.V.) · D.M. (ime se u medijima razlikuje) · VJT u Novom Sadu · Viši sud u Novom Sadu · Maja Gojković",
    "red": 95,
    "status": "zvanicno",
@@ -8542,10 +8644,11 @@
     "https://www.rts.rs/lat/vesti/hronika/6075932/odredjen-pritvor-davoru-macuri-i-za-jos-dvoje-zaposlenih-u-alta-banci.html",
     "https://n1info.rs/vesti/insajder-tok-vlasniku-alta-banke-i-njegovim-firmama-zabranilo-raspolaganje-imovinom/",
     "https://n1info.rs/vesti/krik-uhapseni-brat-davora-macure-i-direktorka-firme-alta-grupe/",
-    "https://www.rts.rs/lat/vesti/hronika/6092893/iznosenje-novca-iz-trezora-i-fiktivne-uplate--za-sta-tok-sumnjici-brata-davora-macure-i-jos-dvoje-uhapsenih.html"
+    "https://www.rts.rs/lat/vesti/hronika/6092893/iznosenje-novca-iz-trezora-i-fiktivne-uplate--za-sta-tok-sumnjici-brata-davora-macure-i-jos-dvoje-uhapsenih.html",
+    "https://razglas-news.com/2026/12/01/davoru-macuri-i-dvojici-zaposlenih-u-alta-banci-produzen-pritvor/"
    ],
    "naslov": "TOK: uhapšen vlasnik Alta banke i dvoje zaposlenih zbog iznošenja novca iz trezora",
-   "opis": "Po nalogu TOK-a lišeni su slobode D.M. (prema medijima Davor Macura), odgovorno lice Alta banke, G.M., direktor Odeljenja trezora, i I.P., saradnik za trezorsko poslovanje. D.M. se sumnjiči za zloupotrebu položaja odgovornog lica (čl. 227 KZ) zbog iznošenja oko 45,6 milijardi dinara iz trezora, a dvoje zaposlenih da su mu omogućili pristup. Pretresi su obavljeni 31. oktobra i 1. novembra. Macura je pred TOK-om negirao krivicu, naveo je njegov advokat. 4. nov: Viši sud u Beogradu objavio je da je svoj trojici određen pritvor do 30 dana zbog opasnosti od uticaja na svedoke i ponavljanja dela, a Macuri i zbog opasnosti od bekstva. 11. nov: prema Insajderu, TOK je Macuri i njegovim firmama (Alta holding, Alta lizing, Campari International) zabranio raspolaganje imovinom, uključujući oko 35 ha zemljišta bivšeg IMT-a; o privremenom oduzimanju odlučuje sud. 25. nov: prema saznanjima KRIK-a uhapšeni su i Dubravko Macura, brat Davora Macure, i Tatjana Bundalo, direktorka Alta grupe. 26. nov: TOK je zvanično saopštio da su uhapšeni D.M. (specijalni savetnik u Alta banci), J.P. (blagajnica banke) i T.B. (direktorka „Alta grupa”), osumnjičeni za pomaganje u zloupotrebi položaja: iznošenje gotovine iz trezora i fiktivne naloge za uplatu pazara preko kojih je novac prebacivan na Macurin račun.",
+   "opis": "Po nalogu TOK-a lišeni su slobode D.M. (prema medijima Davor Macura), odgovorno lice Alta banke, G.M., direktor Odeljenja trezora, i I.P., saradnik za trezorsko poslovanje. D.M. se sumnjiči za zloupotrebu položaja odgovornog lica (čl. 227 KZ) zbog iznošenja oko 45,6 milijardi dinara iz trezora, a dvoje zaposlenih da su mu omogućili pristup. Pretresi su obavljeni 31. oktobra i 1. novembra. Macura je pred TOK-om negirao krivicu, naveo je njegov advokat. 4. nov: Viši sud u Beogradu objavio je da je svoj trojici određen pritvor do 30 dana zbog opasnosti od uticaja na svedoke i ponavljanja dela, a Macuri i zbog opasnosti od bekstva. 11. nov: prema Insajderu, TOK je Macuri i njegovim firmama (Alta holding, Alta lizing, Campari International) zabranio raspolaganje imovinom, uključujući oko 35 ha zemljišta bivšeg IMT-a; o privremenom oduzimanju odlučuje sud. 25. nov: prema saznanjima KRIK-a uhapšeni su i Dubravko Macura, brat Davora Macure, i Tatjana Bundalo, direktorka Alta grupe. 26. nov: TOK je zvanično saopštio da su uhapšeni D.M. (specijalni savetnik u Alta banci), J.P. (blagajnica banke) i T.B. (direktorka „Alta grupa”), osumnjičeni za pomaganje u zloupotrebi položaja: iznošenje gotovine iz trezora i fiktivne naloge za uplatu pazara preko kojih je novac prebacivan na Macurin račun. 1. dec: Viši sud u Beogradu produžio je pritvor za još 30 dana Davoru Macuri i dvojici zaposlenih u Alta banci.",
    "osobe": "Davor Macura (D.M.) · G.M. · I.P. · Dubravko Macura · Tatjana Bundalo · J.P. · Alta banka · Alta grupa · TOK",
    "red": 95,
    "status": "zvanicno",
