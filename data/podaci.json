@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-02T06:48+00:00",
+ "generisano": "2026-12-02T15:17+00:00",
  "stanje": {
-  "azurirano": "2026-11-26",
+  "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
   "mandati": 140,
   "procenat": "53,01%",
@@ -35,10 +35,60 @@
     "mandati": 1
    }
   ],
-  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); predsednik Aleksandar Čupić, šest potpredsednika i generalna sekretarka Mirjana Radaković izabrani 19. nov; članovi 20 odbora izabrani 24. nov (SNS ne učestvuje u radu odbora); stalne delegacije izabrane 25. nov, čime je završena konstitutivna sednica.",
+  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); predsednik Aleksandar Čupić, šest potpredsednika i generalna sekretarka Mirjana Radaković izabrani 19. nov; članovi 20 odbora izabrani 24. nov (SNS ne učestvuje u radu odbora); stalne delegacije izabrane 25. nov, čime je završena konstitutivna sednica. Predsednici odbora izabrani 26. i 30. nov i 2. dec (Studentska lista vodi sve osim jednog odbora).",
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "RIK proglasila kandidaturu Radomira Saičića za predsednika Srbije",
+   "red": 80,
+   "sazetak": "RIK je proglasila kandidaturu akademika Radomira Saičića, kandidata grupe građana „Studenti ponovo pobeđuju”. Predato je 64.069 potpisa, od kojih je 61.855 pravno valjanih; to je prva proglašena kandidatura za izbore 27. decembra.",
+   "url": "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/",
+   "id": "v735"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Izabrana rukovodstva još 18 skupštinskih odbora; Studentska lista na čelu 17",
+   "red": 70,
+   "sazetak": "Među izabranima su Dejan Šoškić (finansije), Adem Mavrić (spoljni poslovi), Aleksandar Baucal (evropske integracije), Mitar Krstić (kontrola službi bezbednosti) i Svetlana Stanarević (odbrana i unutrašnji poslovi). Odbor za ljudska i manjinska prava vodiće poslanik Albanske koalicije; poslanička grupa SNS ne učestvuje u radu odbora.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6097524/formirano-jos-18-skupstinskih-odbora.html",
+   "id": "v739"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Borivoje Uskoković razrešen dužnosti v.d. glavnog urednika Informativnog programa RTS-a",
+   "red": 65,
+   "sazetak": "Menadžment RTS-a saopštio je da je Uskoković razrešen; zamenik generalnog direktora Dejan Jovanović na njegovo mesto postavio je šeficu deska Slavicu Kovačević, a za zamenicu Slađanu Zarić. Kovačević je, prema sajtu RTS-a, rekla da o odluci nije zvanično obaveštena.",
+   "url": "https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/",
+   "id": "v738"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "VJT u Beogradu traži izuzeće Zagorke Dolovac iz svih postupaka koji se tiču tog tužilaštva",
+   "red": 60,
+   "sazetak": "Posle sastanka rukovodilaca odeljenja, Više javno tužilaštvo u Beogradu saopštilo je da vrhovna javna tužiteljka Zagorka Dolovac mora biti izuzeta iz svakog postupanja koje se odnosi na glavnog tužioca Nenada Stefanovića i tužioce VJT, navodeći njenu pristrasnost. Stefanović je ranije protiv nje podneo disciplinsku i krivičnu prijavu.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1520/",
+   "id": "v737"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "BIRN",
+   "kategorija": "korupcija",
+   "naslov": "BIRN: Tabaković tražila otkaz šefici za sprečavanje pranja novca u Erste banci zbog fonda Vista Rica",
+   "red": 60,
+   "sazetak": "Bivša šefica sektora za sprečavanje pranja novca u Erste banci Milunka Savić kaže za BIRN da je hapšena posle prijave sumnjivih transakcija klijenata fonda Vista Rica, povezanog sa članovima SNS-a, i da je guvernerka NBS vršila pritisak na banku da dobije otkaz. Tabaković za N1 kaže da su tvrdnje neistinite.",
+   "url": "https://n1info.rs/vesti/birn-jorgovanka-tabakovic-zbog-fonda-vista-rica-urgirala-da-sefica-za-sprecavanje-pranja-novca-u-erste-banci-dobije-otkaz/",
+   "id": "v740"
+  },
   {
    "datum": "2026-12-02",
    "izvor": "N1",
@@ -51,6 +101,26 @@
   },
   {
    "datum": "2026-12-02",
+   "izvor": "KRIK",
+   "kategorija": "korupcija",
+   "naslov": "KRIK: NBS znala da Macura u menjačnicama krši propise o pranju novca, ipak mu odobrila kupovinu banke",
+   "red": 55,
+   "sazetak": "Prema zapisnicima inspekcije koje je objavio KRIK, menjačnice Davora Macure pre desetak godina kršile su propise o sprečavanju pranja novca, a NBS je to ocenila kao mogući „pokušaj prikrivanja protivpravnih radnji”, ali mu je ipak dozvolila kupovinu banke.",
+   "url": "https://n1info.rs/vesti/krik-nbs-znala-da-macura-u-svojim-menjacnicama-krsi-propise-ipak-mu-odobrila-kupovinu-banke/",
+   "id": "v741"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "Nova ekonomija",
+   "kategorija": "korupcija",
+   "naslov": "Nova ekonomija: Milan Radoičić posle izbora pokušao da podigne 1,1 milijardu dinara u gotovini iz Poštanske štedionice",
+   "red": 55,
+   "sazetak": "Prema izvorima Nove ekonomije, Radoičić je nekoliko dana posle izbora došao u banku sa torbama da podigne oko 9,5 miliona evra sa svog računa i računa supruge; banka je odbila isplatu u kešu, a novac je potom prebačen u drugu banku. Navodi nisu zvanično potvrđeni.",
+   "url": "https://n1info.rs/vesti/radoicic-s-torbama-dosao-u-postansku-po-novac-sklapa-se-slagalica-o-iznosenju-novca-iz-banaka/",
+   "id": "v742"
+  },
+  {
+   "datum": "2026-12-02",
    "izvor": "N1",
    "kategorija": "korupcija",
    "naslov": "Tužilac: Vladimir Mandić napustio Srbiju dve nedelje pre pokretanja istrage",
@@ -58,6 +128,86 @@
    "sazetak": "Rukovodilac Posebnog odeljenja za suzbijanje korupcije VJT u Nišu Aleksandar Radosavljević rekao je za RTS da je Mandić, za kojim je raspisana poternica zbog IPA projekta vrednog oko 275.000 evra, 9. novembra prešao u BiH preko prelaza Sremska Rača.",
    "url": "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/",
    "id": "v729"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Počelo suđenje bivšoj gradonačelnici Niša Dragani Sotirovski",
+   "red": 50,
+   "sazetak": "Sotirovski se pred Višim sudom u Nišu izjasnila da nije kriva i da će se braniti ćutanjem. Optužena je za zloupotrebu položaja kojom je, prema optužnici, gradski budžet oštećen za 250 miliona dinara, a sebi pribavila oko 112 miliona dinara.",
+   "url": "https://n1info.rs/vesti/bivsa-gradonacelnica-nisa-negira-krivicu-na-sudjenju-ce-se-braniti-cutanjem/",
+   "id": "v743"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Nemanja Šarović odustao od kandidature za predsednika",
+   "red": 45,
+   "sazetak": "Lider pokreta „Ljubav, vera, nada” Nemanja Šarović saopštio je da se ipak neće kandidovati na predsedničkim izborima 27. decembra, uz tvrdnju da je stvorena atmosfera u kojoj nije moguće pošteno prikupiti 10.000 potpisa.",
+   "url": "https://n1info.rs/vesti/sarovic-se-povlaci-iz-trke-za-predsednika-ocigledno-je-da-i-bivsa-i-buduca-vlast-ne-zele-da-ja-budem-kandidat/",
+   "id": "v736"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "Transparentnost Srbija",
+   "kategorija": "korupcija",
+   "naslov": "Transparentnost Srbija traži ukidanje odluke o osnivanju preduzeća „Sava Properties”",
+   "red": 45,
+   "sazetak": "TS je pokrenula inicijativu za ukidanje, kako navodi, nezakonito osnovanog državnog preduzeća na koje je preneta većina imovine Beogradskog sajma, sa osnovnim kapitalom od 13,6 milijardi dinara. TS ocenjuje da je zemljište procenjeno na svega oko 300 evra po kvadratu buduće neto površine.",
+   "url": "https://n1info.rs/vesti/ukinuti-odluku-o-osnivanju-drzavnog-preduzeca-sava-properties/",
+   "id": "v744"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "RTV",
+   "kategorija": "izbori",
+   "naslov": "Brnabić: SNS treba da bojkotuje predsedničke izbore",
+   "red": 45,
+   "sazetak": "Ana Brnabić iznela je stav da SNS ne treba da učestvuje na izborima niti da podrži ikoga, tvrdeći da traju „teror” i „arbitrarna hapšenja” članova stranke. Navela je i paljenje vikendice poslanika Dejana Bulatovića i pretnje funkcionerima SNS.",
+   "url": "https://www.rtv.rs/sr_lat/izbori-2026/predsednicki-izbori/brnabic-sns-treba-da-bojkotuje-predsednicke-izbore-i-da-ne-podrzi-nijednog-kandidata_1763044.html",
+   "id": "v746"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "19 organizacija civilnog društva traži razrešenje Zaštitnika građana Zorana Pašalića",
+   "red": 40,
+   "sazetak": "Inicijativa je podneta skupštinskom Odboru za ustavna pitanja i zakonodavstvo zbog „nestručnog i nesavesnog obavljanja funkcije”, uz navode o izostanku reakcije na policijsko nasilje tokom protesta i na upotrebu zvučnog oružja 15. marta 2025.",
+   "url": "https://n1info.rs/vesti/organizacije-civilnog-drustva-traze-razresenje-zastitnika-gradjana-zorana-pasalica/",
+   "id": "v745"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "DS traži da Vlada u tehničkom mandatu zaustavi prevremenu otplatu 1,02 milijarde dolara duga Abu Dabiju",
+   "red": 40,
+   "sazetak": "Demokratska stranka zatražila je obustavu prevremene otplate kredita Fondu iz Abu Dabija; Ministarstvo finansija odgovorilo je da su sredstva raspoloživa u okviru budžetskog i finansijskog okvira za ovu godinu.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6097490/demokratska-stranka.html",
+   "id": "v749"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Visoki savet sudstva utvrdio neprimeren uticaj na sudije u sedam slučajeva",
+   "red": 35,
+   "sazetak": "VSS je utvrdio neprimeren uticaj na rad više sudova i sudija (Senta, Valjevo, Novi Sad, Smederevo, Čačak) i najavio da će odluke dostaviti REM-u i drugim nadležnim organima.",
+   "url": "https://n1info.rs/vesti/vss-utvrdio-neprimeren-uticaj-na-sudije-u-sedam-slucajeva-kritika-je-dobrodosla-pritisak-nedopustiv/",
+   "id": "v747"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "ANEM: 137 predmeta zbog ugrožavanja bezbednosti novinara u prvih deset meseci 2026.",
+   "red": 30,
+   "sazetak": "Prema podacima Vrhovnog javnog tužilaštva, formirano je 137 predmeta zbog ugrožavanja 82 novinara, skoro 40% više nego lane, a osuđujuće presude donete su u samo četiri slučaja. Najviše predmeta formirano je u oktobru.",
+   "url": "https://n1info.rs/vesti/anem-porast-broja-predmeta-formiranih-zbog-ugrozavanja-bezbednosti-novinara-u-srbiji/",
+   "id": "v748"
   },
   {
    "datum": "2026-12-01",
@@ -7387,10 +7537,11 @@
     "https://www.rts.rs/lat/vesti/politika/6092765/cupic-skupstina-predsednicki-izbori.html",
     "https://www.rtv.rs/sr_lat/politika/izbori-za-predsednika-republike-predlozi-kandidata-najkasnije-20-dana-pre-glasanja_1761562.html",
     "https://studenti.org.rs/vesti/nas_predsednik/",
-    "https://www.rts.rs/lat/vesti/politika/6093988/brnabic-nema-uslova-za-fer-izbore-odluka-o-ucescu-na-skupstini-sns-a-13-decembra.html"
+    "https://www.rts.rs/lat/vesti/politika/6093988/brnabic-nema-uslova-za-fer-izbore-odluka-o-ucescu-na-skupstini-sns-a-13-decembra.html",
+    "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. Studentski pokret 27. novembra predstavio je kandidata Radomira Saičića (podršku najavile DS i Kreni-promeni); SNS o učešću odlučuje 13. decembra.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao; Ana Brnabić zalaže se za bojkot SNS-a.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić",
    "red": 90,
    "status": "najavljeno",
@@ -7409,6 +7560,19 @@
    "status": "najavljeno",
    "tip": "izbori",
    "id": "h66"
+  },
+  {
+   "datum": "2026-12-02",
+   "izvori": [
+    "https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/"
+   ],
+   "naslov": "Razrešen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković",
+   "opis": "Menadžment RTS-a saopštio je da je Uskoković, postavljen krajem oktobra, razrešen; zamenik generalnog direktora Dejan Jovanović za v.d. glavnog urednika postavio je Slavicu Kovačević. Razrešenju su prethodili zahtevi tri sindikata RTS-a za njegovu ostavku.",
+   "osobe": "Borivoje Uskoković · Dejan Jovanović · Slavica Kovačević · RTS",
+   "red": 70,
+   "status": "zvanicno",
+   "tip": "ostavka",
+   "id": "h123"
   },
   {
    "datum": "2026-12-01",
@@ -9288,9 +9452,9 @@
    "id": "o07"
   },
   {
-   "azurirano": "2026-11-11",
+   "azurirano": "2026-12-02",
    "datum": "2026-10-27",
-   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; Smederevac kaže da RTS trenutno nema upravni odbor i da se novi odbori RTS-a i RTV-a očekuju oko februara. Dejan Jovanović, kao zamenik, zastupa RTS do izbora novog direktora. 5. nov: dosadašnji UO RTS-a saopštio je da je za krizu upravljanja odgovoran REM, jer konkurs nije raspisao na vreme. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska i zatražio proveru zapošljavanja Vukašina Katića; novi upravni odbor i generalni direktor još nisu izabrani.",
+   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; novi odbori RTS-a i RTV-a očekuju se oko februara. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska; novi upravni odbor i generalni direktor još nisu izabrani. 2. dec: Dejan Jovanović razrešio Uskokovića i za v.d. glavnog urednika postavio Slavicu Kovačević.",
    "naslov": "Departizacija RTS-a i ostavke rukovodstva javnog servisa",
    "opis": "Ostavke generalnog direktora, zamenika i glavnih urednika; nezavisan REM.",
    "status": "delimicno",
@@ -9538,7 +9702,7 @@
    "id": "f09"
   },
   {
-   "ime": "Adem Marvić",
+   "ime": "Adem Mavrić",
    "lista": "Studentska lista",
    "napomena": "Politikolog iz Novog Pazara, pripadnik bošnjačke zajednice; izabran 19. nov sa 137 glasova.",
    "od": "2026-11-19",
@@ -9656,6 +9820,66 @@
    "uloga": "Predsednik poslaničke grupe „Aleksandar Vučić – Srbija pobeđuje”",
    "url": "https://www.rts.rs/lat/vesti/politika/6085037/skupstina-konstituisanje-poslanici-studentska-lista-sns.html",
    "id": "f04"
+  },
+  {
+   "ime": "Dejan Šoškić",
+   "lista": "Studentska lista",
+   "napomena": "Profesor Ekonomskog fakulteta u Beogradu; zamenik je Dejan Jakšić (Studentska lista).",
+   "od": "2026-12-02",
+   "organ": "skupstina",
+   "red": 45,
+   "status": "izabran",
+   "uloga": "Predsednik Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava",
+   "url": "https://n1info.rs/vesti/dejan-soskic-izabran-za-predsednika-skupstinskog-odbora-za-finansije/",
+   "id": "f23"
+  },
+  {
+   "ime": "Adem Mavrić",
+   "lista": "Studentska lista",
+   "napomena": "Potpredsednik Narodne skupštine, politikolog; zamenica je Ivana Petrović. Za oboje je glasalo svih 10 članova Odbora.",
+   "od": "2026-12-02",
+   "organ": "skupstina",
+   "red": 44,
+   "status": "izabran",
+   "uloga": "Predsednik Odbora za spoljne poslove",
+   "url": "https://n1info.rs/vesti/adem-mavric-predsednik-odbora-skupstine-za-spoljne-poslove/",
+   "id": "f24"
+  },
+  {
+   "ime": "Aleksandar Baucal",
+   "lista": "Studentska lista",
+   "napomena": "Profesor Filozofskog fakulteta u Beogradu; zamenik je Ilija Srdanović.",
+   "od": "2026-12-02",
+   "organ": "skupstina",
+   "red": 44,
+   "status": "izabran",
+   "uloga": "Predsednik Odbora za evropske integracije",
+   "url": "https://n1info.rs/vesti/aleksandar-baucal-je-predsednik-odbora-za-evropske-integracije/",
+   "id": "f25"
+  },
+  {
+   "ime": "Mitar Krstić",
+   "lista": "Studentska lista",
+   "napomena": "Advokat iz Prokuplja; zamenik je Mikica Sibinović.",
+   "od": "2026-12-02",
+   "organ": "skupstina",
+   "red": 43,
+   "status": "izabran",
+   "uloga": "Predsednik Odbora za kontrolu službi bezbednosti",
+   "url": "https://www.rts.rs/lat/vesti/politika/6097524/formirano-jos-18-skupstinskih-odbora.html",
+   "id": "f26"
+  },
+  {
+   "ime": "Svetlana Stanarević",
+   "lista": "Studentska lista",
+   "napomena": "Profesorka Fakulteta bezbednosti u Beogradu; zamenik je Predrag Mrđa.",
+   "od": "2026-12-02",
+   "organ": "skupstina",
+   "red": 43,
+   "status": "izabran",
+   "uloga": "Predsednica Odbora za odbranu i unutrašnje poslove",
+   "url": "https://www.rts.rs/lat/vesti/politika/6097524/formirano-jos-18-skupstinskih-odbora.html",
+   "id": "f27"
   },
   {
    "ime": "Stanko Fuštar",
