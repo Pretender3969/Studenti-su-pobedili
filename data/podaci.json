@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-02T15:17+00:00",
+ "generisano": "2026-12-03T06:49+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -91,6 +91,16 @@
   },
   {
    "datum": "2026-12-02",
+   "red": 60,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "EPS zatražio poskupljenje struje za domaćinstva od 21,8%; odustaje ako Vlada u tehničkom mandatu izdvoji 15 milijardi dinara",
+   "sazetak": "Elektroprivreda Srbije podnela je Agenciji za energetiku zahtev za povećanje cene struje za domaćinstva za 21,8%, uz poruku da može da ga odloži ako joj Vlada iz tekuće budžetske rezerve obezbedi 15 milijardi dinara. Agencija ima rok od 30 dana za odluku; ekonomisti sa kojima je razgovarao N1 zahtev ocenjuju kao pritisak na buduću vladu.",
+   "url": "https://n1info.rs/biznis/neko-je-procenio-da-je-otprilike-tolika-rupa-u-nekom-budzetu-eps-a-sta-ako-u-sanducice-gradjana-padnu-otezani-racuni/",
+   "id": "v750"
+  },
+  {
+   "datum": "2026-12-02",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "RERI: Ministarstvo zaštite životne sredine u tehničkom mandatu razmatra zahteve Ziđina za proširenje rudarskih zona u Boru i Zaječaru",
@@ -118,6 +128,26 @@
    "sazetak": "Prema izvorima Nove ekonomije, Radoičić je nekoliko dana posle izbora došao u banku sa torbama da podigne oko 9,5 miliona evra sa svog računa i računa supruge; banka je odbila isplatu u kešu, a novac je potom prebačen u drugu banku. Navodi nisu zvanično potvrđeni.",
    "url": "https://n1info.rs/vesti/radoicic-s-torbama-dosao-u-postansku-po-novac-sklapa-se-slagalica-o-iznosenju-novca-iz-banaka/",
    "id": "v742"
+  },
+  {
+   "datum": "2026-12-02",
+   "red": 55,
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Sindikati RTS-a: smena Uskokovića nezakonita; Kovačević i Zarić odbile da preuzmu Informativni program",
+   "sazetak": "Pravnici sindikata Nezavisnost i Strukovnog sindikata ocenili su da je razrešenje Borivoja Uskokovića nezakonito, a Kolegijum Informativnog programa traži obrazloženje. Prema Uskokoviću, Slavica Kovačević i Slađana Zarić, koje je zamenik generalnog direktora Dejan Jovanović nameravao da postavi, odbile su ta mesta; on smenu vidi kao pokušaj povratka urednika smenjenih posle 25. oktobra.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6097691/rts-borivoje-uskokovic-smenjen-glavni-urednik-informativnog-programa.html",
+   "id": "v751"
+  },
+  {
+   "datum": "2026-12-02",
+   "red": 55,
+   "izvor": "Razglas / Tanjug",
+   "kategorija": "hapsenje",
+   "naslov": "Bivši dekan novosadskog DIF-a Patrik Drid izlazi iz pritvora",
+   "sazetak": "Prema Tanjugu, Patrik Drid, uhapšen 16. novembra zbog sumnje na zloupotrebu položaja i štetu pokrajinskom budžetu od oko 19,5 miliona dinara, pušten je iz pritvora i trebalo bi da prisustvuje sednici Glavnog odbora SNS. Nije objavljeno da li se ista odluka odnosi i na bivšeg dekana Nebojšu Maksimovića; sud se o odluci zvanično nije oglasio.",
+   "url": "https://razglas-news.com/2026/12/02/patrik-drid-izlazi-iz-pritvora/",
+   "id": "v752"
   },
   {
    "datum": "2026-12-02",
@@ -171,6 +201,26 @@
   },
   {
    "datum": "2026-12-02",
+   "red": 45,
+   "izvor": "Treće OJT",
+   "kategorija": "institucije",
+   "naslov": "Treće OJT: VJT još nije odlučilo o zahtevima za izuzeće svih tužilaca u predmetima „Hotel Jugoslavija” i „Belgrade Eye”",
+   "sazetak": "Branioci osumnjičenih zatražili su od Višeg javnog tužilaštva u Beogradu izuzeće svih tužilaca i tužilačkih saradnika Trećeg OJT. Treće OJT navodi da je VJT-u 27. novembra poslalo 67 pojedinačnih izjašnjenja, a spise u papiru 30. novembra, i da odluka o izuzeću do 2. decembra nije doneta.",
+   "url": "https://trece.ojt.rs/aktuelnosti/27649/",
+   "id": "v753"
+  },
+  {
+   "datum": "2026-12-02",
+   "red": 45,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Niški studenti: suspendovan inspektor koji je upozorio na nepravilnosti na pruzi Niš – Prahovo",
+   "sazetak": "Prema studentima iz Niša, republički inspektor za železnički saobraćaj suspendovan je posle zapisnika u kojem je naveo da se na deonici Minićevo – Knjaževac ugrađuju polovne šine bez sertifikata o ispitivanju i pragovi na podlozi rađenoj po pravilniku iz 1960, i naložio Infrastrukturi železnice Srbije usklađivanje radova. Nadležni se o suspenziji nisu oglasili u tekstu.",
+   "url": "https://n1info.rs/vesti/niski-studenti-inspektor-suspendovan-zbog-upozorenja-na-nepravilnosti-na-pruzi-nis-prahovo/",
+   "id": "v754"
+  },
+  {
+   "datum": "2026-12-02",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "19 organizacija civilnog društva traži razrešenje Zaštitnika građana Zorana Pašalića",
@@ -191,6 +241,26 @@
   },
   {
    "datum": "2026-12-02",
+   "red": 40,
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Zaposleni na naplatnim stanicama: JP „Putevi Srbije” korišćeno u stranačke svrhe; direktor negira",
+   "sazetak": "Grupa zaposlenih u sektoru naplate putarine tvrdi za N1 da su resursi javnog preduzeća, uključujući službene automobile, korišćeni za skupove SNS i da su spremni da svedoče pred istražnim organima. Direktor sektora Darko Savić kaže da su tvrdnje lažne. Navodi nisu potvrđeni od nadležnih organa.",
+   "url": "https://n1info.rs/vesti/putevi-srbije-stranka-novac-nis-zaposleni-tvrdnje-direktor/",
+   "id": "v755"
+  },
+  {
+   "datum": "2026-12-02",
+   "red": 40,
+   "izvor": "Studenti",
+   "kategorija": "bezbednost",
+   "naslov": "Studentkinja Jelena Kontić u Evropskom parlamentu o špijunskom softveru Pegaz na svom telefonu",
+   "sazetak": "Na skupu „Spyware: the voice of victims” 1. decembra Kontić je rekla da je Pegaz bio na njenom telefonu od 30. decembra 2025. do 6. januara 2026, što je potvrdila forenzička analiza Fondacije SHARE, i zatražila utvrđivanje odgovornosti.",
+   "url": "https://studenti.org.rs/vesti/pegajeja/",
+   "id": "v757"
+  },
+  {
+   "datum": "2026-12-02",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "Visoki savet sudstva utvrdio neprimeren uticaj na sudije u sedam slučajeva",
@@ -198,6 +268,16 @@
    "sazetak": "VSS je utvrdio neprimeren uticaj na rad više sudova i sudija (Senta, Valjevo, Novi Sad, Smederevo, Čačak) i najavio da će odluke dostaviti REM-u i drugim nadležnim organima.",
    "url": "https://n1info.rs/vesti/vss-utvrdio-neprimeren-uticaj-na-sudije-u-sedam-slucajeva-kritika-je-dobrodosla-pritisak-nedopustiv/",
    "id": "v747"
+  },
+  {
+   "datum": "2026-12-02",
+   "red": 35,
+   "izvor": "N1 / UNS",
+   "kategorija": "mediji",
+   "naslov": "Novosadski „Dnevnik” posle 84 godine privremeno prestaje da izlazi",
+   "sazetak": "Prema UNS-u, list privremeno prestaje da se štampa zbog teške finansijske situacije i blokade računa usled dugovanja Poreskoj upravi; 3. decembra izlazi poslednji, 28.630. broj.",
+   "url": "https://n1info.rs/vesti/uns-novosadski-dnevni-list-dnevnik-privremeno-nece-biti-stampan-iz-finansijskih-razloga/",
+   "id": "v756"
   },
   {
    "datum": "2026-12-02",
@@ -7564,10 +7644,11 @@
   {
    "datum": "2026-12-02",
    "izvori": [
-    "https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/"
+    "https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/",
+    "https://www.rts.rs/lat/vesti/drustvo/6097691/rts-borivoje-uskokovic-smenjen-glavni-urednik-informativnog-programa.html"
    ],
    "naslov": "Razrešen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković",
-   "opis": "Menadžment RTS-a saopštio je da je Uskoković, postavljen krajem oktobra, razrešen; zamenik generalnog direktora Dejan Jovanović za v.d. glavnog urednika postavio je Slavicu Kovačević. Razrešenju su prethodili zahtevi tri sindikata RTS-a za njegovu ostavku.",
+   "opis": "Menadžment RTS-a saopštio je da je Uskoković, postavljen krajem oktobra, razrešen; zamenik generalnog direktora Dejan Jovanović za v.d. glavnog urednika postavio je Slavicu Kovačević. Razrešenju su prethodili zahtevi tri sindikata RTS-a za njegovu ostavku. Pravnici sindikata Nezavisnost i Strukovnog sindikata ocenili su smenu kao nezakonitu, a Kolegijum Informativnog programa traži obrazloženje; prema Uskokoviću, Kovačević i Slađana Zarić odbile su da preuzmu funkcije.",
    "osobe": "Borivoje Uskoković · Dejan Jovanović · Slavica Kovačević · RTS",
    "red": 70,
    "status": "zvanicno",
@@ -7965,10 +8046,11 @@
     "https://razglas-news.com/2026/11/17/tuzilastvo-predlozilo-pritvor-patriku-dridu-i-nebojsi-maksimovicu/",
     "https://www.rts.rs/lat/vesti/drustvo/6088952/patrik-drid-razresenje.html",
     "https://razglas-news.com/2026/11/20/nastavno-naucno-vece-dif-a-jednoglasno-za-razresenje-dekana-patrika-drida/",
-    "https://www.rts.rs/lat/vesti/drustvo/6090216/patrik-drid-razresen-duznosti-savet-fakulteta-novi-sad.html"
+    "https://www.rts.rs/lat/vesti/drustvo/6090216/patrik-drid-razresen-duznosti-savet-fakulteta-novi-sad.html",
+    "https://razglas-news.com/2026/12/02/patrik-drid-izlazi-iz-pritvora/"
    ],
    "naslov": "Uhapšeni sadašnji i bivši dekan Fakulteta sporta u Novom Sadu zbog štete pokrajinskom budžetu",
-   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su lišeni slobode P. D. i N. M. zbog sumnje na zloupotrebu službenog položaja: prostor u vlasništvu AP Vojvodine izdavan je u zakup, a novac nije uplaćen u budžet Pokrajine već je potrošen na isplate zaposlenima, uz ugovore vođene kao „organizacija sportskih aktivnosti”. N1 i Razglas navode da je reč o dekanu Patriku Dridu i bivšem dekanu Nebojši Maksimoviću. 17. nov: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i Višem sudu u Novom Sadu predložilo pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela; prema Razglasu, sud im je odredio pritvor do 30 dana. 20. nov: Nastavno-naučno veće fakulteta jednoglasno je usvojilo predlog za razrešenje dekana Drida. 23. nov: Savet fakulteta razrešio je Drida (15 za, 1 protiv), a za v.d. dekana izabran je Borislav Obradović.",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su lišeni slobode P. D. i N. M. zbog sumnje na zloupotrebu službenog položaja: prostor u vlasništvu AP Vojvodine izdavan je u zakup, a novac nije uplaćen u budžet Pokrajine već je potrošen na isplate zaposlenima, uz ugovore vođene kao „organizacija sportskih aktivnosti”. N1 i Razglas navode da je reč o dekanu Patriku Dridu i bivšem dekanu Nebojši Maksimoviću. 17. nov: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i Višem sudu u Novom Sadu predložilo pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela; prema Razglasu, sud im je odredio pritvor do 30 dana. 20. nov: Nastavno-naučno veće fakulteta jednoglasno je usvojilo predlog za razrešenje dekana Drida. 23. nov: Savet fakulteta razrešio je Drida (15 za, 1 protiv), a za v.d. dekana izabran je Borislav Obradović. 2. dec: prema Tanjugu, Drid je pušten iz pritvora; za Maksimovića to nije objavljeno.",
    "osobe": "Patrik Drid · Nebojša Maksimović · Fakultet sporta i fizičkog vaspitanja, Univerzitet u Novom Sadu",
    "red": 70,
    "status": "zvanicno",
