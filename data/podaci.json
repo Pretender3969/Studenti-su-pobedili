@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-03T06:49+00:00",
+ "generisano": "2026-12-03T15:15+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -39,6 +39,146 @@
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Reljanović: nova vlada sa 19 ili 20 ministarstava, razmatraju se imena za mandatara; Mavrić: vlada moguća do nove godine",
+   "red": 75,
+   "sazetak": "Poslanik Studentske liste Mario Reljanović rekao je za N1 da je novi Zakon o ministarstvima u izradi, da je cilj 20 ili manje resora i da neće biti ministara bez portfelja, a da se paralelno razmatraju kandidati za mandatara i ministre; vlada bi mogla biti formirana u decembru ili početkom januara. Adem Mavrić je za FoNet rekao da su konsultacije u toku i da se nada vladi do nove godine.",
+   "url": "https://n1info.rs/vesti/reljanovic-nova-vlada-19-ili-20-ministarstava-imena-mandatar/",
+   "id": "v759"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "DRI / N1",
+   "kategorija": "korupcija",
+   "naslov": "DRI: RTS nabavio program vredan 11,95 miliona evra mimo sopstvenog akta",
+   "red": 65,
+   "sazetak": "U reviziji javnih nabavki RTS-a za 2024. i 2025. Državna revizorska institucija utvrdila je da su tri nabavke programskog sadržaja (11,95 mil. € bez PDV-a) sprovedene bez propisanog postupka, a nabavke od 84,2 miliona dinara suprotno Zakonu o javnim nabavkama; 17 ugovora vrednih 606 miliona dinara nije izvršeno u skladu sa ugovorima.",
+   "url": "https://n1info.rs/biznis/dri-rts-nabavio-program-od-1195-miliona-evra-mimo-sopstvenog-akta-ima-i-drugih-nepravilnosti/",
+   "id": "v765"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Produžen pritvor komandantu SAJ-a Igoru Žmiriću i još osmorici pripadnika MUP-a",
+   "red": 62,
+   "sazetak": "Prvi osnovni sud u Beogradu produžio je za 30 dana pritvor devetorici sadašnjih i bivših pripadnika MUP-a osumnjičenih za zlostavljanje i mučenje studentkinje Nikoline Sinđelić i njenih kolega u garaži Vlade Srbije u noći 14/15. avgusta 2025, zbog opasnosti od uticaja na svedoke.",
+   "url": "https://n1info.rs/vesti/produzen-pritvor-komandantu-saj-a-igoru-zmiricu-i-jos-osmorici-pripadnika-mup-a/",
+   "id": "v760"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Milan Srdić postavljen za v.d. glavnog urednika Informativnog programa RTS-a",
+   "red": 60,
+   "sazetak": "Menadžment RTS-a imenovao je dugogodišnjeg novinara i urednika Milana Srdića za v.d. glavnog urednika Informativnog programa od 3. decembra do izbora glavnog urednika po javnom konkursu, dan posle smene Borivoja Uskokovića. Dva reprezentativna sindikata RTS-a ranije su tražila obustavu Uskokovićevog razrešenja.",
+   "url": "https://n1info.rs/vesti/milan-srdic-postavljen-za-v-d-glavnog-urednika-informativnog-programa-rts-a/",
+   "id": "v758"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Radoičiću pravosnažno određen pritvor, žalba odbrane odbijena",
+   "red": 58,
+   "sazetak": "Viši sud u Beogradu odbio je žalbu branioca Milana Radoičića na rešenje o pritvoru i raspisivanju poternice, pa je odluka postala pravosnažna. Radoičić je u bekstvu od 15. novembra; MUP tvrdi da zemlju nije mogao legalno napustiti jer mu je oduzet pasoš.",
+   "url": "https://n1info.rs/vesti/radoicicu-pravosnazno-odredjen-pritvor-zalba-odbrane-odbijena/",
+   "id": "v761"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Tužilaštvo traži 14 godina zatvora za bivšu gradonačelnicu Niša Draganu Sotirovski",
+   "red": 55,
+   "sazetak": "Na nastavku suđenja pred Višim sudom u Nišu tužiteljka Aleksandra Vujisić predložila je jedinstvenu kaznu od 14 godina zatvora: 11 godina zbog zloupotrebe položaja kojom je budžet Niša, prema tužilaštvu, oštećen za 197 miliona dinara uz korist od 112 miliona, i četiri godine zbog prisvajanja sata kupljenog gradskim novcem.",
+   "url": "https://n1info.rs/vesti/tuzilastvo-trazi-14-godina-zatvora-za-bivsu-gradonacelnicu-nisa-zbog-zloupotrebe-polozaja/",
+   "id": "v762"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "Radar / N1",
+   "kategorija": "bezbednost",
+   "naslov": "Radar: tokom izbornog dana trebovani pojačnici trzaja za mitraljeze i podeljena oprema za razbijanje nereda",
+   "red": 55,
+   "sazetak": "Prema neimenovanom izvoru Radara iz MUP-a, oružari pojedinih policijskih jedinica oko 13 časova na dan izbora dobili su trebovanje za pojačnike trzaja za mitraljeze PKT M86 na borbenim vozilima, a vojnoj policiji podeljeni su šok i fleš bombe i suzavac; Radar to tumači kao pripremu za vanredno stanje. Navodi nisu zvanično potvrđeni.",
+   "url": "https://n1info.rs/vesti/radar-kako-je-vucic-spremao-vanredno-stanje-u-izbornoj-noci/",
+   "id": "v768"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "RTV / N1",
+   "kategorija": "institucije",
+   "naslov": "Bez najavljenog povećanja plata u prosveti i socijalnoj zaštiti; ministarka Đurđević Stamenkovski za to optužuje Studentsku listu",
+   "red": 50,
+   "sazetak": "Ministarstvo prosvete u tehničkom mandatu saopštilo je da o povećanju plata u javnom sektoru odlučuje buduća vlada, iako je povećanje od 8% bilo najavljeno za 1. decembar. Ministarka za rad Milica Đurđević Stamenkovski tvrdi da 12.000 zaposlenih u socijalnoj zaštiti ostaje bez povećanja od 12% zbog „pritiska” Studentske liste, koja je upozoravala da tehnička vlada ne sme da preuzima nove obaveze.",
+   "url": "https://www.rtv.rs/sr_lat/politika/stamenkovski-studentska-lista-kriva-sto-nema-povecanja-plata-socijalnim-radnicima_1763376.html",
+   "id": "v766"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "RTV",
+   "kategorija": "korupcija",
+   "naslov": "Kreni-Promeni podneo TOK-u krivičnu prijavu zbog prevremene isplate milijarde dolara Abu Dabiju",
+   "red": 50,
+   "sazetak": "Pokret Kreni-Promeni traži hitnu obustavu isplate oko milijardu dolara Fondu za razvoj Abu Dabija, koju Vlada u tehničkom mandatu, prema pokretu, namerava da izvrši 9. decembra iako rok za otplatu ističe u decembru 2027. Tužilaštvo se o prijavi nije oglasilo.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kreni-promeni-podnosi-krivicnu-prijavu-trazi-hitnu-obustavu-isplate-abu-dabiju_1763380.html",
+   "id": "v767"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "VJT u Nišu / N1",
+   "kategorija": "izbori",
+   "naslov": "VJT u Nišu proverava prijavu o kupovini glasova u Knjaževcu na oktobarskim izborima",
+   "red": 45,
+   "sazetak": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu zatražilo je od policije da prikupi obaveštenja po krivičnoj prijavi grupe građana „Knjaževac uz studente – čista lista – dr Ivan Milošević” protiv više osoba zbog sumnje na davanje i primanje mita u vezi sa glasanjem.",
+   "url": "https://n1info.rs/vesti/vjt-nis-prijava-protiv-vise-osoba-iz-knjazevca-zbog-uzimanja-i-davanja-novca-za-glasanje/",
+   "id": "v763"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović u otvorenom pismu disciplinskom tužiocu osporava zakonitost izveštaja Komisije VJT",
+   "red": 45,
+   "sazetak": "Glavni tužilac VJT u Beogradu Nenad Stefanović uputio je otvoreno pismo disciplinskom tužiocu Visokog saveta tužilaštva Zoranu Vidakoviću, navodeći da je ad hoc Komisija Vrhovnog javnog tužilaštva postupala po spornom uputstvu od 27. oktobra i da se traže izjašnjenja o predmetima koji su odneti u VJT i nisu vraćeni.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/",
+   "id": "v764"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1 / UNS",
+   "kategorija": "mediji",
+   "naslov": "REM: pravilnik o izboru upravnih odbora RTS-a i RTV-a na sednici 7. decembra, zatim konkurs",
+   "red": 45,
+   "sazetak": "Potpredsednica Saveta REM Ira Prodanov Krajišnik rekla je da bi pravilnik trebalo da bude usvojen 7. decembra, a konkurs za članove upravnih odbora javnih servisa raspisan najranije osam dana posle objave u Službenom glasniku. Javna rasprava o nacrtu završena je 2. decembra.",
+   "url": "https://n1info.rs/vesti/savet-rem-pravilnik-upravni-odbor-rts-konkurs/",
+   "id": "v769"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Tužilaštvo u Smederevu odustalo od gonjenja koordinatora pokreta „Tvrđava” Nikole Krstića",
+   "red": 35,
+   "sazetak": "OJT u Smederevu odustalo je od optužnice protiv Krstića, uhapšenog 16. oktobra 2025. na protestu protiv transporta opasnog gasa kroz Smederevo, za izazivanje opšte opasnosti i nasilničko ponašanje; ranije je tražena kazna od godinu dana zatvora.",
+   "url": "https://n1info.rs/vesti/tuzilastvo-odustalo-od-optuznice-protiv-krstica-pokret-tvrdjava-smederevo/",
+   "id": "v770"
+  },
+  {
+   "datum": "2026-12-03",
+   "izvor": "Razglas / 021",
+   "kategorija": "korupcija",
+   "naslov": "Tužilaštvo: jedna prijava protiv Dine Vučinić odbačena, dva predmeta u predistražnoj fazi",
+   "red": 35,
+   "sazetak": "Posebno odeljenje za suzbijanje korupcije u Novom Sadu formiralo je tri predmeta povodom prijava protiv predsednice Skupštine grada i narodne poslanice Dine Vučinić; prijava za zloupotrebu službenog položaja u jednom predmetu je odbačena, a dva su u predistražnom postupku.",
+   "url": "https://razglas-news.com/2026/12/03/tuzilastvo-jedna-krivicna-prijava-protiv-dine-vucinic-odbacena-dva-predmeta-u-predistraznoj-fazi/",
+   "id": "v771"
+  },
   {
    "datum": "2026-12-02",
    "izvor": "N1",
@@ -7642,14 +7782,29 @@
    "id": "h66"
   },
   {
+   "datum": "2026-12-03",
+   "red": 65,
+   "tip": "otkrice",
+   "status": "zvanicno",
+   "naslov": "DRI: nepravilnosti u nabavkama RTS-a, program od 11,95 miliona evra nabavljen mimo propisanog postupka",
+   "opis": "Državna revizorska institucija objavila je izveštaj o reviziji pravilnosti javnih nabavki RTS-a u 2024. i 2025. i naknada za rad van radnog odnosa u 2025: tri nabavke programskog sadržaja ukupno 11,95 miliona evra bez PDV-a sprovedene su bez postupka iz internog akta, koji nije usklađen sa Zakonom o javnim nabavkama; nabavke od 84,2 miliona dinara sprovedene su suprotno zakonu, a 17 postupaka vrednih 606 miliona dinara nije izvršeno u skladu sa ugovorima.",
+   "osobe": "RTS · Državna revizorska institucija",
+   "iznos": "≈ 11,95 mil. €",
+   "izvori": [
+    "https://n1info.rs/biznis/dri-rts-nabavio-program-od-1195-miliona-evra-mimo-sopstvenog-akta-ima-i-drugih-nepravilnosti/"
+   ],
+   "id": "h124"
+  },
+  {
    "datum": "2026-12-02",
    "izvori": [
     "https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/",
-    "https://www.rts.rs/lat/vesti/drustvo/6097691/rts-borivoje-uskokovic-smenjen-glavni-urednik-informativnog-programa.html"
+    "https://www.rts.rs/lat/vesti/drustvo/6097691/rts-borivoje-uskokovic-smenjen-glavni-urednik-informativnog-programa.html",
+    "https://n1info.rs/vesti/milan-srdic-postavljen-za-v-d-glavnog-urednika-informativnog-programa-rts-a/"
    ],
    "naslov": "Razrešen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković",
-   "opis": "Menadžment RTS-a saopštio je da je Uskoković, postavljen krajem oktobra, razrešen; zamenik generalnog direktora Dejan Jovanović za v.d. glavnog urednika postavio je Slavicu Kovačević. Razrešenju su prethodili zahtevi tri sindikata RTS-a za njegovu ostavku. Pravnici sindikata Nezavisnost i Strukovnog sindikata ocenili su smenu kao nezakonitu, a Kolegijum Informativnog programa traži obrazloženje; prema Uskokoviću, Kovačević i Slađana Zarić odbile su da preuzmu funkcije.",
-   "osobe": "Borivoje Uskoković · Dejan Jovanović · Slavica Kovačević · RTS",
+   "opis": "Menadžment RTS-a saopštio je da je Uskoković, postavljen krajem oktobra, razrešen; zamenik generalnog direktora Dejan Jovanović za v.d. glavnog urednika postavio je Slavicu Kovačević. Razrešenju su prethodili zahtevi tri sindikata RTS-a za njegovu ostavku. Pravnici sindikata Nezavisnost i Strukovnog sindikata ocenili su smenu kao nezakonitu, a Kolegijum Informativnog programa traži obrazloženje; prema Uskokoviću, Kovačević i Slađana Zarić odbile su da preuzmu funkcije. 3. dec: menadžment RTS-a imenovao je Milana Srdića za v.d. glavnog urednika Informativnog programa do izbora po javnom konkursu.",
+   "osobe": "Borivoje Uskoković · Dejan Jovanović · Slavica Kovačević · Milan Srdić · RTS",
    "red": 70,
    "status": "zvanicno",
    "tip": "ostavka",
@@ -7977,10 +8132,11 @@
    "datum": "2026-11-17",
    "izvori": [
     "https://razglas-news.com/2026/11/17/insajder-za-milanom-radoicicem-raspisana-poternica/",
-    "https://n1info.rs/vesti/gde-je-milan-radoicic/"
+    "https://n1info.rs/vesti/gde-je-milan-radoicic/",
+    "https://n1info.rs/vesti/radoicicu-pravosnazno-odredjen-pritvor-zalba-odbrane-odbijena/"
    ],
    "naslov": "Određen pritvor i raspisana poternica za Milanom Radoičićem",
-   "opis": "Viši sud u Beogradu odredio je pritvor i raspisao poternicu za bivšim potpredsednikom Srpske liste Milanom Radoičićem, koji je pod istragom zbog oružanog napada u Banjskoj 2023, jer se 15. novembra nije javio u policijsku stanicu, što mu je bila izrečena mera. Sud navodi okolnosti koje ukazuju da se krije ili je pobegao; ranije su mediji navodili da boravi u Rusiji, što nije zvanično potvrđeno.",
+   "opis": "Viši sud u Beogradu odredio je pritvor i raspisao poternicu za bivšim potpredsednikom Srpske liste Milanom Radoičićem, koji je pod istragom zbog oružanog napada u Banjskoj 2023, jer se 15. novembra nije javio u policijsku stanicu, što mu je bila izrečena mera. Sud navodi okolnosti koje ukazuju da se krije ili je pobegao; ranije su mediji navodili da boravi u Rusiji, što nije zvanično potvrđeno. 3. dec: Viši sud odbio je žalbu odbrane, pa je rešenje o pritvoru postalo pravosnažno; MUP tvrdi da zemlju nije mogao legalno napustiti jer mu je oduzet pasoš.",
    "osobe": "Milan Radoičić · Viši sud u Beogradu",
    "red": 80,
    "status": "zvanicno",
@@ -9534,9 +9690,9 @@
    "id": "o07"
   },
   {
-   "azurirano": "2026-12-02",
+   "azurirano": "2026-12-03",
    "datum": "2026-10-27",
-   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; novi odbori RTS-a i RTV-a očekuju se oko februara. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska; novi upravni odbor i generalni direktor još nisu izabrani. 2. dec: Dejan Jovanović razrešio Uskokovića i za v.d. glavnog urednika postavio Slavicu Kovačević.",
+   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; novi odbori RTS-a i RTV-a očekuju se oko februara. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska; novi upravni odbor i generalni direktor još nisu izabrani. 2. dec: Dejan Jovanović razrešio Uskokovića i za v.d. glavnog urednika postavio Slavicu Kovačević. 3. dec: za v.d. glavnog urednika imenovan Milan Srdić; REM najavio usvajanje pravilnika o upravnim odborima javnih servisa 7. decembra i konkurs posle objave; DRI objavila nepravilnosti u nabavkama RTS-a (11,95 mil. €).",
    "naslov": "Departizacija RTS-a i ostavke rukovodstva javnog servisa",
    "opis": "Ostavke generalnog direktora, zamenika i glavnih urednika; nezavisan REM.",
    "status": "delimicno",
@@ -9688,9 +9844,9 @@
    "id": "o23"
   },
   {
-   "azurirano": "2026-11-24",
+   "azurirano": "2026-12-03",
    "datum": "2026-11-22",
-   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava.",
+   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja.",
    "naslov": "Manje ministarstava: izmena Zakona o ministarstvima",
    "opis": "Predsednik Skupštine Aleksandar Čupić najavio je izmene Zakona o ministarstvima i smanjenje broja resora u novoj vladi; Aleksandra Štimac je 20. novembra rekla da se razmatra smanjenje broja ministarstava.",
    "status": "najavljeno",
