@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-04T07:20+00:00",
+ "generisano": "2026-12-04T15:15+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -41,6 +41,36 @@
  "vesti": [
   {
    "datum": "2026-12-04",
+   "red": 90,
+   "izvor": "Danas / RTV",
+   "kategorija": "program",
+   "naslov": "Danas: mandatar će se birati između Vesne Spasojević Brkić, Jugoslava Gašića, Milice Vasiljević Blagojević i Sanje Fric",
+   "sazetak": "Prema nezvaničnim saznanjima lista Danas, sa spiska od 12 predloženih kandidata sa Studentske liste u dalje glasanje na plenumima ušli su oni sa deset ili više potpisa fakulteta: Milica Vasiljević Blagojević (15), Vesna Spasojević Brkić (13), Jugoslav Gašić (13) i Sanja Fric (11). Ime mandatara očekuje se za sedam do deset dana; zvanične potvrde nema.",
+   "url": "https://www.rtv.rs/sr_lat/politika/studentski-pokret-utvrdio-spisak-kandidata-za-mandatara-premijer-ce-se-birati-izmedju-cetiri-imena_1763728.html",
+   "id": "v784"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 80,
+   "izvor": "RTV / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Mali: Srbija neće prevremeno otplatiti dug Abu Dabiju; EPS dobija oko 7 milijardi dinara iz budžetske rezerve",
+   "sazetak": "Ministar finansija u tehničkom mandatu Siniša Mali rekao je da Srbija neće prevremeno vraćati deo duga Fondu za razvoj Abu Dabija (oko 2 mlrd. dolara), uz tvrdnju da su UAE posle izbora dopisom tražile prevremenu otplatu celog duga. Najavio je i da će EPS do kraja godine iz tekuće budžetske rezerve dobiti nešto više od sedam milijardi dinara kako bi se izbeglo poskupljenje struje.",
+   "url": "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/mali-eps-u-do-kraja-godine-sedam-milijardi-da-bi-se-izbeglo-povecanje-cene-struje;-necemo-prevremeno-otplatiti-deo-duga-koji-imamo-prema-uae_1763627.html",
+   "id": "v785"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 72,
+   "izvor": "N1 / Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Pokrenut disciplinski postupak protiv tužioca Nenada Stefanovića i šest tužilaca VJT u Beogradu",
+   "sazetak": "Visoki savet tužilaštva potvrdio je portalu Nova.rs da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest javnih tužilaca, među njima prvog zamenika Miodraga Markovića, zbog teških disciplinskih prekršaja iz Zakona o javnom tužilaštvu, posle izveštaja Komisije Vrhovnog javnog tužilaštva.",
+   "url": "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
+   "id": "v786"
+  },
+  {
+   "datum": "2026-12-04",
    "red": 70,
    "izvor": "Radar",
    "kategorija": "bezbednost",
@@ -48,6 +78,26 @@
    "sazetak": "Radar, pozivajući se na dokumenta UKCS i anonimne svedoke iz medicinskog osoblja, piše da su Lončar i Radoičić 25. septembra 2023. bili prisutni kada je uz pratnju policije u Urgentni centar doveden ranjenik iz Banjske, upisan pod inicijalima bez prebivališta i anamneze. Reč je o nalazima nedeljnika; Lončar i nadležni organi se nisu oglasili.",
    "url": "https://radar.nova.rs/drustvo/banjska-loncar-radoicic-ukcs-ranjenik/",
    "id": "v778"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 65,
+   "izvor": "VJT Novi Sad",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšena zastupnica udruženja „Proakta” zbog sumnje na štetu od 11,4 miliona dinara Novom Sadu i Vojvodini",
+   "sazetak": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu lišena je slobode J.J., osumnjičena za zloupotrebu položaja odgovornog lica: udruženju su od Grada i Pokrajine dodeljena sredstva za 14 projekata, a prema tužilaštvu aktivnosti nisu sprovedene i podnošeni su lažni izveštaji. Određeno joj je zadržavanje do 48 sati.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost-2/",
+   "id": "v787"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 55,
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "VJT u Beogradu izuzelo sve tužioce Trećeg OJT iz predmeta protiv S.V.; predmete preuzima Prvo OJT",
+   "sazetak": "Glavni tužilac VJT u Beogradu usvojio je zahtev branilaca osumnjičenog S.V. (građenje bez građevinske dozvole) za izuzeće svih tužilaca i tužilačkih saradnika Trećeg OJT, navodeći da je glavna tužiteljka tog tužilaštva već izuzeta i da je Treće OJT 2. decembra objavilo neistinito saopštenje. Predmeti su povereni Prvom OJT.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1523/",
+   "id": "v788"
   },
   {
    "datum": "2026-12-04",
@@ -61,6 +111,36 @@
   },
   {
    "datum": "2026-12-04",
+   "red": 50,
+   "izvor": "N1 / Beta",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu usvojila izveštaj o EXPO 2027 i prosleđuje ga Skupštini",
+   "sazetak": "Prema Ministarstvu finansija, završeno je oko 92% građevinskih radova, a ključevi paviljona biće predati učesnicima u januaru; Siniša Mali navodi probleme zbog izgubljenih garancija posle likvidacije Alta banke. Poslanik Studentske liste Vladan Kuzmanović rekao je da EXPO kasni zbog korupcije i nesposobnosti bivše vlasti.",
+   "url": "https://n1info.rs/vesti/vlada-u-tehnickom-mandatu-usvojila-izvestaj-o-ekspu-danas-ce-biti-prosledjen-skupstini/",
+   "id": "v789"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 45,
+   "izvor": "N1 / Prvo OJT",
+   "kategorija": "mediji",
+   "naslov": "Prvo OJT podnelo optužni predlog protiv napadača na novinara N1 Mladena Savatovića",
+   "sazetak": "Tužilaštvo predlaže da Željko Jovićević (64) bude osuđen na godinu dana zatvora zbog ugrožavanja sigurnosti novinara, kome je 2. oktobra na Trgu Nikole Pašića pretio i fizički ga presreo; Jovićeviću je 17. novembra određen pritvor.",
+   "url": "https://n1info.rs/vesti/prvo-ojt-podnelo-optuzni-predlog-protiv-napadaca-na-novinara-n1-mladena-savatovica-trazi-jednogodisnju-kaznu-zatvora/",
+   "id": "v790"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 45,
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Ministarstvo odbrane odbacuje navode Radara o planovima za izazivanje panike u izbornoj noći",
+   "sazetak": "Ministarstvo odbrane i Vojska Srbije ocenili su kao „netačne i zlonamerne” navode nedeljnika Radar o navodnoj upotrebi manevarske municije i pripremi vanrednog stanja tokom izbora 25. oktobra, tvrdeći da ih iznose bivši pripadnici sistema odbrane.",
+   "url": "https://n1info.rs/vesti/ministarstvo-odbrane-odbacuje-planu-panika-izbori/",
+   "id": "v791"
+  },
+  {
+   "datum": "2026-12-04",
    "red": 40,
    "izvor": "Radar",
    "kategorija": "korupcija",
@@ -68,6 +148,36 @@
    "sazetak": "Radar piše da je izmenom plana generalne regulacije 2022. promenjena namena dve gradske parcele u bloku 67A, predviđene za osnovnu školu i predškolsku ustanovu, koje su potom pripale SPC i Alta holdingu Davora Macure, uz plan za mešoviti centar sa oko 35.000 m² stanova. Reč je o nalazima nedeljnika.",
    "url": "https://radar.nova.rs/ekonomija/zajednicki-projekat-spc-i-davora-macure/",
    "id": "v781"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 40,
+   "izvor": "Transparentnost Srbija / Razglas",
+   "kategorija": "izbori",
+   "naslov": "Transparentnost Srbija: rekordnih 12,5 miliona evra iz budžeta za kampanju predsedničkih izbora",
+   "sazetak": "Prema TS, iz budžetske rezerve za troškove kampanje predlagača kandidata mora se izdvojiti oko 12,5 miliona evra, više nego ikad (2022: 7,8 miliona); 40% se deli svim učesnicima koji polože jemstvo, pa bi uz pet kandidata svaki do 16. decembra dobio oko milion evra.",
+   "url": "https://razglas-news.com/2026/12/04/transparentnost-srbija-rekordan-iznos-novca-iz-budzeta-za-predsednicke-izbore/",
+   "id": "v792"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 38,
+   "izvor": "RTS / Razglas",
+   "kategorija": "izbori",
+   "naslov": "SNS izgubio većinu u Topoli: Mirko Jevtić iz opozicije izabran za predsednika Skupštine opštine",
+   "sazetak": "Posle ostavke Dragana Jovanovića, za predsednika lokalnog parlamenta izabran je Mirko Jevtić iz opozicione grupe građana „Novi ljudi – Bolja Topola”.",
+   "url": "https://razglas-news.com/2026/12/04/sns-izgubila-topolu-mirko-jevtic-novi-predsednik-skupstine/",
+   "id": "v793"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 32,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu produžila ograničenje cena hleba i smanjene akcize na gorivo",
+   "sazetak": "Na sednici 4. decembra Vlada u tehničkom mandatu usvojila je uredbe kojima se za još tri meseca zadržava režim ograničenja cena hleba i umanjenje akciza na naftne derivate.",
+   "url": "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/vlada-srbije-ostaje-ogranicenje-cena-hleba-i-smanjenja-akciza-na-naftne-derivate_1763688.html",
+   "id": "v794"
   },
   {
    "datum": "2026-12-03",
@@ -7903,18 +8013,61 @@
    "id": "h66"
   },
   {
+   "datum": "2026-12-04",
+   "red": 85,
+   "tip": "korak",
+   "status": "navod",
+   "naslov": "Četiri kandidata Studentske liste u izboru za mandatara",
+   "opis": "Prema nezvaničnim saznanjima Danasa (prenose RTV i N1), od 12 kandidata koje su predložili fakulteti, u završno glasanje na plenumima ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric. Ime mandatara očekuje se za sedam do deset dana. Studentska lista i studentski pokret spisak nisu zvanično objavili.",
+   "osobe": "Milica Vasiljević Blagojević · Vesna Spasojević Brkić · Jugoslav Gašić · Sanja Fric · Studentska lista",
+   "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/studentski-pokret-utvrdio-spisak-kandidata-za-mandatara-premijer-ce-se-birati-izmedju-cetiri-imena_1763728.html",
+    "https://n1info.rs/vesti/poznata-imena-cetiri-kandidata-studentske-liste-za-novog-premijera-srbije/"
+   ],
+   "id": "h126"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 70,
+   "tip": "korak",
+   "status": "zvanicno",
+   "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac.",
+   "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zagorka Dolovac",
+   "izvori": [
+    "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
+    "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/"
+   ],
+   "id": "h128"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 60,
+   "tip": "hapsenje",
+   "status": "zvanicno",
+   "naslov": "Novi Sad: uhapšena zastupnica udruženja „Proakta” zbog 11,4 miliona dinara za projekte koji nisu sprovedeni",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu lišena je slobode J.J., zastupnica udruženja „Proakta”, zbog sumnje na produženu zloupotrebu položaja odgovornog lica. Prema tužilaštvu, udruženju je Grad Novi Sad i AP Vojvodina dodelili novac za 14 projekata, koji nisu realizovani, a podnošeni su lažni izveštaji o utrošku. Određeno joj je zadržavanje do 48 sati.",
+   "osobe": "J.J. · udruženje „Proakta” · VJT Novi Sad",
+   "iznos": "≈ 11,4 mil. RSD",
+   "izvori": [
+    "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost-2/"
+   ],
+   "id": "h127"
+  },
+  {
    "datum": "2026-12-03",
    "red": 80,
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Skupštinski Odbor za finansije traži od Vlade u tehničkom mandatu da odustane od prevremene otplate kredita UAE",
-   "opis": "Predsednik Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava Dejan Šoškić saopštio je da je odbor pismom zatražio od predsednika Vlade u tehničkom mandatu da se sa dnevnog reda skine prevremena otplata kredita od oko milijardu dolara Fondu za razvoj Abu Dabija (rok otplate je decembar 2027). Na sednicu odbora u utorak pozvani su ministar finansija Siniša Mali, guvernerka NBS Jorgovanka Tabaković i predsednik Fiskalnog saveta Blagoje Paunović. Pokret Kreni-Promeni je zbog iste isplate podneo krivičnu prijavu TOK-u.",
+   "opis": "Predsednik Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava Dejan Šoškić saopštio je da je odbor pismom zatražio od predsednika Vlade u tehničkom mandatu da se sa dnevnog reda skine prevremena otplata kredita od oko milijardu dolara Fondu za razvoj Abu Dabija (rok otplate je decembar 2027). Na sednicu odbora u utorak pozvani su ministar finansija Siniša Mali, guvernerka NBS Jorgovanka Tabaković i predsednik Fiskalnog saveta Blagoje Paunović. Pokret Kreni-Promeni je zbog iste isplate podneo krivičnu prijavu TOK-u. 4. dec: Siniša Mali izjavio je za Tanjug da Srbija neće prevremeno otplatiti deo duga (ukupno oko 2 mlrd. dolara), uz tvrdnju da su UAE posle izbora dopisom tražile prevremenu otplatu celog duga.",
    "osobe": "Dejan Šoškić · Odbor za finansije · Siniša Mali · Vlada u tehničkom mandatu",
    "iznos": "≈ 1 mlrd. $",
    "izvori": [
     "https://www.rts.rs/lat/vesti/politika/6098686/dejan-soskic-odbor-za-finansije-kredit-uae.html",
     "https://www.rtv.rs/sr_lat/politika/soskic-odbor-za-finansije-trazi-da-vlada-skine-s-dnevnog-reda-prevremenu-otplatu-kredita-uae_1763549.html",
-    "https://www.rtv.rs/sr_lat/politika/kreni-promeni-podnosi-krivicnu-prijavu-trazi-hitnu-obustavu-isplate-abu-dabiju_1763380.html"
+    "https://www.rtv.rs/sr_lat/politika/kreni-promeni-podnosi-krivicnu-prijavu-trazi-hitnu-obustavu-isplate-abu-dabiju_1763380.html",
+    "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/mali-eps-u-do-kraja-godine-sedam-milijardi-da-bi-se-izbeglo-povecanje-cene-struje;-necemo-prevremeno-otplatiti-deo-duga-koji-imamo-prema-uae_1763627.html"
    ],
    "id": "h125"
   },
@@ -9812,9 +9965,9 @@
    "id": "o05"
   },
   {
-   "azurirano": "2026-11-17",
+   "azurirano": "2026-12-04",
    "datum": "2026-10-29",
-   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. Smene čelnika BIA, VBA, Ustavnog suda i VJT još nisu sprovedene. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor.",
+   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor. 4. dec: Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za disciplinski postupak protiv Stefanovića i šest tužilaca VJT u Beogradu. Smene čelnika BIA, VBA, Ustavnog suda i VJT još nisu sprovedene.",
    "naslov": "Smena čelnika policije, BIA, VBA, Ustavnog suda i VJT",
    "opis": "Tražene ostavke: Vasiljević, Orlić, Jovanić, Petrov, Stefanović; smene u vrhu policije (Kričak, Repac i drugi).",
    "status": "najavljeno",
