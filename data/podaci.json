@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-03T15:15+00:00",
+ "generisano": "2026-12-04T07:20+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -40,6 +40,66 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-04",
+   "red": 70,
+   "izvor": "Radar",
+   "kategorija": "bezbednost",
+   "naslov": "Radar: Zlatibor Lončar i Milan Radoičić organizovali dovođenje i lečenje ranjenika iz Banjske u Urgentnom centru",
+   "sazetak": "Radar, pozivajući se na dokumenta UKCS i anonimne svedoke iz medicinskog osoblja, piše da su Lončar i Radoičić 25. septembra 2023. bili prisutni kada je uz pratnju policije u Urgentni centar doveden ranjenik iz Banjske, upisan pod inicijalima bez prebivališta i anamneze. Reč je o nalazima nedeljnika; Lončar i nadležni organi se nisu oglasili.",
+   "url": "https://radar.nova.rs/drustvo/banjska-loncar-radoicic-ukcs-ranjenik/",
+   "id": "v778"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 50,
+   "izvor": "Insajder",
+   "kategorija": "program",
+   "naslov": "Kuzmanović: plan za građevinarstvo — smena nezakonito izabranih direktora, radna grupa za proveru kapitalnih projekata, javni ugovori",
+   "sazetak": "Prema Kuzmanoviću, plan za prvih 100 dana predviđa smenu nezakonito imenovanih direktora i izbor novih na javnim konkursima, stručnu radnu grupu koja će preispitati zakonitost i opravdanost svih kapitalnih projekata, raskid koruptivnih ugovora i prekid ugovaranja preko međudržavnih sporazuma, uz javne ugovore i cene.",
+   "url": "https://insajder.net/vesti/smena-nezakonito-izabranih-direktora-revizija-kapitalnih-projekata-objavljivanje-tajnih-ugovora-sta-sve-podrazumeva-plan-studentske-liste-za-oblast-gradevinarstva-video",
+   "id": "v780"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 40,
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "Radar: zajednički projekat SPC i Alta holdinga na parcelama na Novom Beogradu predviđenim za školu i vrtić",
+   "sazetak": "Radar piše da je izmenom plana generalne regulacije 2022. promenjena namena dve gradske parcele u bloku 67A, predviđene za osnovnu školu i predškolsku ustanovu, koje su potom pripale SPC i Alta holdingu Davora Macure, uz plan za mešoviti centar sa oko 35.000 m² stanova. Reč je o nalazima nedeljnika.",
+   "url": "https://radar.nova.rs/ekonomija/zajednicki-projekat-spc-i-davora-macure/",
+   "id": "v781"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 88,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Glavni odbor SNS jednoglasno odlučio da stranka ne učestvuje na predsedničkim izborima",
+   "sazetak": "Na sednici Glavnog odbora SNS svi prisutni glasali su protiv učešća na izborima 27. decembra. Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da na dan izbora ne izađu na glasanje, i najavio da će to predložiti i Skupštini stranke 13. decembra.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html",
+   "id": "v772"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 82,
+   "izvor": "RTS / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Šoškić: Odbor za finansije traži da Vlada u tehničkom mandatu skine s dnevnog reda prevremenu otplatu kredita UAE",
+   "sazetak": "Predsednik skupštinskog Odbora za finansije Dejan Šoškić rekao je da je odbor uputio pismo predsedniku Vlade u tehničkom mandatu i da su na sednicu odbora u utorak pozvani ministar finansija Siniša Mali, guvernerka NBS Jorgovanka Tabaković i predsednik Fiskalnog saveta Blagoje Paunović. Prema Šoškiću, o prevremenoj otplati kredita od oko milijardu dolara Fondu za razvoj Abu Dabija odbor je saznao iz medija.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6098686/dejan-soskic-odbor-za-finansije-kredit-uae.html",
+   "id": "v773"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 78,
+   "izvor": "Nova.rs / RTV",
+   "kategorija": "institucije",
+   "naslov": "JTOK preuzeo iz Predsedništva i Ministarstva pravde dokumentaciju o Vučićevim pomilovanjima",
+   "sazetak": "Prema portalu Nova.rs, koji prenose RTV i Razglas, Javno tužilaštvo za organizovani kriminal izuzelo je 2. decembra iz Generalnog sekretarijata predsednika Republike i Ministarstva pravde dokumentaciju o pomilovanjima 49 osoba i o još nekoliko slučajeva. Tužilaštvo to nije zvanično saopštilo.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/jtok-preuzeo-dokumentaciju-o-vucicevim-pomilovanjima_1763530.html",
+   "id": "v775"
+  },
+  {
    "datum": "2026-12-03",
    "izvor": "N1",
    "kategorija": "institucije",
@@ -48,6 +108,16 @@
    "sazetak": "Poslanik Studentske liste Mario Reljanović rekao je za N1 da je novi Zakon o ministarstvima u izradi, da je cilj 20 ili manje resora i da neće biti ministara bez portfelja, a da se paralelno razmatraju kandidati za mandatara i ministre; vlada bi mogla biti formirana u decembru ili početkom januara. Adem Mavrić je za FoNet rekao da su konsultacije u toku i da se nada vladi do nove godine.",
    "url": "https://n1info.rs/vesti/reljanovic-nova-vlada-19-ili-20-ministarstava-imena-mandatar/",
    "id": "v759"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 66,
+   "izvor": "Studenti",
+   "kategorija": "institucije",
+   "naslov": "Odbor za rad: prijave o partijskom zapošljavanju, poziv Komisiji Vlade da obustavi saglasnosti za nova zapošljavanja",
+   "sazetak": "Članovi skupštinskog Odbora za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva navode da su dobili veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i o pritiscima na zaposlene, kao primer navodeći Pokrajinski fond PIO. Pozivaju Komisiju Vlade da do konstituisanja nove vlade obustavi davanje saglasnosti za zapošljavanje, osim u izuzetnim slučajevima, i Inspekciju rada da postupi.",
+   "url": "https://studenti.org.rs/vesti/rad_pritisci/",
+   "id": "v774"
   },
   {
    "datum": "2026-12-03",
@@ -68,6 +138,16 @@
    "sazetak": "Prvi osnovni sud u Beogradu produžio je za 30 dana pritvor devetorici sadašnjih i bivših pripadnika MUP-a osumnjičenih za zlostavljanje i mučenje studentkinje Nikoline Sinđelić i njenih kolega u garaži Vlade Srbije u noći 14/15. avgusta 2025, zbog opasnosti od uticaja na svedoke.",
    "url": "https://n1info.rs/vesti/produzen-pritvor-komandantu-saj-a-igoru-zmiricu-i-jos-osmorici-pripadnika-mup-a/",
    "id": "v760"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 62,
+   "izvor": "RTV / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Kuzmanović: nova vlada možda tek sredinom januara, traži se model izbora premijera i ministara",
+   "sazetak": "Poslanik Studentske liste Vladan Kuzmanović rekao je da se traži modalitet izbora ministara i premijera i da bi bio zadovoljan da vlada bude izabrana do sredine januara, iako je zakonski rok 15. februar. Vlada bi imala oko 20 ministarstava, bez ministara bez portfelja.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kuzmanovic-izbor-nove-vlade-srbije-moguc-i-sredinom-januara-trazi-se-model-za-izbor-premijera-i-ministara_1763532.html",
+   "id": "v779"
   },
   {
    "datum": "2026-12-03",
@@ -108,6 +188,16 @@
    "sazetak": "Prema neimenovanom izvoru Radara iz MUP-a, oružari pojedinih policijskih jedinica oko 13 časova na dan izbora dobili su trebovanje za pojačnike trzaja za mitraljeze PKT M86 na borbenim vozilima, a vojnoj policiji podeljeni su šok i fleš bombe i suzavac; Radar to tumači kao pripremu za vanredno stanje. Navodi nisu zvanično potvrđeni.",
    "url": "https://n1info.rs/vesti/radar-kako-je-vucic-spremao-vanredno-stanje-u-izbornoj-noci/",
    "id": "v768"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 55,
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Spor u RTS-u: Dnevnik 3 skinut s programa, pravnici osporavaju ovlašćenje Jovanovića da smenjuje glavnog urednika",
+   "sazetak": "Ekipa Dnevnika 3 i Borivoje Uskoković saopštili su da je emisija 3. decembra bez obrazloženja skinuta s Prvog programa i da su o tome obavestili skupštinski Odbor za kulturu i informisanje. Konsultovani pravnici RTS-a navode da zamenik generalnog direktora Dejan Jovanović po odluci UO iz februara može samo da zastupa kuću, a ne i da smenjuje i postavlja v.d. glavnog urednika; Milan Srdić je imenovanje prihvatio uprkos protivljenju kolegijuma.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6098650/saopstenje-ekipe-dnevnika-3-i-v-d-glavnog-urednika-borivoja-uskokovica.html",
+   "id": "v777"
   },
   {
    "datum": "2026-12-03",
@@ -158,6 +248,36 @@
    "sazetak": "Potpredsednica Saveta REM Ira Prodanov Krajišnik rekla je da bi pravilnik trebalo da bude usvojen 7. decembra, a konkurs za članove upravnih odbora javnih servisa raspisan najranije osam dana posle objave u Službenom glasniku. Javna rasprava o nacrtu završena je 2. decembra.",
    "url": "https://n1info.rs/vesti/savet-rem-pravilnik-upravni-odbor-rts-konkurs/",
    "id": "v769"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 45,
+   "izvor": "VJT Novi Sad",
+   "kategorija": "hapsenje",
+   "naslov": "VJT u Novom Sadu žaliće se na ukidanje pritvora Patriku Dridu i Nebojši Maksimoviću",
+   "sazetak": "Tužilaštvo je 3. decembra primilo rešenja Višeg suda u Novom Sadu kojima je ukinut pritvor sadašnjem i bivšem dekanu Fakulteta sporta, osumnjičenim za štetu od 19,5 miliona dinara budžetu Vojvodine. Traži produženje pritvora: za N. M. zbog opasnosti od uticaja na svedoke, a za P. D. i zbog opasnosti od ponavljanja dela.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost/",
+   "id": "v776"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 40,
+   "izvor": "RTS",
+   "kategorija": "program",
+   "naslov": "Studentska lista najavljuje novi sistem izvršenja: izvršitelji da rade za platu, a ne za profit",
+   "sazetak": "Neda Kokora iz Studentske liste rekla je u emisiji RTS-a da će sistem izvršenja biti temeljno promenjen radi zaštite jedinog doma, na osnovama humanosti, pravičnosti i odgovornosti. Komora javnih izvršitelja ističe da sistem izvršenja sudskih odluka mora da postoji.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6098593/kad-naplata-duga-ugrozi-jedini-dom--studentska-lista-izvrsitelji-ce-raditi-za-platu-a-ne-za-profit.html",
+   "id": "v783"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 38,
+   "izvor": "N1 / Danas",
+   "kategorija": "korupcija",
+   "naslov": "Beograd ostaje: Direkcija raspisala tri nabavke od 65 miliona evra za 14 kružnih raskrsnica",
+   "sazetak": "Udruženje navodi da je Direkcija za građevinsko zemljište i izgradnju Beograda raspisala tri javne nabavke vredne 7,6 milijardi dinara za kružne raskrsnice (Autokomanda, Novi Beograd, saobraćajnica T6), dok se novac za održavanje grada i plate obezbeđuje iz republičkog budžeta, i traži da se to spreči. Reč je o navodima udruženja; Grad se nije oglasio.",
+   "url": "https://n1info.rs/vesti/beograd-ostaje-spreciti-sapica-da-potrosi-jos-65-miliona-evra-za-neplanske-kruzne-raskrsnice/",
+   "id": "v782"
   },
   {
    "datum": "2026-12-03",
@@ -7758,11 +7878,12 @@
     "https://www.rtv.rs/sr_lat/politika/izbori-za-predsednika-republike-predlozi-kandidata-najkasnije-20-dana-pre-glasanja_1761562.html",
     "https://studenti.org.rs/vesti/nas_predsednik/",
     "https://www.rts.rs/lat/vesti/politika/6093988/brnabic-nema-uslova-za-fer-izbore-odluka-o-ucescu-na-skupstini-sns-a-13-decembra.html",
-    "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/"
+    "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao; Ana Brnabić zalaže se za bojkot SNS-a.",
-   "osobe": "Aleksandar Čupić · RIK · Radomir Saičić",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra.",
+   "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
    "tip": "izbori",
@@ -7774,12 +7895,28 @@
     "https://n1info.rs/vesti/izbori-skupstina-srbije-vlada-rokovi/"
    ],
    "naslov": "Krajnji rok za konstituisanje Narodne skupštine",
-   "opis": "Rok od 30 dana počeo je da teče 5. novembra, proglašenjem konačnih rezultata. 8. nov: Ana Brnabić zakazala konstitutivnu sednicu za 17. novembar. Posle konstituisanja teče rok od 90 dana za formiranje vlade.",
+   "opis": "Rok od 30 dana počeo je da teče 5. novembra, proglašenjem konačnih rezultata. 8. nov: Ana Brnabić zakazala konstitutivnu sednicu za 17. novembar. Skupština je konstituisana 17. novembra, pre isteka roka, pa je od tog dana počeo da teče rok od 90 dana za izbor vlade (do 15. februara 2027).",
    "osobe": "Ana Brnabić · Narodna skupština",
    "red": 70,
-   "status": "najavljeno",
+   "status": "zvanicno",
    "tip": "izbori",
    "id": "h66"
+  },
+  {
+   "datum": "2026-12-03",
+   "red": 80,
+   "tip": "korak",
+   "status": "zvanicno",
+   "naslov": "Skupštinski Odbor za finansije traži od Vlade u tehničkom mandatu da odustane od prevremene otplate kredita UAE",
+   "opis": "Predsednik Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava Dejan Šoškić saopštio je da je odbor pismom zatražio od predsednika Vlade u tehničkom mandatu da se sa dnevnog reda skine prevremena otplata kredita od oko milijardu dolara Fondu za razvoj Abu Dabija (rok otplate je decembar 2027). Na sednicu odbora u utorak pozvani su ministar finansija Siniša Mali, guvernerka NBS Jorgovanka Tabaković i predsednik Fiskalnog saveta Blagoje Paunović. Pokret Kreni-Promeni je zbog iste isplate podneo krivičnu prijavu TOK-u.",
+   "osobe": "Dejan Šoškić · Odbor za finansije · Siniša Mali · Vlada u tehničkom mandatu",
+   "iznos": "≈ 1 mlrd. $",
+   "izvori": [
+    "https://www.rts.rs/lat/vesti/politika/6098686/dejan-soskic-odbor-za-finansije-kredit-uae.html",
+    "https://www.rtv.rs/sr_lat/politika/soskic-odbor-za-finansije-trazi-da-vlada-skine-s-dnevnog-reda-prevremenu-otplatu-kredita-uae_1763549.html",
+    "https://www.rtv.rs/sr_lat/politika/kreni-promeni-podnosi-krivicnu-prijavu-trazi-hitnu-obustavu-isplate-abu-dabiju_1763380.html"
+   ],
+   "id": "h125"
   },
   {
    "datum": "2026-12-03",
@@ -8203,10 +8340,11 @@
     "https://www.rts.rs/lat/vesti/drustvo/6088952/patrik-drid-razresenje.html",
     "https://razglas-news.com/2026/11/20/nastavno-naucno-vece-dif-a-jednoglasno-za-razresenje-dekana-patrika-drida/",
     "https://www.rts.rs/lat/vesti/drustvo/6090216/patrik-drid-razresen-duznosti-savet-fakulteta-novi-sad.html",
-    "https://razglas-news.com/2026/12/02/patrik-drid-izlazi-iz-pritvora/"
+    "https://razglas-news.com/2026/12/02/patrik-drid-izlazi-iz-pritvora/",
+    "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost/"
    ],
    "naslov": "Uhapšeni sadašnji i bivši dekan Fakulteta sporta u Novom Sadu zbog štete pokrajinskom budžetu",
-   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su lišeni slobode P. D. i N. M. zbog sumnje na zloupotrebu službenog položaja: prostor u vlasništvu AP Vojvodine izdavan je u zakup, a novac nije uplaćen u budžet Pokrajine već je potrošen na isplate zaposlenima, uz ugovore vođene kao „organizacija sportskih aktivnosti”. N1 i Razglas navode da je reč o dekanu Patriku Dridu i bivšem dekanu Nebojši Maksimoviću. 17. nov: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i Višem sudu u Novom Sadu predložilo pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela; prema Razglasu, sud im je odredio pritvor do 30 dana. 20. nov: Nastavno-naučno veće fakulteta jednoglasno je usvojilo predlog za razrešenje dekana Drida. 23. nov: Savet fakulteta razrešio je Drida (15 za, 1 protiv), a za v.d. dekana izabran je Borislav Obradović. 2. dec: prema Tanjugu, Drid je pušten iz pritvora; za Maksimovića to nije objavljeno.",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su lišeni slobode P. D. i N. M. zbog sumnje na zloupotrebu službenog položaja: prostor u vlasništvu AP Vojvodine izdavan je u zakup, a novac nije uplaćen u budžet Pokrajine već je potrošen na isplate zaposlenima, uz ugovore vođene kao „organizacija sportskih aktivnosti”. N1 i Razglas navode da je reč o dekanu Patriku Dridu i bivšem dekanu Nebojši Maksimoviću. 17. nov: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i Višem sudu u Novom Sadu predložilo pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela; prema Razglasu, sud im je odredio pritvor do 30 dana. 20. nov: Nastavno-naučno veće fakulteta jednoglasno je usvojilo predlog za razrešenje dekana Drida. 23. nov: Savet fakulteta razrešio je Drida (15 za, 1 protiv), a za v.d. dekana izabran je Borislav Obradović. 2–3. dec: Viši sud u Novom Sadu ukinuo je pritvor obojici osumnjičenih; VJT je najavilo žalbu i traži produženje pritvora.",
    "osobe": "Patrik Drid · Nebojša Maksimović · Fakultet sporta i fizičkog vaspitanja, Univerzitet u Novom Sadu",
    "red": 70,
    "status": "zvanicno",
@@ -9235,10 +9373,12 @@
    "izvori": [
     "https://n1info.rs/vesti/tuzilastvo-za-organizovani-kriminal-zatrazilo-hitno-dostavljanje-svih-dokumenata-o-vucicevim-pomilovanjima/",
     "https://www.rtv.rs/sr_lat/drustvo/tuzilastvo-za-organizovani-kriminal-krenulo-u-proveru-postupaka-pomilovanja-49-lica-od-strane-bivseg-predsednika_1755374.html",
-    "https://n1info.rs/vesti/tok-za-n1-proveravamo-moguca-krivicna-dela-u-vezi-sa-pomilovanjima-hitno-trazeni-spisi-od-sudova/"
+    "https://n1info.rs/vesti/tok-za-n1-proveravamo-moguca-krivicna-dela-u-vezi-sa-pomilovanjima-hitno-trazeni-spisi-od-sudova/",
+    "https://www.rtv.rs/sr_lat/drustvo/jtok-preuzeo-dokumentaciju-o-vucicevim-pomilovanjima_1763530.html",
+    "https://razglas-news.com/2026/12/03/tuzilastvo-iz-predsednistva-i-ministarstva-pravde-preuzelo-dokumentaciju-o-pomilovanjima/"
    ],
    "naslov": "TOK traži dokumentaciju o pomilovanjima 49 lica",
-   "opis": "Tužilaštvo za organizovani kriminal zatražilo je od Ministarstva pravde da hitno dostavi podatke o postupcima pomilovanja i abolicije koje je objavio bivši predsednik, imena lica, povezanost sa aktivnim postupcima pred TOK-om i prepisku sa kabinetom predsednika. 6. nov: TOK je za N1 naveo da je od viših sudova u Beogradu, Novom Sadu i Nišu hitno zatražio spise protiv 49 pomilovanih, radi utvrđivanja eventualnog osnova sumnje. Ministarstvo pravde nije odgovorilo na zahtev, pa je upućena urgencija sa rokom do 9. novembra.",
+   "opis": "Tužilaštvo za organizovani kriminal zatražilo je od Ministarstva pravde da hitno dostavi podatke o postupcima pomilovanja i abolicije koje je objavio bivši predsednik, imena lica, povezanost sa aktivnim postupcima pred TOK-om i prepisku sa kabinetom predsednika. 6. nov: TOK je za N1 naveo da je od viših sudova u Beogradu, Novom Sadu i Nišu hitno zatražio spise protiv 49 pomilovanih, radi utvrđivanja eventualnog osnova sumnje. Ministarstvo pravde nije odgovorilo na zahtev, pa je upućena urgencija sa rokom do 9. novembra. 2. dec: prema Nova.rs (prenose RTV i Razglas), JTOK je iz Generalnog sekretarijata predsednika Republike i Ministarstva pravde izuzeo dokumentaciju o pomilovanjima i još nekoliko slučajeva; tužilaštvo to nije zvanično saopštilo.",
    "osobe": "Aleksandar Vučić · TOK · Ministarstvo pravde",
    "red": 90,
    "status": "zvanicno",
@@ -9644,9 +9784,9 @@
    "id": "o02"
   },
   {
-   "azurirano": "2026-11-15",
+   "azurirano": "2026-12-04",
    "datum": "2026-10-29",
-   "napomena": "30. okt: Kuzmanović najavio raskid preplaćenih i koruptivnih ugovora u građevinarstvu; Expo se nastavlja uz preispitivanje. 2. nov: studenti u Nišu traže obustavu radova na brzoj pruzi kroz Pantelej (≈ 300 mil. €) dok se ne ispitaju ugovori i dozvole; Kuzmanović (RTV) najavio proveru svih aktuelnih infrastrukturnih projekata. 12. nov: Sanja Fric najavila hitno formiranje nezavisne komisije za reviziju javnih investicija, počev od ugovora u okviru Ekspa. 14. nov: program „Privreda i finansije” predviđa da svaki državni ugovor bude javan (ceo tekst, cene i bodovanje na Portalu javnih nabavki), crnu listu na tri godine, nacionalni cenovnik javnih radova i referentne cene, a za tekuće projekte objavu stvarne cene od strane DRI i nezavisnog revizora.",
+   "napomena": "30. okt: Kuzmanović najavio raskid preplaćenih i koruptivnih ugovora u građevinarstvu; Expo se nastavlja uz preispitivanje. 2. nov: studenti u Nišu traže obustavu radova na brzoj pruzi kroz Pantelej (≈ 300 mil. €) dok se ne ispitaju ugovori i dozvole; Kuzmanović (RTV) najavio proveru svih aktuelnih infrastrukturnih projekata. 12. nov: Sanja Fric najavila hitno formiranje nezavisne komisije za reviziju javnih investicija, počev od ugovora u okviru Ekspa. 14. nov: program „Privreda i finansije” predviđa da svaki državni ugovor bude javan (ceo tekst, cene i bodovanje na Portalu javnih nabavki), crnu listu na tri godine, nacionalni cenovnik javnih radova i referentne cene, a za tekuće projekte objavu stvarne cene od strane DRI i nezavisnog revizora. 4. dec: Kuzmanović (Insajder) kaže da plan za prvih 100 dana predviđa stručnu radnu grupu za proveru zakonitosti i opravdanosti svih kapitalnih projekata, raskid koruptivnih ugovora i prekid ugovaranja preko međudržavnih sporazuma. Vlada još nije formirana.",
    "naslov": "Preispitivanje svih ugovora i javnih nabavki",
    "opis": "U skladu sa zakonom, posle formiranja vlasti.",
    "status": "najavljeno",
@@ -9746,9 +9886,9 @@
    "id": "o13"
   },
   {
-   "azurirano": "2026-11-30",
+   "azurirano": "2026-12-04",
    "datum": "2026-11-02",
-   "napomena": "28. nov: studentski pokret ponovo apelovao na izvršitelje da se uzdrže od prinudnih iseljenja iz jedinih domova (povod: najavljeno iseljenje porodice Peruničić na Novom Beogradu). 29. nov: Komora javnih izvršitelja odgovorila da dužnici već mogu da traže od suda izuzeće jedinog doma. Izmena zakona još nije predložena.",
+   "napomena": "28. nov: studentski pokret ponovo apelovao na izvršitelje da se uzdrže od prinudnih iseljenja iz jedinih domova (povod: najavljeno iseljenje porodice Peruničić na Novom Beogradu). 29. nov: Komora javnih izvršitelja odgovorila da dužnici već mogu da traže od suda izuzeće jedinog doma. 3. dec: Neda Kokora (Studentska lista) najavila je na RTS-u temeljnu promenu sistema izvršenja, u kome bi izvršitelji radili „za platu, a ne za profit”. Izmena zakona još nije predložena.",
    "naslov": "Zaštita jedinog doma: izmena Zakona o izvršenju i obezbeđenju",
    "opis": "Studentska lista najavljuje izmenu Zakona o izvršenju i obezbeđenju radi zaštite jedinog doma domaćinstva, sudske kontrole i sprečavanja zloupotreba u postupcima izvršenja.",
    "status": "najavljeno",
@@ -9835,12 +9975,13 @@
    "id": "o22"
   },
   {
-   "azurirano": "2026-11-19",
+   "azurirano": "2026-12-04",
    "datum": "2026-11-19",
    "naslov": "Obustava partijskog zapošljavanja i zapošljavanje u javnom sektoru samo putem javnih konkursa",
    "opis": "Studentska lista traži hitnu obustavu svih novih zapošljavanja u javnim preduzećima i ustanovama do nezavisne provere kadrovskog stanja i sistematizacije, a potom zapošljavanje isključivo kroz javne i transparentne konkurse na osnovu stručnosti; najavljuje i odgovornost rukovodilaca koji su sprovodili partijska zapošljavanja.",
    "status": "najavljeno",
    "url": "https://studenti.org.rs/vesti/kofer_ne_ugovor/",
+   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. Komisija se nije oglasila.",
    "id": "o23"
   },
   {
