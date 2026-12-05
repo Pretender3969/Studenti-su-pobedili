@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-05T06:49+00:00",
+ "generisano": "2026-12-05T15:14+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -39,6 +39,56 @@
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-12-05",
+   "red": 85,
+   "izvor": "Nova.rs / N1",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: JTOK pozvao Nenada Stefanovića i više tužilaca VJT na saslušanje u svojstvu osumnjičenih 11. decembra",
+   "sazetak": "Prema nezvaničnim saznanjima Nova.rs, Javno tužilaštvo za organizovani kriminal zakazalo je za 11. decembar saslušanje glavnog tužioca VJT u Beogradu i tužilaca koji su radili na sedam predmeta označenih kao sporni u izveštaju Komisije Vrhovnog javnog tužilaštva (među njima „zvučni top”, pretres Rektorata i „Vista Rika”), zbog sumnje na zloupotrebu položaja. Među pozvanima su, prema portalu, i Miodrag Marković i Aleksandar Milošević; JTOK to nije zvanično saopštio.",
+   "url": "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/",
+   "id": "v803"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 60,
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "SPS predao RIK-u potpise za kandidaturu Ivice Dačića za predsednika",
+   "sazetak": "SPS je predala potpise podrške za kandidaturu Ivice Dačića na izborima 27. decembra; RIK treba da proveri njihovu valjanost. Dačić je rekao da će se suprotstavljati politici nove izvršne vlasti. Rok za podnošenje kandidatura ističe 6. decembra u ponoć.",
+   "url": "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/",
+   "id": "v804"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 55,
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Krstić: Odbor za kontrolu službi bezbednosti ispitaće „bot centar” u vojnom objektu i rad BIA i VBA",
+   "sazetak": "Predsednik skupštinskog Odbora za kontrolu službi bezbednosti Mitar Krstić (Studentska lista) rekao je za N1 da stranački bot centar o kojem je govorio Novica Antić „definitivno postoji” i da će Odbor, na osnovu podataka VBA, utvrditi šta se u njemu radilo. Najavio je skoro sednice i traženje izveštaja službi, uz nadzor njihove političke neutralnosti.",
+   "url": "https://n1info.rs/vesti/mitar-krstic-bot-centar-vojni-objekat-novica-antic-sns-odbor/",
+   "id": "v806"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 45,
+   "izvor": "Nova.rs / N1",
+   "kategorija": "korupcija",
+   "naslov": "Nova.rs: fond Vista Rika tužio dve Macurine firme, traži oko 2,3 milijarde dinara odštete",
+   "sazetak": "Prema Nova.rs, Vista Rika je pred Privrednim sudom u Beogradu tužila Alta group i Alta Retail tražeći 2.295.586.712 dinara (oko 20 mil. €), koliko joj je, prema portalu, ostalo zarobljeno u Alta banci, uz predlog privremene mere zabrane raspolaganja nepokretnostima. Direktorka fonda nije želela da komentariše; Davor Macura je u pritvoru.",
+   "url": "https://n1info.rs/vesti/novars-vista-rika-tuzila-dve-firme-davora-macure-trazi-odstetu-od-20-miliona-evra/",
+   "id": "v807"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 40,
+   "izvor": "N1 / Beta",
+   "kategorija": "izbori",
+   "naslov": "Karić prijavio 10.000 potpisa za kandidaturu, Mihajlović predaje u nedelju; radikali pozivaju na bojkot",
+   "sazetak": "Bogoljub Karić saopštio je da je prikupio 10.000 potpisa za predsedničku kandidaturu i da je u toku provera dokumentacije, a Zorana Mihajlović očekuje da potpise preda 6. decembra. Srpska radikalna stranka neće učestvovati na izborima i poziva građane na bojkot.",
+   "url": "https://n1info.rs/vesti/bogoljub-karic-prikupio-10000-potpisa-za-predsednicku-kandidaturu-u-toku-provera-dokumentacije/",
+   "id": "v805"
+  },
   {
    "datum": "2026-12-04",
    "red": 90,
@@ -8070,10 +8120,11 @@
     "https://www.rts.rs/lat/vesti/politika/6093988/brnabic-nema-uslova-za-fer-izbore-odluka-o-ucescu-na-skupstini-sns-a-13-decembra.html",
     "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/",
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html",
-    "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/"
+    "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/",
+    "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u. 5. dec: SPS je predala RIK-u potpise za kandidaturu Ivice Dačića; Bogoljub Karić je prijavio 10.000 potpisa, Mihajlović najavljuje predaju 6. decembra, a SRS poziva na bojkot.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -8113,12 +8164,13 @@
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”.",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zagorka Dolovac",
    "izvori": [
     "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
     "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/",
-    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1525/"
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1525/",
+    "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/"
    ],
    "id": "h128"
   },
