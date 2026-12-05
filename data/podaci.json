@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-04T15:15+00:00",
+ "generisano": "2026-12-05T06:49+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -81,6 +81,16 @@
   },
   {
    "datum": "2026-12-04",
+   "red": 66,
+   "izvor": "Razglas / N1",
+   "kategorija": "hapsenje",
+   "naslov": "Odbijene žalbe: Dragan J. Vučićević ostaje u pritvoru do 25. decembra",
+   "sazetak": "Branilac Dragoslav Ljubičanović potvrdio je da su odbijene žalbe na rešenje o pritvoru do 30 dana vlasniku i glavnom uredniku Informera, uhapšenom 25. novembra zbog sumnje na izazivanje panike i nereda i ometanje pravde. Odbrana tvrdi da u predmetu deset dana nije preduzeta nijedna radnja i govori o političkom pritisku; to je njen stav.",
+   "url": "https://razglas-news.com/2026/12/04/vucicevic-ostaje-u-pritvoru-odbijena-zalba/",
+   "id": "v795"
+  },
+  {
+   "datum": "2026-12-04",
    "red": 65,
    "izvor": "VJT Novi Sad",
    "kategorija": "hapsenje",
@@ -91,6 +101,26 @@
   },
   {
    "datum": "2026-12-04",
+   "red": 62,
+   "izvor": "Forbes Srbija",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu donela odluku o dokapitalizaciji Banke Poštanska štedionica",
+   "sazetak": "Prema Forbes Srbija, Vlada je na predlog NBS usvojila odluku o dokapitalizaciji banke; iznos nije objavljen, a Forbes je ranije, nezvanično, pisao o 20–25 milijardi dinara. Država istovremeno organizuje prevremeni otkup državnih obveznica, kojih je banka krajem septembra imala za više od 130 milijardi dinara.",
+   "url": "https://forbes.n1info.rs/vesti/vlada-srbije-donela-odluku-o-dokapitalizaciji-postanske-stedionice/",
+   "id": "v796"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 58,
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Ističe rok za kandidature za predsednika: u žrebu za redni broj zasad samo Radomir Saičić",
+   "sazetak": "Rok za podnošenje kandidatura RIK-u ističe 6. decembra u ponoć, a do 4. decembra niko osim Saičića nije predao 10.000 potpisa. SNS je odlučio da ne učestvuje na izborima 27. decembra; prema zakonu, izbori se održavaju i sa jednim kandidatom.",
+   "url": "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/",
+   "id": "v797"
+  },
+  {
+   "datum": "2026-12-04",
    "red": 55,
    "izvor": "VJT u Beogradu",
    "kategorija": "institucije",
@@ -98,6 +128,16 @@
    "sazetak": "Glavni tužilac VJT u Beogradu usvojio je zahtev branilaca osumnjičenog S.V. (građenje bez građevinske dozvole) za izuzeće svih tužilaca i tužilačkih saradnika Trećeg OJT, navodeći da je glavna tužiteljka tog tužilaštva već izuzeta i da je Treće OJT 2. decembra objavilo neistinito saopštenje. Predmeti su povereni Prvom OJT.",
    "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1523/",
    "id": "v788"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 52,
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović podneo disciplinsku prijavu protiv glavne tužiteljke Trećeg OJT; odluku disciplinskog tužioca VST naziva „skandaloznom”",
+   "sazetak": "Glavni tužilac VJT u Beogradu prijavio je disciplinskom tužiocu VST Ivanu Stojiljković Pomoriški zbog četiri saopštenja (13. nov – 2. dec) u kojima ga je, kako navodi, neosnovano optužila za favorizovanje osumnjičenih u predmetima „Hotel Jugoslavija” i „Belgrade Eye”. U drugom saopštenju VJT je predlog za disciplinski postupak protiv Stefanovića i šest tužilaca ocenilo kao „skandalozan i neosnovan” pokušaj zastrašivanja tužilaca.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1524/",
+   "id": "v798"
   },
   {
    "datum": "2026-12-04",
@@ -118,6 +158,16 @@
    "sazetak": "Prema Ministarstvu finansija, završeno je oko 92% građevinskih radova, a ključevi paviljona biće predati učesnicima u januaru; Siniša Mali navodi probleme zbog izgubljenih garancija posle likvidacije Alta banke. Poslanik Studentske liste Vladan Kuzmanović rekao je da EXPO kasni zbog korupcije i nesposobnosti bivše vlasti.",
    "url": "https://n1info.rs/vesti/vlada-u-tehnickom-mandatu-usvojila-izvestaj-o-ekspu-danas-ce-biti-prosledjen-skupstini/",
    "id": "v789"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 48,
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "RTS: Milan Srdić jedini ovlašćen da rukovodi Informativnim programom; advokat kaže da je odluka obavezujuća",
+   "sazetak": "Sektor za ljudske resurse RTS-a saopštio je da je posle razrešenja Borivoja Uskokovića jedino v.d. glavnog urednika Milan Srdić ovlašćen da organizuje rad i izdaje radne naloge u Informativnom programu. Advokat RTS-a Slobodan Kremenjak ocenjuje da je odluka obavezujuća za zaposlene, iako je sud može poništiti.",
+   "url": "https://n1info.rs/vesti/advokat-rts-a-odluka-o-imenovanju-srdica-za-v-d-glavnog-urednika-obavezujuca-za-zaposlene/",
+   "id": "v799"
   },
   {
    "datum": "2026-12-04",
@@ -171,6 +221,16 @@
   },
   {
    "datum": "2026-12-04",
+   "red": 38,
+   "izvor": "RTV / Razglas",
+   "kategorija": "program",
+   "naslov": "Bakić: Studentska lista neće podsticati sukobe među narodima i neće priznati nezavisnost Kosova",
+   "sazetak": "Predsednik poslaničke grupe Studentske liste Jovo Bakić rekao je da će lista podržavati teritorijalni integritet BiH i da Kosovo neće priznati. Milorad Dodik je odgovorio da „Srbija nije što i Jovo Bakić”.",
+   "url": "https://www.rtv.rs/sr_lat/politika/bakic-necemo-ucestvovati-u-podsticanju-sukoba-medju-narodima-tzv.-kosovo-necemo-priznati_1763850.html",
+   "id": "v800"
+  },
+  {
+   "datum": "2026-12-04",
    "red": 32,
    "izvor": "RTV",
    "kategorija": "institucije",
@@ -178,6 +238,26 @@
    "sazetak": "Na sednici 4. decembra Vlada u tehničkom mandatu usvojila je uredbe kojima se za još tri meseca zadržava režim ograničenja cena hleba i umanjenje akciza na naftne derivate.",
    "url": "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/vlada-srbije-ostaje-ogranicenje-cena-hleba-i-smanjenja-akciza-na-naftne-derivate_1763688.html",
    "id": "v794"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 32,
+   "izvor": "N1 / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Vesna Čitaković Đurišić izabrana za gradonačelnicu Užica glasovima 35 od 67 odbornika",
+   "sazetak": "Kandidatkinju odborničkih grupa SNS, SPS i Zdrave Srbije podržalo je 35 odbornika, a opozicija nije učestvovala u glasanju. Na prvom pokušaju 23. novembra nije izabrana jer joj je nedostajao jedan glas; prethodna gradonačelnica podnela je ostavku početkom novembra.",
+   "url": "https://n1info.rs/vesti/vesna-djurisic-nova-gradonacelnica-uzica-odbornici-opozicije-nisu-ucestvovali-u-glasanju/",
+   "id": "v801"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 30,
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Građani Samoša podneli krivičnu prijavu protiv predsednika opštine Kovačica zbog deponije",
+   "sazetak": "Neformalna grupa „Samoš protiv deponije” prijavila je Petra Višnjičkog jer, kako navodi, ne poštuje odluku Ustavnog suda kojom je opštinska odluka o deponiji iz 2012. proglašena nezakonitom; deponija gori više od sedam godina. Reč je o navodima podnosilaca; odgovor predsednika opštine nije objavljen.",
+   "url": "https://n1info.rs/vesti/krivicna-prijava-protiv-predsednika-opstine-kovacica-zbog-deponije-u-samosu/",
+   "id": "v802"
   },
   {
    "datum": "2026-12-03",
@@ -7989,10 +8069,11 @@
     "https://studenti.org.rs/vesti/nas_predsednik/",
     "https://www.rts.rs/lat/vesti/politika/6093988/brnabic-nema-uslova-za-fer-izbore-odluka-o-ucescu-na-skupstini-sns-a-13-decembra.html",
     "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/",
-    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html"
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html",
+    "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -8032,11 +8113,12 @@
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac.",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zagorka Dolovac",
    "izvori": [
     "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
-    "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/"
+    "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/",
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1525/"
    ],
    "id": "h128"
   },
@@ -8155,10 +8237,11 @@
     "https://www.rts.rs/lat/vesti/hronika/6092743/dragan-j-vucicevic-saslusanje.html",
     "https://n1info.rs/vesti/tuzilastvo-predlozilo-pritvor-za-dragana-j-vucicevica/",
     "https://www.rts.rs/lat/vesti/hronika/6093467/dragan-j-vucicevic-pritvor-30-dana-informer.html",
-    "https://n1info.rs/vesti/vucicevicu-odredjen-pritvor-do-30-dana-njegov-advokat-na-putu-je-ka-cz-u/"
+    "https://n1info.rs/vesti/vucicevicu-odredjen-pritvor-do-30-dana-njegov-advokat-na-putu-je-ka-cz-u/",
+    "https://n1info.rs/vesti/odbijene-zalbe-advokata-vucicevic-ostaje-u-pritvoru/"
    ],
    "naslov": "Uhapšen vlasnik TV Informer Dragan J. Vučićević",
-   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela.",
+   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra.",
    "osobe": "Dragan J. Vučićević · TV Informer · Drugo OJT Beograd",
    "red": 90,
    "status": "zvanicno",
