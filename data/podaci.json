@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-05T15:14+00:00",
+ "generisano": "2026-12-06T06:47+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -40,6 +40,26 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-06",
+   "red": 62,
+   "izvor": "RTS / N1",
+   "kategorija": "izbori",
+   "naslov": "U ponoć ističe rok za kandidature za predsednika; Mihajlović, Nestorović i Karić predaju potpise danas",
+   "sazetak": "Rok za podnošenje kandidatura za izbore 27. decembra ističe 6. decembra u ponoć. RIK je dosad proglasio kandidaturu Radomira Saičića, a potpise je predao i Ivica Dačić (SPS); Zorana Mihajlović, Branimir Nestorović i Pokret Snaga Srbije (Bogoljub Karić) najavili su predaju potpisa 6. decembra.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html",
+   "id": "v812"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 40,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "RTS: u biračkom spisku gotovo 900.000 ljudi više od procene Zavoda za statistiku",
+   "sazetak": "Zbog neusklađenih državnih evidencija u biračkom spisku je gotovo 900.000 ljudi više nego u proceni broja stanovnika; većini birača nije upisan broj stana, a u bazi je i oko 1.500 osoba starijih od sto godina, kao i grupni i dupli upisi.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6099936/biracki-spisak.html",
+   "id": "v814"
+  },
+  {
    "datum": "2026-12-05",
    "red": 85,
    "izvor": "Nova.rs / N1",
@@ -71,6 +91,26 @@
   },
   {
    "datum": "2026-12-05",
+   "red": 52,
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Radnici Puteva Srbije pokazali poruke direktora sektora o organizovanju odlazaka na mitinge SNS",
+   "sazetak": "Zaposleni u Putevima Srbije pokazali su N1 poruke koje su, kako tvrde, dobili od direktora Sektora za naplatu putarine Darka Savića, sa zahtevom da se formira spisak od 3.000 ljudi za skup „Ne damo Srbiju” 12. aprila i da se organizuju autobusi za skup SNS u Nišu. Savić tvrdi da nikoga nije terao na angažovanje za SNS; reč je o navodima zaposlenih.",
+   "url": "https://n1info.rs/vesti/da-skupimo-i-formiramo-spisak-sa-3000-ljudi-radnici-puteva-srbije-pokazali-poruke-direktora-sektora-o-organizovanju-mitinga-sns-a/",
+   "id": "v809"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 50,
+   "izvor": "VJT Novi Sad",
+   "kategorija": "hapsenje",
+   "naslov": "Određen pritvor zastupnici udruženja „Proakta” osumnjičenoj za štetu od 11,4 miliona dinara Novom Sadu i Vojvodini",
+   "sazetak": "Posle saslušanja u Posebnom odeljenju za suzbijanje korupcije VJT u Novom Sadu, Viši sud u Novom Sadu je na predlog tužilaštva odredio pritvor osumnjičenoj J.J. zbog opasnosti od uticaja na svedoke i ponavljanja krivičnog dela. Tereti se za produženu zloupotrebu položaja odgovornog lica u vezi sa 14 projekata finansiranih od Grada i Pokrajine.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/5-12-2026-saopstenje-za-javnost/",
+   "id": "v808"
+  },
+  {
+   "datum": "2026-12-05",
    "red": 45,
    "izvor": "Nova.rs / N1",
    "kategorija": "korupcija",
@@ -88,6 +128,36 @@
    "sazetak": "Bogoljub Karić saopštio je da je prikupio 10.000 potpisa za predsedničku kandidaturu i da je u toku provera dokumentacije, a Zorana Mihajlović očekuje da potpise preda 6. decembra. Srpska radikalna stranka neće učestvovati na izborima i poziva građane na bojkot.",
    "url": "https://n1info.rs/vesti/bogoljub-karic-prikupio-10000-potpisa-za-predsednicku-kandidaturu-u-toku-provera-dokumentacije/",
    "id": "v805"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 40,
+   "izvor": "N1 / FoNet",
+   "kategorija": "mediji",
+   "naslov": "Advokat 97 građana podneo dopune prijava protiv Vučićevića, tvrdi da Informer uklanja snimke „Kolegijuma”",
+   "sazetak": "Advokat Ivan S. Petrović podneo je 3. decembra Drugom OJT i VJT u Beogradu dopune krivičnih prijava protiv Dragana J. Vučićevića zbog sumnje na uništavanje dokaza i izazivanje nacionalne, rasne i verske mržnje. Redakcija Informera tvrdi da se snimci uklanjaju po sudskoj presudi i da su optužbe neistinite.",
+   "url": "https://n1info.rs/vesti/advokat-97-gradjana-tvrdi-da-je-informer-uklonio-snimke-kolegijuma-podneo-dopune-prijava-protiv-vucicevica/",
+   "id": "v810"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 35,
+   "izvor": "Razglas / RTS",
+   "kategorija": "izbori",
+   "naslov": "Saičić u Majdanpeku: odlazeća vlast opstruiše, pozvao građane da izađu na predsedničke izbore",
+   "sazetak": "Predsednički kandidat grupe građana „Studenti ponovo pobeđuju” Radomir Saičić rekao je da pobeda na parlamentarnim izborima nije kraj i da odlazeća vlast, kako tvrdi, opstruiše novu vlast, navodeći kao primer neposipanje ulica solju. Pozvao je građane da izađu na izbore 27. decembra.",
+   "url": "https://razglas-news.com/2026/12/05/saicic-parlamentarni-izbori-nisu-bili-kraj-nismo-ni-preuzeli-vlast-a-vec-nas-opstruisu/",
+   "id": "v811"
+  },
+  {
+   "datum": "2026-12-05",
+   "red": 30,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "RIK doneo odluku o načinu glasanja birača sa Kosova i Metohije na predsedničkim izborima",
+   "sazetak": "Republička izborna komisija je na sednici 5. decembra donela odluku o načinu na koji će birači sa teritorije AP Kosovo i Metohija ostvariti biračko pravo na izborima 27. decembra.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026.html",
+   "id": "v815"
   },
   {
    "datum": "2026-12-04",
@@ -238,6 +308,16 @@
    "sazetak": "Ministarstvo odbrane i Vojska Srbije ocenili su kao „netačne i zlonamerne” navode nedeljnika Radar o navodnoj upotrebi manevarske municije i pripremi vanrednog stanja tokom izbora 25. oktobra, tvrdeći da ih iznose bivši pripadnici sistema odbrane.",
    "url": "https://n1info.rs/vesti/ministarstvo-odbrane-odbacuje-planu-panika-izbori/",
    "id": "v791"
+  },
+  {
+   "datum": "2026-12-04",
+   "red": 45,
+   "izvor": "RTV / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Šaip Kamberi prvi Albanac na čelu skupštinskog odbora — predsednik Odbora za ljudska i manjinska prava",
+   "sazetak": "Novoizabrani predsednik Odbora za ljudska i manjinska prava i ravnopravnost polova Šaip Kamberi rekao je da je funkciju prihvatio kao odgovor na pozitivan signal Studentske liste albanskoj zajednici. Najavio je rad na pitanjima iz Plana od sedam tačaka iz 2013: pasivizacija adresa, integracija Albanaca u institucije, priznavanje diploma sa Kosova i službena upotreba albanskog jezika.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kamberi-prvi-albanac-na-celu-skupstinskog-odbora-za-ljudska-i-manjinska-prava-velika-cast-i-odgovornost_1763743.html",
+   "id": "v813"
   },
   {
    "datum": "2026-12-04",
@@ -8121,10 +8201,11 @@
     "https://n1info.rs/vesti/rik-proglasila-predsednicku-kandidaturu-radomira-saicica/",
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html",
     "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/",
-    "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/"
+    "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u. 5. dec: SPS je predala RIK-u potpise za kandidaturu Ivice Dačića; Bogoljub Karić je prijavio 10.000 potpisa, Mihajlović najavljuje predaju 6. decembra, a SRS poziva na bojkot.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u. 5. dec: SPS je predala RIK-u potpise za kandidaturu Ivice Dačića; Bogoljub Karić je prijavio 10.000 potpisa, a SRS poziva na bojkot; RIK je doneo odluku o načinu glasanja birača sa KiM. 6. dec: poslednji dan roka; predaju potpisa najavili su Zorana Mihajlović, Branimir Nestorović i Pokret Snaga Srbije (Karić).",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -8180,11 +8261,12 @@
    "tip": "hapsenje",
    "status": "zvanicno",
    "naslov": "Novi Sad: uhapšena zastupnica udruženja „Proakta” zbog 11,4 miliona dinara za projekte koji nisu sprovedeni",
-   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu lišena je slobode J.J., zastupnica udruženja „Proakta”, zbog sumnje na produženu zloupotrebu položaja odgovornog lica. Prema tužilaštvu, udruženju je Grad Novi Sad i AP Vojvodina dodelili novac za 14 projekata, koji nisu realizovani, a podnošeni su lažni izveštaji o utrošku. Određeno joj je zadržavanje do 48 sati.",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu lišena je slobode J.J., zastupnica udruženja „Proakta”, zbog sumnje na produženu zloupotrebu položaja odgovornog lica. Prema tužilaštvu, udruženju je Grad Novi Sad i AP Vojvodina dodelili novac za 14 projekata, koji nisu realizovani, a podnošeni su lažni izveštaji o utrošku. Određeno joj je zadržavanje do 48 sati. 5. dec: posle saslušanja Viši sud u Novom Sadu je na predlog tužilaštva odredio pritvor zbog opasnosti od uticaja na svedoke i ponavljanja krivičnog dela.",
    "osobe": "J.J. · udruženje „Proakta” · VJT Novi Sad",
    "iznos": "≈ 11,4 mil. RSD",
    "izvori": [
-    "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost-2/"
+    "https://novisad.vjt.rs/aktuelnosti/3-12-2026-saopstenje-za-javnost-2/",
+    "https://novisad.vjt.rs/aktuelnosti/5-12-2026-saopstenje-za-javnost/"
    ],
    "id": "h127"
   },
@@ -10547,6 +10629,18 @@
    "uloga": "Predsednica Odbora za odbranu i unutrašnje poslove",
    "url": "https://www.rts.rs/lat/vesti/politika/6097524/formirano-jos-18-skupstinskih-odbora.html",
    "id": "f27"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za ljudska i manjinska prava i ravnopravnost polova",
+   "ime": "Šaip Kamberi",
+   "lista": "Albanska koalicija",
+   "status": "izabran",
+   "od": "2026-12-04",
+   "red": 42,
+   "napomena": "Prvi Albanac na čelu skupštinskog odbora; jedini odbor koji ne vodi Studentska lista.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kamberi-prvi-albanac-na-celu-skupstinskog-odbora-za-ljudska-i-manjinska-prava-velika-cast-i-odgovornost_1763743.html",
+   "id": "f28"
   },
   {
    "ime": "Stanko Fuštar",
