@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-06T06:47+00:00",
+ "generisano": "2026-12-06T15:13+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -51,6 +51,66 @@
   },
   {
    "datum": "2026-12-06",
+   "red": 60,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Stefanović: nisam dobio poziv JTOK-a, pozive za saslušanje zasad dobila tri tužioca",
+   "sazetak": "Glavni tužilac VJT u Beogradu Nenad Stefanović rekao je za N1 da nije dobio poziv za saslušanje pred JTOK-om i da je za navodno zakazano saslušanje saznao iz medija, a da su pozive, po obaveznom uputstvu vrhovnog javnog tužioca, zasad dobila tri javna tužioca. Očekuje da i vrhovna javna tužiteljka Zagorka Dolovac, protiv koje je podneo krivičnu prijavu, bude pozvana kao osumnjičena.",
+   "url": "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/",
+   "id": "v816"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 55,
+   "izvor": "RTS",
+   "kategorija": "bezbednost",
+   "naslov": "Tepić traži istragu letova na dan izbora; Prince Aviation: na letu za Atinu bio samo jedan putnik",
+   "sazetak": "Potpredsednica SSP Marinika Tepić zatražila je od JTOK-a i SBPOK-a da ispitaju pet privatnih letova iz Srbije u 24 sata oko izbornog dana, među njima let aviona Prince Aviation za Atinu sa, kako tvrdi, 12 putnika i let službenog aviona Republike Srpske kojim je, prema njenoj sumnji, iz Srbije izveden Zvonko Veselinović. Prince Aviation tvrdi da je avion YU-RDA za Atinu leteo sa jednim putnikom, a vratio se prazan; reč je o navodima koje nadležni nisu potvrdili.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6100234/marinika-tepic-sumnjivi-letovi-izborni-dan.html",
+   "id": "v817"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 52,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Zorana Mihajlović predala RIK-u 10.110 potpisa za predsedničku kandidaturu; Branko Pavlović nije skupio potpise",
+   "sazetak": "Grupa građana „Zorana Mihajlović – Odbrana slobode” predala je RIK-u 10.110 potpisa za izbore 27. decembra, a Mihajlović kaže da će prikupljati još potpisa za slučaj da neki ne budu validni. Branko Pavlović saopštio je da nije uspeo da skupi 10.000 potpisa. Rok za kandidature ističe 6. decembra u ponoć.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100202/zorana-mihajlovic-predala-potpise-za-kandidaturu-za-predsednicke-izbore.html",
+   "id": "v818"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 50,
+   "izvor": "RTS / FoNet",
+   "kategorija": "mediji",
+   "naslov": "Bubnjević: Odbor za kulturu i informisanje pokreće izbor devetog člana Saveta REM i imenovanje Programskog saveta RTS",
+   "sazetak": "Predsednik skupštinskog Odbora za kulturu i informisanje Slobodan Bubnjević rekao je da je sudbina RTS-a od prvorazrednog značaja i da će Odbor u okviru svojih nadležnosti raditi na stabilizaciji javnog servisa: ponovo pokreće postupak predlaganja nedostajućeg, devetog člana Saveta REM (koji bira Upravni odbor RTS), a na narednoj sednici baviće se imenovanjem Programskog saveta RTS, koji trenutno ne postoji.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6100240/bubnjevic-sudbina-rts-a-od-prvorazrednog-znacaja-potrebno-je-stabilizovati-javni-servis.html",
+   "id": "v819"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 48,
+   "izvor": "N1 / Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: Vrhovno javno tužilaštvo zatražilo spise predmeta o nasilju na Šabačkom mostu 2021.",
+   "sazetak": "Prema portalu Nova.rs, Vrhovno javno tužilaštvo zatražilo je od nadležnog tužilaštva u Šapcu spise predmeta formiranog povodom nasilja nad građanima na Šabačkom mostu 2021. DS, koja je devet dana ranije tražila kontrolu zakonitosti postupanja OJT u Šapcu, pozdravila je taj korak i traži da se utvrdi ko je organizovao napad i naredio povlačenje policije. VJT to nije zvanično saopštilo.",
+   "url": "https://n1info.rs/vesti/ds-pet-godina-nakon-nasilja-na-sabackom-mostu-konacno-se-ispituje-postupanje-tuzilastva/",
+   "id": "v821"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 45,
+   "izvor": "RTS",
+   "kategorija": "program",
+   "naslov": "Saičić u Kruševcu: neće biti revolucionarne pravde, zalaže se za lustraciju i ispitivanje porekla imovine",
+   "sazetak": "Predsednički kandidat Studentske liste Radomir Saičić rekao je da će oni koji su počinili krivična dela biti procesuirani uz pravično suđenje, a da se za one čija se dela ne mogu formalno dokazati zalaže za lustraciju, odnosno zabranu vršenja javnih funkcija najmanje deset godina, kao i za ispitivanje porekla imovine i oduzimanje nezakonito stečene.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100225/radomir-saicic-predsednicki-izbori-2026-kampanja.html",
+   "id": "v820"
+  },
+  {
+   "datum": "2026-12-06",
    "red": 40,
    "izvor": "RTS",
    "kategorija": "izbori",
@@ -58,6 +118,16 @@
    "sazetak": "Zbog neusklađenih državnih evidencija u biračkom spisku je gotovo 900.000 ljudi više nego u proceni broja stanovnika; većini birača nije upisan broj stana, a u bazi je i oko 1.500 osoba starijih od sto godina, kao i grupni i dupli upisi.",
    "url": "https://www.rts.rs/lat/vesti/politika/6099936/biracki-spisak.html",
    "id": "v814"
+  },
+  {
+   "datum": "2026-12-06",
+   "red": 30,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Studenti uklanjali led kod bolnica u akciji „Koridor 2.0” i pozvali nadležne da održavaju puteve",
+   "sazetak": "Studentski pokret organizovao je u Beogradu akciju posipanja soli i uklanjanja leda kod Urgentnog centra, bolnica, porodilišta i pešačkih prelaza, uz poziv građanima, zborovima, veteranima i bajkerima da se pridruže. U saopštenju su ocenili da je stanje na putevima „nedopustivo i opasno” i pozvali nadležne službe da izvršavaju zakonsku obavezu zimskog održavanja.",
+   "url": "https://www.rtv.rs/sr_lat/politika/studentski-pokret-u-akciji-koridor-2.0-zajedno-protiv-leda_1764150.html",
+   "id": "v822"
   },
   {
    "datum": "2026-12-05",
@@ -8245,13 +8315,14 @@
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio.",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zagorka Dolovac",
    "izvori": [
     "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
     "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1525/",
-    "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/"
+    "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/",
+    "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/"
    ],
    "id": "h128"
   },
@@ -10276,9 +10347,9 @@
    "id": "o15"
   },
   {
-   "azurirano": "2026-11-05",
+   "azurirano": "2026-12-06",
    "datum": "2026-11-04",
-   "napomena": "Izjava kandidata za Newsmax Balkans; nacrt zakona nije predstavljen.",
+   "napomena": "6. dec: predsednički kandidat Radomir Saičić založio se za zabranu vršenja javnih funkcija najmanje 10 godina za one koji su pomagali bivši režim, uz ispitivanje porekla imovine; nacrt zakona nije predstavljen.",
    "naslov": "Zakon o lustraciji",
    "opis": "Studentska lista zalaže se za donošenje zakona o lustraciji, navodi kandidat Dejan Šoškić.",
    "status": "najavljeno",
