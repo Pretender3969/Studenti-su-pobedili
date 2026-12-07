@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-06T15:13+00:00",
+ "generisano": "2026-12-07T08:46+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -40,6 +40,46 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-07",
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Istekao rok za kandidature: proglašeni Saičić i Dačić, RIK odlučuje o Mihajlović, Kariću i Nestoroviću",
+   "red": 72,
+   "sazetak": "Rok za predaju kandidatura za izbore 27. decembra istekao je u ponoć 6. decembra. RIK je proglasio kandidature Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”) i Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije), a potpise su poslednjeg dana predali i Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović (20 minuta pred ponoć). Branko Pavlović i Borislav Antonijević nisu prikupili potpise; žreb za redosled je najkasnije do 11. decembra.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100448/u-ponoc-istekao-rok-za-prijavu-za-ucesce-na-predsednickim-izborima--do-sada-potvrdjena-dva-kandidata.html",
+   "id": "v823"
+  },
+  {
+   "datum": "2026-12-07",
+   "izvor": "RTV / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Šoškić: Odbor za finansije 8. decembra o otplati kredita UAE, razmatraće i predloge za izbor i opoziv",
+   "red": 55,
+   "sazetak": "Predsednik Odbora za finansije Dejan Šoškić rekao je da će odbor, u okviru nadležnosti, razmatrati i predloge za izbor i opoziv izabranih lica; upitan o odgovornosti guvernerke Jorgovanke Tabaković, rekao je da će odgovorna lica biti pozivana da daju potpune informacije. Na dnevnom redu sednice 8. decembra je informisanje o mogućoj prevremenoj otplati kredita UAE i pokretanje izbora Komisije za hartije od vrednosti.",
+   "url": "https://www.rtv.rs/sr_lat/politika/soskic-odbor-ce-razmatrati-predloge-za-izbor-i-opoziv-izabranih-lica_1764305.html",
+   "id": "v827"
+  },
+  {
+   "datum": "2026-12-07",
+   "izvor": "Razglas",
+   "kategorija": "institucije",
+   "naslov": "Pet skupštinskih odbora zaseda 7. decembra: REM i RTS, zahtev „Ziđin Majninga”, cena struje",
+   "red": 38,
+   "sazetak": "Odbor za kulturu i informisanje razmatra pokretanje izbora devetog člana Saveta REM i rad REM-a i RTS-a, Odbor za zaštitu životne sredine zahtev kompanije „Ziđin Majning” upućen ministarstvu, a Odbor za privredu cenu struje i obrazovanje pododbora za energetiku i rudarstvo. Zasedaju i administrativni odbor i Odbor za poljoprivredu.",
+   "url": "https://razglas-news.com/2026/12/07/zaseda-vise-odbora-skupstine-srbije/",
+   "id": "v828"
+  },
+  {
+   "datum": "2026-12-07",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Pravnici i profesori traže zaštitu novinarki Danice Vučenić i Žakline Tatalović od najavljenih krivičnih prijava",
+   "red": 30,
+   "sazetak": "Jedanaest pravnika, profesora i javnih ličnosti (među njima Vesna Rakić Vodinelić i Vida Petrović Škero) pozvalo je medije i novinarska udruženja da stanu u zaštitu dve novinarke povodom najave krivične prijave protiv njih i pokušaja njihovog izjednačavanja sa Draganom J. Vučićevićem.",
+   "url": "https://n1info.rs/vesti/grupa-javnih-licnosti-ne-dozvoliti-da-danicu-vucenic-i-tatalovic-izjednace-sa-vucicevicem/",
+   "id": "v831"
+  },
+  {
    "datum": "2026-12-06",
    "red": 62,
    "izvor": "RTS / N1",
@@ -48,6 +88,16 @@
    "sazetak": "Rok za podnošenje kandidatura za izbore 27. decembra ističe 6. decembra u ponoć. RIK je dosad proglasio kandidaturu Radomira Saičića, a potpise je predao i Ivica Dačić (SPS); Zorana Mihajlović, Branimir Nestorović i Pokret Snaga Srbije (Bogoljub Karić) najavili su predaju potpisa 6. decembra.",
    "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html",
    "id": "v812"
+  },
+  {
+   "datum": "2026-12-06",
+   "izvor": "Studenti",
+   "kategorija": "bezbednost",
+   "naslov": "Poslanički klub Studentske liste: nekoliko poslanika dobilo pretnje smrću, traži se hitna reakcija institucija",
+   "red": 62,
+   "sazetak": "Poslanički klub saopštio je da su nekoliko poslanika i poslanica proteklih dana bili izloženi ozbiljnim pretnjama, uključujući pretnje smrću, ugrožavanje bezbednosti članova porodica i oštećenje imovine, i da su o pojedinim slučajevima obavešteni nadležni organi. Imena poslanika i detalji nisu objavljeni; policija i tužilaštvo se nisu oglasili.",
+   "url": "https://studenti.org.rs/vesti/poslanicki_klub/",
+   "id": "v824"
   },
   {
    "datum": "2026-12-06",
@@ -91,6 +141,16 @@
   },
   {
    "datum": "2026-12-06",
+   "izvor": "Studenti",
+   "kategorija": "institucije",
+   "naslov": "Studentski pokret: „Studentska lista nije na vlasti” – izvršna vlast i dalje kod odlazeće vlade",
+   "red": 50,
+   "sazetak": "U tekstu na sajtu studenti navode da je Studentska lista preuzela zakonodavnu vlast, ali da je izvršna vlast i dalje u rukama odlazećeg režima, i da se vlada ne formira ishitreno jer je u toku demokratski proces unutar pokreta, u ustavnom roku od 90 dana. Poslanik Aleksandar Baucal napisao je da brza odluka nije nužno i dobra odluka.",
+   "url": "https://studenti.org.rs/vesti/nismovlastjos/",
+   "id": "v829"
+  },
+  {
+   "datum": "2026-12-06",
    "red": 48,
    "izvor": "N1 / Nova.rs",
    "kategorija": "institucije",
@@ -98,6 +158,16 @@
    "sazetak": "Prema portalu Nova.rs, Vrhovno javno tužilaštvo zatražilo je od nadležnog tužilaštva u Šapcu spise predmeta formiranog povodom nasilja nad građanima na Šabačkom mostu 2021. DS, koja je devet dana ranije tražila kontrolu zakonitosti postupanja OJT u Šapcu, pozdravila je taj korak i traži da se utvrdi ko je organizovao napad i naredio povlačenje policije. VJT to nije zvanično saopštilo.",
    "url": "https://n1info.rs/vesti/ds-pet-godina-nakon-nasilja-na-sabackom-mostu-konacno-se-ispituje-postupanje-tuzilastva/",
    "id": "v821"
+  },
+  {
+   "datum": "2026-12-06",
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "VJT: smrt studentkinje Filozofskog fakulteta iz marta nije posledica krivičnog dela",
+   "red": 48,
+   "sazetak": "Više javno tužilaštvo u Beogradu saopštilo je da je posle provera i više veštačenja zaključeno da smrt M.Ž. 26. marta 2026. nije nastupila kao posledica krivičnog dela koje se goni po službenoj dužnosti, i da iz poštovanja privatnosti porodice neće iznositi druge okolnosti. Bivši predsednik Vučić slučaj je tada nazvao ubistvom.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1526/",
+   "id": "v825"
   },
   {
    "datum": "2026-12-06",
@@ -118,6 +188,26 @@
    "sazetak": "Zbog neusklađenih državnih evidencija u biračkom spisku je gotovo 900.000 ljudi više nego u proceni broja stanovnika; većini birača nije upisan broj stana, a u bazi je i oko 1.500 osoba starijih od sto godina, kao i grupni i dupli upisi.",
    "url": "https://www.rts.rs/lat/vesti/politika/6099936/biracki-spisak.html",
    "id": "v814"
+  },
+  {
+   "datum": "2026-12-06",
+   "izvor": "RTS / Studenti",
+   "kategorija": "izbori",
+   "naslov": "RIK: u inostranstvu 79 biračkih mesta, glasanje od 7 do 20 časova po lokalnom vremenu",
+   "red": 40,
+   "sazetak": "RIK je odredio biračka mesta u inostranstvu za predsedničke izbore, uz glasanje od 7 do 20 časova po lokalnom vremenu; u SAD, Kanadi, Brazilu, Velikoj Britaniji, Irskoj i Portugaliji glasa se 26. decembra. Prijavilo se oko 25.000 birača (studenti navode 24.545). RTS i N1 navode 79 mesta, a saopštenje studenata 81 mesto u 38 država.",
+   "url": "https://studenti.org.rs/vesti/dijasporaponovo/",
+   "id": "v826"
+  },
+  {
+   "datum": "2026-12-06",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Vučić u britanskom Telegrafu: u Srbiji atmosfera straha, tvrdi da je dobio upozorenja o pretnjama po život",
+   "red": 35,
+   "sazetak": "Šef poslaničke grupe „Srbija pobeđuje” Aleksandar Vučić u autorskom tekstu tvrdi da se posle izbora proširila atmosfera straha, da je novinar odveden u zatvor, da investitori razmatraju odlazak i da su ga obaveštajni izvori upozorili na pretnje po život. Reč je o njegovim tvrdnjama.",
+   "url": "https://www.rtv.rs/sr_lat/politika/vucic-srbija-je-danas-u-teskoj-situaciji-ali-je-nikada-necu-napustiti_1764251.html",
+   "id": "v830"
   },
   {
    "datum": "2026-12-06",
@@ -8272,15 +8362,32 @@
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6098495/glavni-odbor-sns-a-odlucio-da-stranka-ne-ucestvuje-na-predsednickim-izborima.html",
     "https://n1info.rs/vesti/predsednicki-izbori-kandidati-predsednik/",
     "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/",
-    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html"
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html",
+    "https://n1info.rs/vesti/ivica-dacic-proglasen-za-kandidata-za-predsednika-predao-vise-od-16000-potpisa/",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100448/u-ponoc-istekao-rok-za-prijavu-za-ucesce-na-predsednickim-izborima--do-sada-potvrdjena-dva-kandidata.html"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. Do 4. decembra, prema N1, niko osim Saičića nije predao potpise RIK-u. 5. dec: SPS je predala RIK-u potpise za kandidaturu Ivice Dačića; Bogoljub Karić je prijavio 10.000 potpisa, a SRS poziva na bojkot; RIK je doneo odluku o načinu glasanja birača sa KiM. 6. dec: poslednji dan roka; predaju potpisa najavili su Zorana Mihajlović, Branimir Nestorović i Pokret Snaga Srbije (Karić).",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović, o čijim kandidaturama RIK odlučuje u roku od 48 sati; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). Žreb za redosled na listi kandidata najkasnije do 11. decembra.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
    "tip": "izbori",
    "id": "h119"
+  },
+  {
+   "datum": "2026-12-06",
+   "izvori": [
+    "https://studenti.org.rs/vesti/poslanicki_klub/",
+    "https://n1info.rs/vesti/pojedini-poslanici-studentske-liste-dobili-pretnje-od-nadleznih-institucija-traze-procesuiranje-odgovornih/",
+    "https://www.rtv.rs/sr_lat/politika/studentska-lista-upucene-ozbiljne-pretnje-poslanicima-obavesteni-nadlezni-organi_1764247.html"
+   ],
+   "naslov": "Pretnje smrću poslanicima Studentske liste",
+   "opis": "Poslanički klub Studentske liste saopštio je da je nekoliko poslanika i poslanica proteklih dana bilo izloženo ozbiljnim pretnjama, uključujući pretnje smrću, ugrožavanje bezbednosti članova porodica i oštećenje imovine; o pojedinim slučajevima obavešteni su nadležni organi. Imena i pojedinosti nisu objavljeni, a policija i tužilaštvo se nisu oglasili.",
+   "osobe": "Poslanički klub Studentska lista",
+   "red": 60,
+   "status": "navod",
+   "tip": "incident",
+   "id": "h129"
   },
   {
    "datum": "2026-12-05",
@@ -10357,11 +10464,12 @@
    "id": "o16"
   },
   {
-   "azurirano": "2026-11-06",
+   "azurirano": "2026-12-07",
    "datum": "2026-11-06",
+   "napomena": "6–7. dec: predsednik skupštinskog Odbora za kulturu i informisanje Slobodan Bubnjević (Studentska lista) najavio je ponovno pokretanje postupka predlaganja devetog člana Saveta REM; tačka je na dnevnom redu sednice Odbora 7. decembra. Član još nije izabran.",
    "naslov": "Izbor devetog člana Saveta REM-a",
    "opis": "Marko Đenadić naveo je izbor devetog člana REM-a kao jedan od prioriteta nove skupštinske većine.",
-   "status": "najavljeno",
+   "status": "u_toku",
    "url": "https://www.rtv.rs/sr_lat/politika/djenadic-studentska-lista-ima-vise-kandidata-za-predsednika-i-premijera-ali-o-imenima-ne-govorimo_1756962.html",
    "id": "o17"
   },
