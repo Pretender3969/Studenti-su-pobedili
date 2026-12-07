@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-07T08:46+00:00",
+ "generisano": "2026-12-07T15:17+00:00",
  "stanje": {
   "azurirano": "2026-12-02",
   "izbori": "2026-10-25",
@@ -51,6 +51,56 @@
   },
   {
    "datum": "2026-12-07",
+   "red": 72,
+   "izvor": "Beta / Razglas",
+   "kategorija": "institucije",
+   "naslov": "Baucal: četiri formalna kandidata za premijera, razgovara se i o Dejanu Šoškiću",
+   "sazetak": "Poslanik Studentske liste Aleksandar Baucal rekao je agenciji Beta da su formalni kandidati za premijera Sanja Fric, Jugoslav Gašić, Milica Vasiljević Blagojević i Vesna Spasojević Brkić, a da se razgovara o opciji da kandidat bude i Dejan Šoškić. Prema njegovim rečima, 127 poslanika Studentske liste predložilo je Studentskom pokretu da razmotri veći broj kandidata.",
+   "url": "https://razglas-news.com/2026/12/07/baucal-imamo-cetiri-kandidata-za-premijera-razgovara-se-o-opciji-da-soskic-bude-jedan-od-njih/",
+   "id": "v834"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 70,
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "Penzionisani glavni poreski inspektor prijavio TOK-u Sinišu Malog zbog softvera za Poresku upravu od skoro 50 miliona evra",
+   "sazetak": "Duško Vuksanović podneo je krivične prijave protiv ministra finansija Siniše Malog, direktorke Poreske uprave Dragane Marković i pomoćnika direktora Rada Ševića, tvrdeći da su netransparentnim ugovorom iz januara 2026. sa američkom firmom Fast Enterprises (sistem „SiTax”) oštetili državu za 63 miliona evra i ugrozili informacionu bezbednost. Reč je o navodima podnosioca; tužilaštvo i prijavljeni se nisu oglasili.",
+   "url": "https://n1info.rs/vesti/glavni-poreski-inspektor-u-penziji-podneo-krivicnu-prijavu-protiv-malog-poreska-na-zahtev-ministra-kupila-americki-softver-za-skoro-50-miliona-evra/",
+   "id": "v843"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 66,
+   "izvor": "Danas / N1",
+   "kategorija": "hapsenje",
+   "naslov": "Predsednik opštine Inđija Marko Gašić podneo ostavku iz pritvora",
+   "sazetak": "Marko Gašić (SNS), uhapšen 8. novembra zbog sumnje na zloupotrebe u JP „Inđija put”, podneo je ostavku na mesto predsednika opštine; zvanični razlozi nisu poznati. Pritvor od 30 dana ističe mu 8. decembra, kada sud odlučuje o produženju. Direktor JP „Inđija put” Uroš Trifunović ostavku je podneo pre dve nedelje.",
+   "url": "https://n1info.rs/vesti/predsednik-opstine-indjija-iz-pritvora-podneo-ostavku/",
+   "id": "v842"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 64,
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović podneo TOK-u krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića",
+   "sazetak": "Glavni tužilac VJT u Beogradu prijavio je disciplinskog tužioca Visokog saveta tužilaštva zbog sumnje na zloupotrebu službenog položaja: navodi da je tužiocima VJT uskratio pravo na odbranu jer je disciplinski postupak pokrenuo dan posle zahteva za izjašnjenje, iako se predmeti ne nalaze u VJT, i da je postupao pod pritiskom Zagorke Dolovac i predsednika Komisije VJT Gorana Ilića. Reč je o tvrdnjama iz prijave.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/podneta-krivicna-prijava-protiv-disciplinskog-tuzioca-vst/",
+   "id": "v845"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 60,
+   "izvor": "Studenti",
+   "kategorija": "institucije",
+   "naslov": "Studentski pokret: formiranje ozbiljne vlade ne svodi se na imena, u toku izbor mandatara i rad na Zakonu o ministarstvima",
+   "sazetak": "U saopštenju „Promena ne dolazi preko noći” studenti navode da odluke donose promišljeno i bez podleganja pritisku spekulacija, da se paralelno priprema novi Zakon o ministarstvima i bira mandatar, a potom ministri, kroz široku komunikaciju unutar pokreta. Podsećaju da je ustavni rok 90 dana od konstituisanja Skupštine i da je prošla tek prva trećina tog perioda.",
+   "url": "https://studenti.org.rs/vesti/promena_noc/",
+   "id": "v833"
+  },
+  {
+   "datum": "2026-12-07",
    "izvor": "RTV / FoNet",
    "kategorija": "institucije",
    "naslov": "Šoškić: Odbor za finansije 8. decembra o otplati kredita UAE, razmatraće i predloge za izbor i opoziv",
@@ -61,6 +111,96 @@
   },
   {
    "datum": "2026-12-07",
+   "red": 55,
+   "izvor": "RTV",
+   "kategorija": "mediji",
+   "naslov": "REM usvojio pravilnik o izboru upravnih odbora RTS-a i RTV-a i izrekao TV Pink meru zabrane oglašavanja",
+   "sazetak": "Savet REM jednoglasno je usvojio Pravilnik o postupku imenovanja članova upravnih odbora javnih medijskih servisa. TV Pink izrečena je jednodnevna zabrana oglašavanja od 18 do 21 čas zbog emisije „Državnik – vreme uspona” (13. oktobar), koju je REM ocenio kao prikrivenu predizbornu propagandu, i pokrenuta prekršajna prijava zbog emisije „Vreme odluke”.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/rem-usvojio-pravilnik-o-postupku-imenovanja-clanova-upravnih-odbora-javnih-servisa;-mera-zabrane-za-tv-pink-upozorenje-za-tv-k1-i-tanjug_1764371.html",
+   "id": "v838"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 55,
+   "izvor": "N1 / Razglas",
+   "kategorija": "bezbednost",
+   "naslov": "Zvezdanović podneo JTOK-u novu prijavu protiv direktora BIA Orlića, traži njegovo hapšenje",
+   "sazetak": "Bivši inspektor BIA Milan Zvezdanović tvrdi da je BIA mogla uzastopnim pokretanjem postupaka pred različitim tužilaštvima da zaobilazi zakonsko ograničenje trajanja tajnog nadzora studenata i građana, u nekim slučajevima i do oko dve godine, i traži uporednu analizu svih naredbi o posebnim dokaznim radnjama. Reč je o navodima podnosioca; JTOK i BIA se nisu oglasili.",
+   "url": "https://razglas-news.com/2026/12/07/bivsi-inspektor-bia-podneo-krivicnu-prijavu-protiv-orlica-zbog-prisluskivanja-studenata-i-gradana/",
+   "id": "v844"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 52,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Izveštaj Vlade u tehničkom mandatu: održavanje EXPO 2027 „ozbiljno dovedeno u pitanje”",
+   "sazetak": "Ministarstvo finansija objavilo je izveštaj o pripremama za EXPO 2027, usvojen 4. decembra, u kome se navodi da administrativni postupci kasne najmanje mesec dana, da je broj radnika na gradilištu posle izbora smanjen za oko 20%, da su zbog garancija Alta banke raskinuta tri ugovora i da je rok za paviljone pomeren na 23. decembar. Vlada poziva novu većinu da posle formiranja vlade zauzme jasan stav o održavanju izložbe.",
+   "url": "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/ministarstvo-finansija-objavilo-izvestaj-o-ekspu-odrzavanje-izlozbe-ozbiljno-dovedeno-u-pitanje_1764490.html",
+   "id": "v836"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 50,
+   "izvor": "Insajder / RTV",
+   "kategorija": "bezbednost",
+   "naslov": "MUP: autor pretnje mejlom Čupiću nije identifikovan, druge prijave poslanika Studentske liste nisu primljene",
+   "sazetak": "MUP je Insajderu odgovorio da policija zbog korišćenja servisa za anonimizaciju još nije identifikovala osobu koja je mejlom pretila predsedniku Skupštine Aleksandru Čupiću, o čemu je obavešteno Posebno odeljenje VJT za visokotehnološki kriminal. Povodom saopštenja Studentske liste o pretnjama poslanicima, MUP navodi da nema evidentiranih drugih prijava, ali da su neke možda podnete direktno tužilaštvu.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/mup-ispitujemo-pretnju-mejlom-cupicu-druge-prijave-poslanika-studentske-liste-nismo-primili_1764429.html",
+   "id": "v841"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 50,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Zorani Mihajlović nedostaje 208 valjanih potpisa, ima 48 sati da ih dostavi RIK-u",
+   "sazetak": "Zorana Mihajlović saopštila je da joj za predsedničku kandidaturu nedostaje još 208 valjanih potpisa podrške i da ima rok od 48 sati da ih dostavi. Do isteka roka za kandidature proglašeni su Radomir Saičić i Ivica Dačić, a RIK odlučuje i o kandidaturama Bogoljuba Karića i Branimira Nestorovića.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100598/zorana-mihajlovic-predsednik-izbori.html",
+   "id": "v846"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 48,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Kreni-Promeni: NBS i Državno pravobranilaštvo dali negativna mišljenja o prevremenoj otplati kredita UAE",
+   "sazetak": "Prema saopštenju pokreta Kreni-Promeni, Narodna banka Srbije i Državno pravobranilaštvo dali su negativna mišljenja o predlogu prevremene otplate milijardu dolara Fondu za razvoj Abu Dabija, a predlog zaključka nije ni stigao do sednice Vlade. Pokret očekuje da JTOK, kome je 3. decembra podneo prijavu, ispita motive i odgovornost; NBS i pravobranilaštvo to nisu javno potvrdili.",
+   "url": "https://www.rtv.rs/sr_lat/politika/kreni-promeni-o-pokusaju-prevremenog-vracanja-milijarde-dolara-abu-dabiju-ocekujemo-da-tuzilastvo-ispita-motive-i-odgovornost_1764382.html",
+   "id": "v840"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 42,
+   "izvor": "Razglas / RTV",
+   "kategorija": "institucije",
+   "naslov": "Odbor za zaštitu životne sredine traži od Vlade preispitivanje dozvola za rudarska istraživanja u Boru, Majdanpeku i Zaječaru",
+   "sazetak": "Odbor je zatražio od Vlade u tehničkom mandatu informacije o odobrenim i planiranim rudarskim aktivnostima, od Ministarstva zaštite životne sredine preispitivanje postupanja na lokaciji Malka Golaja i primene propisa o rudarskom otpadu, i na narednu sednicu pozvao ministarku Saru Pavkov. Razmatran je i zahtev kompanije Ziđin za proširenje aktivnosti kod Brestovca i Metovnice, kao i plan reorganizacije ministarstva (prenos sektora voda).",
+   "url": "https://razglas-news.com/2026/12/07/odbor-za-zastitu-zivotne-sredine-trazi-preispitivanje-dozvola-za-rudarska-istrazivanja-u-boru-majdanpeku-i-zajecaru/",
+   "id": "v839"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 40,
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Administrativni odbor novčano kaznio Vučića, Brnabić i druge poslanike „Srbija pobeđuje”, kao i Jova Bakića",
+   "sazetak": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja izrekao je kazne zbog opomena sa konstitutivne sednice: Aleksandru Vučiću (jednoglasno) i Jovu Bakiću (7 za, 1 protiv, 1 uzdržan) po 10% plate, odnosno 13.078 dinara. Ana Brnabić kažnjena je tri puta po 10%, Samir Tandir i Miloš Stojković po 20%, a Milenko Jovanov, Nina Kuburović i Vjerica Radeta po 10%.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6100865/odbor-kazne-skupstine-.html",
+   "id": "v832"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 40,
+   "izvor": "Nova ekonomija / Razglas",
+   "kategorija": "korupcija",
+   "naslov": "Nova ekonomija: beogradska Hitna pomoć radila za privatne klinike, a radnike plaćala novcem RFZO",
+   "sazetak": "Prema dokumentima do kojih je došla Nova ekonomija, Zavod za urgentnu medicinsku pomoć Beograda potpisivao je ugovore sa privatnim klinikama i za komercijalne angažmane na manifestacijama, za koje je angažovao radnike iz redovnih smena i plate isplaćivao iz sredstava obaveznog zdravstvenog osiguranja. Reč je o nalazima redakcije; Zavod se, prema prenetom tekstu, nije oglasio.",
+   "url": "https://razglas-news.com/2026/12/07/nova-ekonomija-hitna-pomoc-radila-za-privatnike-a-plate-isplacivala-od-rfzo/",
+   "id": "v848"
+  },
+  {
+   "datum": "2026-12-07",
    "izvor": "Razglas",
    "kategorija": "institucije",
    "naslov": "Pet skupštinskih odbora zaseda 7. decembra: REM i RTS, zahtev „Ziđin Majninga”, cena struje",
@@ -68,6 +208,36 @@
    "sazetak": "Odbor za kulturu i informisanje razmatra pokretanje izbora devetog člana Saveta REM i rad REM-a i RTS-a, Odbor za zaštitu životne sredine zahtev kompanije „Ziđin Majning” upućen ministarstvu, a Odbor za privredu cenu struje i obrazovanje pododbora za energetiku i rudarstvo. Zasedaju i administrativni odbor i Odbor za poljoprivredu.",
    "url": "https://razglas-news.com/2026/12/07/zaseda-vise-odbora-skupstine-srbije/",
    "id": "v828"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 38,
+   "izvor": "N1 / RTV",
+   "kategorija": "mediji",
+   "naslov": "Odbor za kulturu odložio izbor devetog člana Saveta REM do konstituisanja nacionalnih saveta manjina",
+   "sazetak": "Odbor za kulturu i informisanje odlučio je da postupak predlaganja devetog člana Saveta REM pokrene posle 15. decembra, jer je od 23 nacionalna saveta konstituisan samo romski. Odbor je odbio predlog poslanika Nebojše Bakareca (SNS) da se na dnevni red stavi osuda pritvaranja Dragana J. Vučićevića.",
+   "url": "https://n1info.rs/vesti/odbor-postupak-deveti-clan-savet-rem-nacionalni-saveti-manjina/",
+   "id": "v837"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 38,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "EPP 8. decembra razmatra jednogodišnju suspenziju SNS-a",
+   "sazetak": "Prema saopštenju SNS-a, Politička skupština Evropske narodne stranke razmatraće u Briselu predlog da SNS bude suspendovan iz aktivnosti EPP na godinu dana, uz rok za primenu preporuka; članstvo ne bi prestalo. Delegaciju SNS predvodi Ana Brnabić.",
+   "url": "https://n1info.rs/vesti/epp-sutra-razmatra-jednogodisnju-suspenziju-sns/",
+   "id": "v847"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 35,
+   "izvor": "RTV / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Pastor: SVM bi mogao biti deo vladajuće većine ako se dogovore programska opredeljenja",
+   "sazetak": "Poslanik SVM Balint Pastor rekao je da je ulazak u većinu moguć ako manjinske stranke budu pozvane na konsultacije i postigne se programski dogovor, ali da lično vidi „jako male šanse” za to. SVM nastavlja saradnju sa SNS-om na lokalnom nivou, a na republičkom zavisi od buduće vlade.",
+   "url": "https://www.rtv.rs/sr_lat/politika/pastor-mogucnost-da-svm-bude-deo-vladajuce-vecine-ako-se-dogovore-programska-opredeljenja_1764486.html",
+   "id": "v835"
   },
   {
    "datum": "2026-12-07",
@@ -8364,10 +8534,11 @@
     "https://n1info.rs/vesti/ivica-dacic-predaje-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima/",
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6099958/ko-ce-u-predsednicku-trku--do-ponoci-rok-za-podnosenje-kandidatura.html",
     "https://n1info.rs/vesti/ivica-dacic-proglasen-za-kandidata-za-predsednika-predao-vise-od-16000-potpisa/",
-    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100448/u-ponoc-istekao-rok-za-prijavu-za-ucesce-na-predsednickim-izborima--do-sada-potvrdjena-dva-kandidata.html"
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100448/u-ponoc-istekao-rok-za-prijavu-za-ucesce-na-predsednickim-izborima--do-sada-potvrdjena-dva-kandidata.html",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100598/zorana-mihajlovic-predsednik-izbori.html"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović, o čijim kandidaturama RIK odlučuje u roku od 48 sati; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). Žreb za redosled na listi kandidata najkasnije do 11. decembra.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnose se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Kandidature su najavili i Ivica Dačić (SPS) i Zorana Mihajlović, a Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović, o čijim kandidaturama RIK odlučuje u roku od 48 sati; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 7. dec: Zorana Mihajlović saopštila je da joj nedostaje 208 valjanih potpisa i da ima rok od 48 sati da ih dostavi. Žreb za redosled na listi kandidata najkasnije do 11. decembra.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -8375,14 +8546,29 @@
    "id": "h119"
   },
   {
+   "datum": "2026-12-07",
+   "red": 65,
+   "tip": "prijava",
+   "status": "navod",
+   "naslov": "Krivična prijava TOK-u protiv ministra finansija Siniše Malog zbog softvera „SiTax” za Poresku upravu",
+   "opis": "Penzionisani glavni poreski inspektor Duško Vuksanović podneo je Tužilaštvu za organizovani kriminal krivične prijave protiv Siniše Malog, direktorke Poreske uprave Dragane Marković i pomoćnika direktora za transformaciju Rada Ševića. Tvrdi da su od 2023. u netransparentnom postupku pripremili, a u januaru 2026. zaključili ugovor sa američkom firmom Fast Enterprises LLC o uvođenju sistema „SiTax”, čime je država, prema njemu, oštećena za 63 miliona evra, uz pristup bazi Poreske uprave stranom izvođaču bez bezbednosnih revizija. Reč je o navodima podnosioca; tužilaštvo se nije oglasilo.",
+   "osobe": "Siniša Mali · Dragana Marković · Rade Šević · Poreska uprava · Duško Vuksanović",
+   "iznos": "≈ 63 mil. €",
+   "izvori": [
+    "https://n1info.rs/vesti/glavni-poreski-inspektor-u-penziji-podneo-krivicnu-prijavu-protiv-malog-poreska-na-zahtev-ministra-kupila-americki-softver-za-skoro-50-miliona-evra/"
+   ],
+   "id": "h130"
+  },
+  {
    "datum": "2026-12-06",
    "izvori": [
     "https://studenti.org.rs/vesti/poslanicki_klub/",
     "https://n1info.rs/vesti/pojedini-poslanici-studentske-liste-dobili-pretnje-od-nadleznih-institucija-traze-procesuiranje-odgovornih/",
-    "https://www.rtv.rs/sr_lat/politika/studentska-lista-upucene-ozbiljne-pretnje-poslanicima-obavesteni-nadlezni-organi_1764247.html"
+    "https://www.rtv.rs/sr_lat/politika/studentska-lista-upucene-ozbiljne-pretnje-poslanicima-obavesteni-nadlezni-organi_1764247.html",
+    "https://www.rtv.rs/sr_lat/drustvo/mup-ispitujemo-pretnju-mejlom-cupicu-druge-prijave-poslanika-studentske-liste-nismo-primili_1764429.html"
    ],
    "naslov": "Pretnje smrću poslanicima Studentske liste",
-   "opis": "Poslanički klub Studentske liste saopštio je da je nekoliko poslanika i poslanica proteklih dana bilo izloženo ozbiljnim pretnjama, uključujući pretnje smrću, ugrožavanje bezbednosti članova porodica i oštećenje imovine; o pojedinim slučajevima obavešteni su nadležni organi. Imena i pojedinosti nisu objavljeni, a policija i tužilaštvo se nisu oglasili.",
+   "opis": "Poslanički klub Studentske liste saopštio je da je nekoliko poslanika i poslanica proteklih dana bilo izloženo ozbiljnim pretnjama, uključujući pretnje smrću, ugrožavanje bezbednosti članova porodica i oštećenje imovine; o pojedinim slučajevima obavešteni su nadležni organi. Imena i pojedinosti nisu objavljeni. 7. dec: MUP je Insajderu odgovorio da nema evidentiranih drugih prijava osim pretnje mejlom predsedniku Skupštine Aleksandru Čupiću, čiji autor zbog anonimizacije još nije identifikovan, ali da su pojedini slučajevi možda prijavljeni direktno tužilaštvu.",
    "osobe": "Poslanički klub Studentska lista",
    "red": 60,
    "status": "navod",
@@ -8422,14 +8608,15 @@
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca.",
-   "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zagorka Dolovac",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca. 7. dec: Stefanović je TOK-u podneo krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića zbog sumnje na zloupotrebu službenog položaja, tvrdeći da je tužiocima uskratio pravo na odbranu i postupao pod pritiskom Zagorke Dolovac i predsednika Komisije Gorana Ilića.",
+   "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zoran Vidaković · Zagorka Dolovac",
    "izvori": [
     "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
     "https://beograd.vjt.rs/aktuelnosti/otvoreno-pismo-disciplinskom-tuziocu-zoranu-vidakovicu/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1525/",
     "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/",
-    "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/"
+    "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/",
+    "https://beograd.vjt.rs/aktuelnosti/podneta-krivicna-prijava-protiv-disciplinskog-tuzioca-vst/"
    ],
    "id": "h128"
   },
@@ -9170,10 +9357,12 @@
     "https://insajder.net/vesti/vjt-u-novom-sadu-uhapseno-sest-osoba-osumnjicenih-za-zloupotrebu-sluzbenog-polozaja-medu-njima-direktori-jp-indija-put",
     "https://novisad.vjt.rs/aktuelnosti/9-11-2026-saopstenje-za-javnost-2/",
     "https://n1info.rs/vesti/visi-sud-u-novom-sadu-odredio-pritvor-predsedniku-opstine-indjija-i-direktoru-jp-indjija-put/",
-    "https://n1info.rs/vesti/pritvor-i-zabrana-prilaska-za-preostalo-troje-uhapsenih-s-predsednikom-opstine-indjija/"
+    "https://n1info.rs/vesti/pritvor-i-zabrana-prilaska-za-preostalo-troje-uhapsenih-s-predsednikom-opstine-indjija/",
+    "https://n1info.rs/vesti/predsednik-opstine-indjija-iz-pritvora-podneo-ostavku/",
+    "https://razglas-news.com/2026/12/07/marko-gasic-podneo-ostavku-na-mesto-predsednika-opstine-indija/"
    ],
    "naslov": "Uhapšen predsednik opštine Inđija zbog sumnje na zloupotrebe u JP „Inđija put”",
-   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) i UKP uhapsili su šest osumnjičenih, za jednim se traga. M.G. i U.T. kao direktori JP „Inđija put” se terete za zloupotrebu službenog položaja: 2023–2025. nameštene nabavke za saobraćajnu signalizaciju i isplata za radove koji nisu izvedeni; troje za pomaganje, jedna osoba za pranje novca. Određeno zadržavanje do 48 sati. 9. nov: VJT je donelo naredbu o sprovođenju istrage protiv sedam lica i posle saslušanja predložilo pritvor za M.G. i U.T. (opasnost od uticaja na svedoke i ponavljanja dela), a za T.J. zabranu komuniciranja sa svedocima; preostala trojica biće saslušana u roku od 48 sati. Istog dana Viši sud u Novom Sadu odredio je Gašiću i Trifunoviću pritvor do 30 dana, a T.J. zabranu komuniciranja sa svedocima na tri meseca (nepravnosnažno). 10. nov: Viši sud u Novom Sadu odredio je pritvor do 30 dana i D.Đ. (pomaganje), a V.Đ. i M.D. zabranu prilaska svedocima na tri meseca.",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) i UKP uhapsili su šest osumnjičenih, za jednim se traga. M.G. i U.T. kao direktori JP „Inđija put” se terete za zloupotrebu službenog položaja: 2023–2025. nameštene nabavke za saobraćajnu signalizaciju i isplata za radove koji nisu izvedeni; troje za pomaganje, jedna osoba za pranje novca. Određeno zadržavanje do 48 sati. 9. nov: VJT je donelo naredbu o sprovođenju istrage protiv sedam lica i posle saslušanja predložilo pritvor za M.G. i U.T. (opasnost od uticaja na svedoke i ponavljanja dela), a za T.J. zabranu komuniciranja sa svedocima; preostala trojica biće saslušana u roku od 48 sati. Istog dana Viši sud u Novom Sadu odredio je Gašiću i Trifunoviću pritvor do 30 dana, a T.J. zabranu komuniciranja sa svedocima na tri meseca (nepravnosnažno). 10. nov: Viši sud u Novom Sadu odredio je pritvor do 30 dana i D.Đ. (pomaganje), a V.Đ. i M.D. zabranu prilaska svedocima na tri meseca. 7. dec: prema Danasu (prenose N1 i Razglas), Gašić je iz pritvora podneo ostavku na mesto predsednika opštine; Trifunović je ostavku podneo dve nedelje ranije. Pritvor Gašiću ističe 8. decembra.",
    "osobe": "Marko Gašić (predsednik opštine Inđija, SNS) · Uroš Trifunović (direktor JP „Inđija put”) · VJT Novi Sad",
    "red": 90,
    "status": "zvanicno",
@@ -9638,10 +9827,11 @@
   {
    "datum": "2026-11-03",
    "izvori": [
-    "https://www.rts.rs/lat/vesti/politika/6075412/bia-prijava-vladimir-orlic.html"
+    "https://www.rts.rs/lat/vesti/politika/6075412/bia-prijava-vladimir-orlic.html",
+    "https://razglas-news.com/2026/12/07/bivsi-inspektor-bia-podneo-krivicnu-prijavu-protiv-orlica-zbog-prisluskivanja-studenata-i-gradana/"
    ],
    "naslov": "Bivši pripadnici BIA prijavili direktora Orlića zbog tajnog nadzora studenata",
-   "opis": "Milan Zvezdanović i Mila Stojanović podneli su krivičnu prijavu protiv direktora BIA Vladimira Orlića i rukovodilaca Desetog regionalnog centra zbog sumnje na zloupotrebu službenog položaja i lažno prijavljivanje. Navode da su od novembra 2024. do jula 2026. upućivani neutemeljeni predlozi za posebne dokazne radnje prema nekoliko desetina studenata, profesora i aktivista.",
+   "opis": "Milan Zvezdanović i Mila Stojanović podneli su krivičnu prijavu protiv direktora BIA Vladimira Orlića i rukovodilaca Desetog regionalnog centra zbog sumnje na zloupotrebu službenog položaja i lažno prijavljivanje. Navode da su od novembra 2024. do jula 2026. upućivani neutemeljeni predlozi za posebne dokazne radnje prema nekoliko desetina studenata, profesora i aktivista. 7. dec: Zvezdanović je JTOK-u podneo novu krivičnu prijavu protiv Orlića i zatražio njegovo hapšenje, zbog sumnje da je BIA uzastopnim pokretanjem postupaka pred različitim tužilaštvima zaobilazila zakonsko ograničenje trajanja tajnog nadzora (u nekim slučajevima do oko dve godine). Tužilaštvo se nije oglasilo.",
    "osobe": "Vladimir Orlić · BIA · Milan Zvezdanović · Mila Stojanović",
    "red": 75,
    "status": "navod",
