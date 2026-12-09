@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-09T06:53+00:00",
+ "generisano": "2026-12-09T06:57+00:00",
  "stanje": {
   "azurirano": "2026-12-09",
   "izbori": "2026-10-25",
@@ -121,6 +121,16 @@
   },
   {
    "datum": "2026-12-08",
+   "izvor": "N1 / Beta",
+   "kategorija": "izbori",
+   "naslov": "Grupa građana iz Knića podnela krivičnu prijavu protiv čelnika opštine zbog paketa pomoći u kampanji",
+   "red": 40,
+   "sazetak": "Grupa građana „Vi odlučujete – Knić bez rudnika” podnela je OJT u Kragujevcu krivičnu prijavu protiv predsednice Skupštine opštine Svetlane Anđelić, predsednika opštine Srećka Ilića i još nekoliko osoba, sumnjajući da su paketi pomoći deljeni u kampanji i na dan izborne tišine kako bi se obezbedili glasovi za SNS. Reč je o navodima podnosilaca; prvu prijavu povodom paketa podnela je 12. novembra odbornička grupa „Knić protiv nasilja”.",
+   "url": "https://n1info.rs/vesti/krivicna-prijava-opstina-knic-paketi-pomoci-kampanja-sns/",
+   "id": "v862"
+  },
+  {
+   "datum": "2026-12-08",
    "red": 36,
    "izvor": "Studenti",
    "kategorija": "korupcija",
@@ -188,6 +198,16 @@
    "sazetak": "Glavni tužilac VJT u Beogradu prijavio je disciplinskog tužioca Visokog saveta tužilaštva zbog sumnje na zloupotrebu službenog položaja: navodi da je tužiocima VJT uskratio pravo na odbranu jer je disciplinski postupak pokrenuo dan posle zahteva za izjašnjenje, iako se predmeti ne nalaze u VJT, i da je postupao pod pritiskom Zagorke Dolovac i predsednika Komisije VJT Gorana Ilića. Reč je o tvrdnjama iz prijave.",
    "url": "https://beograd.vjt.rs/aktuelnosti/podneta-krivicna-prijava-protiv-disciplinskog-tuzioca-vst/",
    "id": "v845"
+  },
+  {
+   "datum": "2026-12-07",
+   "izvor": "VJT u Novom Sadu",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšen predsednik opštine Novi Bečej zbog fiktivne javne nabavke od 3 miliona dinara",
+   "red": 64,
+   "sazetak": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu lišeni su slobode predsednik opštine Novi Bečej S.M., zbog sumnje na produženu zloupotrebu službenog položaja, i preduzetnik Ž.M. (radnja „Dijagonala-NB”), zbog pomaganja i pranja novca; za još jednim osumnjičenim se traga. Prema tužilaštvu, S.M. je po fiktivnom ugovoru odobrio isplatu 3 miliona dinara za materijal već obezbeđen donacijom, a firmama povezanih lica omogućio radove vredne više od 9 miliona dinara; obojici je određeno zadržavanje do 48 sati.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/7-12-2026-saopstenje-za-javnost/",
+   "id": "v861"
   },
   {
    "datum": "2026-12-07",
@@ -8708,6 +8728,21 @@
     "https://n1info.rs/vesti/glavni-poreski-inspektor-u-penziji-podneo-krivicnu-prijavu-protiv-malog-poreska-na-zahtev-ministra-kupila-americki-softver-za-skoro-50-miliona-evra/"
    ],
    "id": "h130"
+  },
+  {
+   "datum": "2026-12-07",
+   "red": 65,
+   "tip": "hapsenje",
+   "status": "zvanicno",
+   "naslov": "Novi Bečej: uhapšen predsednik opštine S.M. zbog fiktivne javne nabavke",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su 7. decembra lišeni slobode predsednik opštine Novi Bečej S.M., zbog sumnje na produženo krivično delo zloupotrebe službenog položaja, i Ž.M., vlasnik preduzetničke radnje „Dijagonala-NB”, zbog pomaganja i pranja novca, dok se za još jednim osumnjičenim traga. Sumnja se da je S.M. na osnovu fiktivnog ugovora o nabavci materijala za atarske puteve odobrio isplatu 3.000.000 dinara, iako je materijal već bio obezbeđen donacijom, i da je firmama u vlasništvu srodnika omogućio radove vredne više od 9.000.000 dinara suprotno Zakonu o javnim nabavkama. Obojici je određeno zadržavanje do 48 sati.",
+   "osobe": "S.M. (predsednik opštine Novi Bečej) · Ž.M. · „Dijagonala-NB” · VJT Novi Sad",
+   "iznos": "≈ 3 mil. RSD (+ radovi > 9 mil. RSD)",
+   "izvori": [
+    "https://novisad.vjt.rs/aktuelnosti/7-12-2026-saopstenje-za-javnost/",
+    "https://www.novosti.rs/hronika/hapsenja-i-istraga/1678541/uhapsen-predsednik-opstine-novi-becej-oglasilo-vjt-novom-sadu"
+   ],
+   "id": "h132"
   },
   {
    "datum": "2026-12-06",
