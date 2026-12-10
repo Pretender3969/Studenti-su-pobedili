@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-10T15:16+00:00",
+ "generisano": "2026-12-10T16:54+00:00",
  "stanje": {
   "azurirano": "2026-12-10",
   "izbori": "2026-10-25",
@@ -241,6 +241,26 @@
   },
   {
    "datum": "2026-12-09",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Slučaj „Senjak”: određen pritvor do 30 dana zamenici načelnika Službe za suzbijanje kriminala UKP",
+   "red": 70,
+   "sazetak": "Viši sud u Beogradu potvrdio je za N1 da je Bojani Otović Pjanović određen pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. Rešenje nije pravnosnažno, a žalba je moguća u roku od tri dana.",
+   "url": "https://n1info.rs/vesti/odredjen-pritvor-zamenici-nacelnika-sluzbe-za-suzbijanje-kriminala/",
+   "id": "v890"
+  },
+  {
+   "datum": "2026-12-09",
+   "izvor": "FoNet / Razglas",
+   "kategorija": "institucije",
+   "naslov": "Slučaj Sonje Ponjavić: Apelacioni sud naložio pribavljanje dokumentacije o pomilovanju i ukinuo rešenje o ukidanju pritvora",
+   "red": 66,
+   "sazetak": "Prema rečima tužioca Dragana Danilovića, Apelacioni sud u Beogradu usvojio je žalbu tužilaštva, ukinuo rešenje kojim je Marku Pavloviću po drugi put ukinut pritvor i naložio Višem sudu da pribavi kompletnu dokumentaciju o njegovom pomilovanju. Danilović tvrdi da u spisima nema dokaza da je Vučić tražio mišljenja suda i Ministarstva pravde.",
+   "url": "https://razglas-news.com/2026/12/09/apelacioni-sud-nalozio-visem-sudu-da-pribavi-dokumentaciju-o-vucicevom-pomilovanju-u-slucaju-pokusaja-ubistva-studentkinje-sonje-ponjavic/",
+   "id": "v891"
+  },
+  {
+   "datum": "2026-12-09",
    "izvor": "N1 / Nova",
    "kategorija": "bezbednost",
    "naslov": "JTOK: po deset krivičnih prijava protiv direktora BIA Orlića formirani predmeti; BIA najavljuje da će podnosioci biti „u fokusu” njenog rada",
@@ -248,6 +268,26 @@
    "sazetak": "Prema listu Nova, JTOK je potvrdio da je protiv direktora BIA Vladimira Orlića u poslednja tri meseca podneto deset krivičnih prijava (od prisluškivanja studenata do zloupotrebe položaja u vezi sa izbornim pravima), da su po svima formirani predmeti i da su predistražni postupci u toku. BIA je saopštila da je meta „organizovane kampanje lažnih optužbi” i da će oni koji iznose optužbe, koje naziva „eksponentima tuđih službi”, biti u fokusu njenog rada.",
    "url": "https://n1info.rs/vesti/bia-o-krivicnim-prijavama-protiv-svojih-pripadnika-oni-koji-iznose-optuzbe-bice-u-fokusu-naseg-rada/",
    "id": "v868"
+  },
+  {
+   "datum": "2026-12-09",
+   "izvor": "Razglas",
+   "kategorija": "korupcija",
+   "naslov": "„Budi heroj” podneo krivičnu prijavu protiv gradonačelnika Novog Sada Žarka Mićina zbog prodaje gradskog zemljišta",
+   "red": 60,
+   "sazetak": "Udruženje je VJT u Novom Sadu prijavilo Mićina, direktora JP „Urbanizam” Dušana Miladinovića, bivšeg gradonačelnika Milana Đurića i druge zbog sumnje na zloupotrebu položaja i nesavestan rad pri prodaji tri parcele ukupne vrednosti 3,23 milijarde dinara. Reč je o navodima podnosioca.",
+   "url": "https://razglas-news.com/2026/12/09/budi-heroj-podnelo-krivicnu-prijavu-protiv-micina-miladinovica-i-drugih-zloupotrebili-sluzbeni-polozaj-prilikom-prodaje-gradevinskog-zemljista/",
+   "id": "v894"
+  },
+  {
+   "datum": "2026-12-09",
+   "izvor": "021.rs / Razglas",
+   "kategorija": "bezbednost",
+   "naslov": "Viši sud u Zrenjaninu potvrdio da su pod tajnim nadzorom bili studenti, novinari i prosvetni radnik",
+   "red": 58,
+   "sazetak": "Sud je za 021.rs naveo da je za period od 1. januara 2025. izdato 26 naredbi za tajni nadzor zbog pripremanja dela protiv ustavnog uređenja i bezbednosti, a tokom ove godine 24, i da nijedna više nije na snazi. Ostalih pet viših sudova u Vojvodini odbilo je da dostavi podatke, pozivajući se na tajnost.",
+   "url": "https://razglas-news.com/2026/12/09/studenti-i-novinari-spijunirani-i-u-vojvodini-sudovi-kriju-informacije/",
+   "id": "v893"
   },
   {
    "datum": "2026-12-09",
@@ -268,6 +308,16 @@
    "sazetak": "B.O.P. je saslušana i iznela je odbranu, a tužilaštvo je predložilo pritvor zbog opasnosti od ponavljanja dela. Sumnja se da je naložila da se tužiocu dostavi verzija krivične prijave bez pasusa o kretanju vozila V.M., iz kog se videlo da je napustio restoran „27” pre ubistva.",
    "url": "https://beograd.vjt.rs/aktuelnosti/saopstenje-1532/",
    "id": "v880"
+  },
+  {
+   "datum": "2026-12-09",
+   "izvor": "Razglas / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Odbor za pravosuđe 14. decembra o 49 pomilovanja i izboru poverenika za informacije",
+   "red": 52,
+   "sazetak": "Skupštinski odbor razmatraće dokumentaciju i postupanje Ministarstva pravde u vezi sa 49 odluka o pomilovanju. Predsednica odbora Aleksandra Ilić rekla je da se na sednici ne očekuje izbor poverenika, već odluka o tome da li se raspisuje novi konkurs ili nastavlja postupak započet u julu.",
+   "url": "https://razglas-news.com/2026/12/09/o-vucicevim-pomilovanjima-i-izboru-poverenika-za-informacije-u-ponedeljak-na-odboru-za-pravosude/",
+   "id": "v892"
   },
   {
    "datum": "2026-12-09",
@@ -298,6 +348,16 @@
    "sazetak": "Disciplinska komisija Visokog saveta tužilaštva dostavila je glavnom javnom tužiocu VJT u Beogradu Nenadu Stefanoviću i tužiocima tog tužilaštva na izjašnjenje predloge za vođenje disciplinskog postupka, rečeno je N1 iz VST-a.",
    "url": "https://n1info.rs/vesti/vst-za-n1-stefanovicu-i-drugim-tuziocima-dostavljeni-na-izjasnjenje-predlozi-za-vodjenje-disciplinskog-postupka/",
    "id": "v869"
+  },
+  {
+   "datum": "2026-12-09",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Odbor za obrazovanje traži podatke o mogućem kršenju radnih prava prosvetara",
+   "red": 40,
+   "sazetak": "Poslanica Studentske liste Slavica Filipović navela je da je, prema podacima kojima raspolaže, evidentirano 30 otkaza i 113 neproduženih ugovora, a da se u svedočenjima mnoge mere dovode u vezu sa podrškom studentima. Odbor je zatražio informacije od nadležnih institucija, a od Ministarstva prosvete i odgovor o zaštiti podataka u esDnevniku.",
+   "url": "https://www.rtv.rs/sr_lat/politika/odbor-o-problemima-u-funkcionisanju-esdnevnika-i-zastiti-radnih-prava-prosvetara_1764816.html",
+   "id": "v895"
   },
   {
    "datum": "2026-12-09",
@@ -8991,6 +9051,20 @@
    "id": "h133"
   },
   {
+   "datum": "2026-12-09",
+   "iznos": "≈ 3,23 mlrd. RSD (vrednost zemljišta)",
+   "izvori": [
+    "https://razglas-news.com/2026/12/09/budi-heroj-podnelo-krivicnu-prijavu-protiv-micina-miladinovica-i-drugih-zloupotrebili-sluzbeni-polozaj-prilikom-prodaje-gradevinskog-zemljista/"
+   ],
+   "naslov": "Novi Sad: krivična prijava protiv gradonačelnika Mićina i drugih zbog prodaje gradskog zemljišta",
+   "opis": "Udruženje „Budi heroj” podnelo je Posebnom odeljenju za suzbijanje korupcije VJT u Novom Sadu krivičnu prijavu zbog sumnje na zloupotrebu službenog položaja i nesavestan rad u službi pri prodaji tri gradske parcele. Navodi da su postupci prodaje pokrenuti nekoliko dana pre usvajanja budžeta za 2026, u kojem prihodi od prodaje zemljišta nisu planirani, i traži da se ispita moguće pogodovanje investitorima. Iznos je ukupna vrednost zemljišta, a ne utvrđena šteta. Reč je o navodima podnosioca.",
+   "osobe": "Žarko Mićin · Dušan Miladinović (JP „Urbanizam”) · Milan Đurić · Dina Vučinić · udruženje „Budi heroj”",
+   "red": 58,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h136"
+  },
+  {
    "datum": "2026-12-08",
    "izvori": [
     "https://www.rtv.rs/sr_lat/politika/studentski-pokret-utvrdio-spisak-kandidata-za-mandatara-premijer-ce-se-birati-izmedju-cetiri-imena_1763728.html",
@@ -10503,10 +10577,11 @@
     "https://n1info.rs/vesti/visi-sud-u-beogradu-usvojio-zalbu-vjt-a-u-slucaju-marka-kricka-i-sekulovica/",
     "https://razglas-news.com/2026/11/30/produzen-pritvor-kricku-i-sekulovicu/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1531/",
-    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1532/"
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1532/",
+    "https://n1info.rs/vesti/odredjen-pritvor-zamenici-nacelnika-sluzbe-za-suzbijanje-kriminala/"
    ],
    "naslov": "VJT: uhapšeni načelnik UKP Marko Kričak i Boško Sekulović zbog slučaja „Senjak”",
-   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela. 30. nov: Viši sud produžio pritvor obojici za još do 30 dana. 9. dec: po nalogu VJT uhapšena je i B.O.P., zamenica načelnika Službe za suzbijanje kriminala UKP, zbog sumnje da je u saizvršilaštvu sa B.S. i M.K. učestvovala u dostavljanju nepotpune krivične prijave protiv V.M., iz koje su izostavljeni podaci o kretanju njegovog vozila; posle saslušanja, na kojem je iznela odbranu, VJT je predložilo pritvor zbog opasnosti od ponavljanja dela.",
+   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela. 30. nov: Viši sud produžio pritvor obojici za još do 30 dana. 9. dec: po nalogu VJT uhapšena je i B.O.P., zamenica načelnika Službe za suzbijanje kriminala UKP, zbog sumnje da je u saizvršilaštvu sa B.S. i M.K. učestvovala u dostavljanju nepotpune krivične prijave protiv V.M., iz koje su izostavljeni podaci o kretanju njegovog vozila; posle saslušanja, na kojem je iznela odbranu, VJT je predložilo pritvor zbog opasnosti od ponavljanja dela, a Viši sud u Beogradu joj je istog dana odredio pritvor do 30 dana (rešenje nije pravnosnažno).",
    "osobe": "Marko Kričak (načelnik UKP) · Boško Sekulović (načelnik Službe za suzbijanje kriminala) · B.O.P. (zamenica načelnika Službe) · Nenad Stefanović · VJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
