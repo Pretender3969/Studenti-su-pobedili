@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-11T06:47+00:00",
+ "generisano": "2026-12-11T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-10",
   "izbori": "2026-10-25",
@@ -41,6 +41,66 @@
  "vesti": [
   {
    "datum": "2026-12-11",
+   "red": 74,
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Vladimir Mandić uhapšen u Istočnom Sarajevu po poternici Srbije, Sud BiH mu odredio pritvor do 28. decembra",
+   "sazetak": "Bivši rukometaš i član SNS Vladimir Mandić uhapšen je 11. decembra u Istočnom Sarajevu po međunarodnoj poternici Interpola Beograd. Sud BiH odredio mu je ekstradicioni pritvor do 18 dana (do 28. decembra); Mandić je rekao da se protivi izručenju i traži redovan ekstradicioni postupak. VJT u Nišu ga sumnjiči za zloupotrebu položaja u IPA projektu Srbija–Bugarska vrednom oko 275.000 evra.",
+   "url": "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
+   "id": "v902"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 68,
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Zorana Mihajlović povukla kandidaturu za predsedničke izbore",
+   "sazetak": "Bivša ministarka Zorana Mihajlović objavila je ispred RIK-a da odustaje od kandidature za izbore 27. decembra, uz ocenu da uslovi nisu demokratski, i pozvala međunarodne organizacije da prate izbore. Dan ranije Aleksandar Vučić pozvao ju je da se povuče.",
+   "url": "https://n1info.rs/vesti/zorana-mihajlovic-povukla-kandidaturu-za-predsednicke-izbore/",
+   "id": "v903"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 66,
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Bivši načelnik Službe za specijalne istražne metode MUP-a Dejan Milenković osuđen na dve godine zatvora",
+   "sazetak": "Veće Specijalnog suda u Beogradu oglasilo je Milenkovića krivim za produženu zloupotrebu službenog položaja jer je, po nalogu Dijane Hrkalović, naložio brisanje dela snimka razgovora u akciji „Mangusta” koji se odnosio na nju i celog snimka razgovora oca tadašnjeg ministra Nebojše Stefanovića. Postupak prema Hrkalović razdvojen je zbog Vučićevog pomilovanja; presuda nije pravnosnažna.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6104396/dve-godine-zatvora-bivsem-nacelniku-dejanu-milenkovicu---po-nalogu-dijane-hrkalovic-kocio-istragu.html",
+   "id": "v905"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 60,
+   "izvor": "N1 / FoNet",
+   "kategorija": "izbori",
+   "naslov": "RIK konačno odbio kandidaturu Branimira Nestorovića",
+   "sazetak": "RIK je odbio da proglasi Nestorovića za kandidata jer je predao 4.877 pravno valjanih izjava birača od potrebnih 10.000, a grupa građana nije dostavila ni pisanu saglasnost stranke za korišćenje njenog naziva. Na sednici je konstatovano i da je Zorana Mihajlović povukla kandidaturu.",
+   "url": "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/",
+   "id": "v904"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 52,
+   "izvor": "CINS / N1",
+   "kategorija": "izbori",
+   "naslov": "CINS: SNS potrošila rekordnu milijardu dinara na kampanju, Studentska lista 527 miliona",
+   "sazetak": "Prema izveštajima o troškovima kampanje za izbore 25. oktobra, SNS je potrošila oko milijardu dinara, od čega 725 miliona na oglašavanje. Studentska lista potrošila je 527 miliona, uz donacije građana veće od 255 miliona, i navodi da je budžetu vratila 426 miliona dinara.",
+   "url": "https://n1info.rs/vesti/cins-sns-za-kampanju-potrosila-rekordnih-milijardu-dinara-sl-od-gradjana-dobila-preko-255-miliona-dinara/",
+   "id": "v906"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 45,
+   "izvor": "RTS",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšeni bivši v.d. direktora i šef recepcije Specijalne bolnice „Zlatibor” zbog sumnje na korupciju",
+   "sazetak": "Prema MUP-u, A.S. je kao v.d. direktora od 2020. do 2025. omogućio da pansione u Bečićima namenjene zaposlenima koriste osobe koje tu ne rade (korist oko 61.390 evra), a bolnica je oštećena za 1.386.810 dinara zbog boravka gostiju iz Crne Gore preko ugovora. Uz krivičnu prijavu biće sprovedeni tužilaštvu.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6104251/hapsenje-u-specijalnoj-bolnici-zlatibor-bivsi-direktor-i-sef-recepcije-terete-se-za-korupciju.html",
+   "id": "v907"
+  },
+  {
+   "datum": "2026-12-11",
    "izvor": "RTS",
    "kategorija": "institucije",
    "naslov": "Treće OJT u predistražnom postupku proverava radove na Starom železničkom mostu",
@@ -48,6 +108,36 @@
    "sazetak": "Portparolka Trećeg OJT u Beogradu Jovana Pavlica rekla je da je tužilac sa policijom izvršio uviđaj i da tužilaštvo utvrđuje da li su pre početka radova pribavljeni potrebni akti i da li je izvedeno ono što je odobreno; građevinska inspekcija sačinila je zapisnik. Radovi su obustavljeni, a prema RTS-u Ministarstvo građevinarstva je tri puta odbilo zahtev za odobrenje radova. Beograd na vodi navodi da su uzorci čelične konstrukcije poslati na analizu.",
    "url": "https://www.rts.rs/lat/vesti/drustvo/6103852/stari-zeleznicki-most-ceka-nastavak-radova-tuzilastvo-pokrenulo-postupak.html",
    "id": "v899"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 42,
+   "izvor": "N1 / FoNet",
+   "kategorija": "mediji",
+   "naslov": "Novinarke Žaklina Tatalović i Danica Vučenić saslušane u Trećem OJT, podnele prijavu protiv Vukše Dragovića",
+   "sazetak": "Novinarke su dale izjave povodom krivične prijave koju je 2. decembra protiv njih podneo član SNS Vukša Dragović zbog izveštavanja sa protesta u Novom Sadu, i same su podnele prijavu protiv njega zbog lažnog prijavljivanja. Tužilaštvo treba da odluči da li će prijavu odbaciti.",
+   "url": "https://n1info.rs/vesti/novinarke-podnele-krivicnu-prijavu-protiv-vukse-zbog-laznog-prijavljivanja/",
+   "id": "v908"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 36,
+   "izvor": "Studenti",
+   "kategorija": "bezbednost",
+   "naslov": "Studentski pokret osudio upad kosovske policije na dečji turnir u Kosovskoj Mitrovici",
+   "sazetak": "Studenti navode da su pripadnici kosovske policije pod punom opremom, sa dugim cevima i fantomkama, prekinuli novogodišnji turnir u malom fudbalu na kome je bilo mnogo dece, i pozivaju međunarodnu zajednicu da reaguje. Upad je osudila i Kancelarija za KiM.",
+   "url": "https://studenti.org.rs/vesti/sportska_hala_kim/",
+   "id": "v909"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 28,
+   "izvor": "Studenti",
+   "kategorija": "program",
+   "naslov": "Studentska lista ponovila apel izvršiteljima da odlože iseljenja iz jedinih domova do izmene zakona",
+   "sazetak": "Povodom prinudnog iseljenja zakazanog za 15. decembar, studenti traže od javnih izvršitelja da ne sprovode iseljenja iz jedinih domova dok se ne izmeni Zakon o izvršenju i obezbeđenju. Najavljuju da će izmenama zakona proširiti zaštitu prava na dom.",
+   "url": "https://studenti.org.rs/vesti/apel_3/",
+   "id": "v910"
   },
   {
    "datum": "2026-12-10",
@@ -9069,15 +9159,30 @@
     "https://www.rtv.rs/sr_lat/izbori-2026/predsednicki-izbori/proglasena-kandidatura-zorane-mihajlovic-za-predsednicke-izbore_1764646.html",
     "https://n1info.rs/vesti/odgovor-zorane-mihajlovic-na-apel-vucica-da-se-povuce-iz-izborne-trke/",
     "https://n1info.rs/vesti/rik-zreb-za-redosled-predsednickih-kandidata-na-glasackom-listicu-planiran-za-petak-u-18-casova/",
-    "https://www.rts.rs/lat/vesti/politika/6103976/saicic-poslanik-ostavka.html"
+    "https://www.rts.rs/lat/vesti/politika/6103976/saicic-poslanik-ostavka.html",
+    "https://n1info.rs/vesti/zorana-mihajlovic-povukla-kandidaturu-za-predsednicke-izbore/",
+    "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. Žreb za redosled na glasačkom listiću najavljen je za 11. decembar oko 18 časova.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Žreb za redosled na glasačkom listiću najavljen je za 11. decembar oko 18 časova.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
    "status": "najavljeno",
    "tip": "izbori",
    "id": "h119"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 66,
+   "tip": "korak",
+   "status": "zvanicno",
+   "naslov": "Bivši načelnik SSIM MUP-a Dejan Milenković osuđen na dve godine zbog brisanja snimaka po nalogu Dijane Hrkalović",
+   "opis": "Veće Specijalnog suda u Beogradu osudilo je bivšeg načelnika Službe za specijalne istražne metode MUP-a Dejana Milenkovića na dve godine zatvora za produženu zloupotrebu službenog položaja. Oglasilo ga je krivim da je po nalogu bivše državne sekretarke MUP-a Dijane Hrkalović naložio brisanje dela snimka razgovora iz akcije „Mangusta” koji se odnosio na nju, kao i celog snimka razgovora oca tadašnjeg ministra policije Nebojše Stefanovića; nije dokazano da je zadržavao veštačenja telefona Veljka Belivuka. Postupak prema Hrkalović razdvojen je zbog pomilovanja Aleksandra Vučića, čije poništenje VJT traži pred Upravnim sudom. Presuda nije pravnosnažna.",
+   "osobe": "Dejan Milenković · Dijana Hrkalović · Specijalni sud u Beogradu · MUP",
+   "izvori": [
+    "https://www.rts.rs/lat/vesti/hronika/6104396/dve-godine-zatvora-bivsem-nacelniku-dejanu-milenkovicu---po-nalogu-dijane-hrkalovic-kocio-istragu.html"
+   ],
+   "id": "h137"
   },
   {
    "datum": "2026-12-10",
@@ -9150,10 +9255,11 @@
     "https://razglas-news.com/2026/12/08/rik-ce-obavestiti-tuzilastvo-o-nepravilnostima-u-potpisima-za-kandidaturu-nestorovica/",
     "https://n1info.rs/vesti/rik-jednoglasno-odlucio-da-tuzilastvu-uputi-obavestenje-o-nepravilnostima-sa-skupljanjem-potpisa-za-kandidaturu-nestorovica/",
     "https://n1info.rs/vesti/tuzilastvu-prosledjen-predmet-protiv-nestorovica-zbog-sumnje-na-falsifikovanje-potpisa-za-predsednicku-kandidaturu/",
-    "https://www.rts.rs/lat/vesti/hronika/6103566/vrhovno-javno-tuzilastvo-dostavilo-prvom-ojt-dokumentaciju-za-pokretanje-postupka-protiv-nestorovica-.html"
+    "https://www.rts.rs/lat/vesti/hronika/6103566/vrhovno-javno-tuzilastvo-dostavilo-prvom-ojt-dokumentaciju-za-pokretanje-postupka-protiv-nestorovica-.html",
+    "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/"
    ],
    "naslov": "Potpisi za kandidaturu Branimira Nestorovića: predmet prosleđen Prvom OJT zbog falsifikovanja isprave",
-   "opis": "RIK je 8. decembra jednoglasno odlučio da javnom tužilaštvu uputi obaveštenje o nepravilnostima u prikupljanju izjava birača za predsedničku kandidaturu Branimira Nestorovića: 3.943 od 8.251 izjave navodno je overila opštinska uprava u Vlasotincu, uglavnom za birače iz Beograda. 10. dec: Vrhovno javno tužilaštvo dostavilo je dokumentaciju Prvom OJT u Beogradu radi pokretanja krivičnog postupka protiv Nestorovića i drugih NN lica zbog falsifikovanja isprave (čl. 355. st. 2. KZ); za 2.897 izjava nije pronađena potvrda o overi. Nestorović je odustao od kandidature, navodi da nije lično prikupljao potpise i tvrdi da je sabotiran.",
+   "opis": "RIK je 8. decembra jednoglasno odlučio da javnom tužilaštvu uputi obaveštenje o nepravilnostima u prikupljanju izjava birača za predsedničku kandidaturu Branimira Nestorovića: 3.943 od 8.251 izjave navodno je overila opštinska uprava u Vlasotincu, uglavnom za birače iz Beograda. 10. dec: Vrhovno javno tužilaštvo dostavilo je dokumentaciju Prvom OJT u Beogradu radi pokretanja krivičnog postupka protiv Nestorovića i drugih NN lica zbog falsifikovanja isprave (čl. 355. st. 2. KZ); za 2.897 izjava nije pronađena potvrda o overi. Nestorović je odustao od kandidature, navodi da nije lično prikupljao potpise i tvrdi da je sabotiran. 11. dec: RIK je konačno odbio da ga proglasi za kandidata (4.877 valjanih izjava od potrebnih 10.000, bez pisane saglasnosti stranke za korišćenje naziva).",
    "osobe": "Branimir Nestorović · RIK · Opštinska uprava Vlasotince · Vrhovno javno tužilaštvo · Prvo OJT u Beogradu",
    "red": 70,
    "status": "zvanicno",
@@ -9467,10 +9573,13 @@
     "https://nis.vjt.rs/aktuelnosti/saopstenje-za-javnost-1397/",
     "https://n1info.rs/vesti/tuzilastvo-trazi-hapsenje-vladimira-mandica/",
     "https://www.rts.rs/lat/vesti/hronika/6093006/poternica-vladimir-mandic-zloupotreba.html",
-    "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/"
+    "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/",
+    "https://n1info.rs/vesti/uhapsen-vladimir-mandic/",
+    "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
+    "https://www.rts.rs/lat/vesti/region/6104263/vladimir-mandic-uhapsen-u-istocnom-sarajevu.html"
    ],
    "naslov": "Niš: poternica za vlasnikom firme „Manco plus” Vladimirom Mandićem zbog EU projekta",
-   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH.",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak.",
    "osobe": "Vladimir Mandić · „Manco plus” · VJT Niš",
    "red": 60,
    "status": "zvanicno",
