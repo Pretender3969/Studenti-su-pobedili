@@ -18,7 +18,7 @@
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0} img{max-width:100%} [hidden]{display:none!important}
 </style>
-<link rel="stylesheet" href="assets/stil.css?v=12">
+<link rel="stylesheet" href="assets/stil.css?v=13">
 <!-- Google Analytics: bez kolačića dok posetilac ne prihvati (Consent Mode) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -33,11 +33,14 @@ gtag("config", "G-VCDPZRL457");
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="brand"><div class="naslov"><h1>Studenti su pobedili</h1><p class="podnaslov">Pratimo promenu</p></div>
-      <div class="topacts">
-      <button class="ghost sharebtn" id="notify" type="button" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Uključi obaveštenja</span></button>
+    <div class="hero" id="hero">
+      <div class="herobar">
+        <div class="mark"><span class="markdot" aria-hidden="true"></span><span id="heroKicker">Parlamentarni izbori · 25. oktobar 2026</span></div>
+        <div class="topacts">
+        <button class="ghost sharebtn iconbtn" id="notify" type="button" hidden aria-label="Obaveštenja"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Obaveštenja</span></button>
+        <button class="ghost sharebtn iconbtn" id="install" type="button" hidden aria-label="Instaliraj aplikaciju"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Instaliraj</span></button>
       <div class="share">
-        <button class="ghost sharebtn" id="share" type="button" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Podeli</button>
+        <button class="ghost sharebtn iconbtn" id="share" type="button" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Podeli</span></button>
         <div class="sharemenu" id="shareMenu" role="menu" hidden>
           <button type="button" role="menuitem" data-share="kopiraj">Kopiraj link</button>
           <a role="menuitem" data-share="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
@@ -48,36 +51,20 @@ gtag("config", "G-VCDPZRL457");
           <a role="menuitem" data-share="mejl">Mejl</a>
         </div>
       </div>
+        </div>
       </div>
-    </div>
-    <p class="lede">Dnevna evidencija koraka Studentske liste od izborne pobede, hapšenja i krivičnih prijava protiv bivše vlasti i otkrivenih zloupotreba. Svaki unos ima izvor, a navodi su odvojeni od zvaničnih odluka.</p>
-    <div class="status">
-      <div class="day"><b id="dayN">–</b><span id="dayL">dan od izbora</span></div>
-      <div class="facts" id="facts"><div class="fact"><div class="k">Stanje</div><div class="v">Učitavam…</div></div></div>
+      <div class="herocore">
+        <h1 id="heroTitle">Studenti su pobedili</h1>
+        <p class="podnaslov" id="heroSub">Pratimo promenu</p>
+      </div>
+      <div class="herostats">
+        <div class="day"><b id="dayN">–</b><span id="dayL">dan od izbora</span></div>
+        <div class="facts" id="facts"><div class="fact"><div class="k">Stanje</div><div class="v">Učitavam…</div></div></div>
+      </div>
+      <div class="pres" id="pres" hidden></div>
     </div>
     <div class="tally" id="tally"></div>
-
-    <section class="sub" aria-labelledby="sub-h">
-      <div>
-        <h2 id="sub-h">Pratite svaki dan</h2>
-        <p>Stranica se ažurira dva puta dnevno, ujutru i popodne. Pretplatite se na RSS i nove vesti stižu same u vašu aplikaciju za vesti ili na mejl.</p>
-      </div>
-      <div class="acts">
-        <button class="add install" id="install" type="button" hidden>Instaliraj aplikaciju</button>
-        <a class="add" href="feed.xml">RSS pretplata</a>
-        <button class="ghost" id="copyFeed" type="button">Kopiraj adresu</button>
-      </div>
-      <p class="ioshelp" id="iosHelp" hidden><b>Na iPhone-u i iPad-u:</b> u Safariju dodirnite dugme <b>Podeli</b> (kvadrat sa strelicom nagore), pa izaberite <b>Dodaj na početni ekran</b>. Ikonica sa crvenom trojkom pojaviće se među aplikacijama.<span id="iosNotify" hidden> Obaveštenja na iPhone-u rade kada aplikaciju otvorite sa početnog ekrana: tamo dodirnite <b>Uključi obaveštenja</b>.</span></p>
-      <details>
-        <summary>Kako da se pretplatim?</summary>
-        <ol>
-          <li><b>Obaveštenja na telefonu ili računaru:</b> dodirnite <b>Uključi obaveštenja</b> i dozvolite ih u pregledaču. Kratko obaveštenje stiže kad se objave nove vesti. Na iPhone-u prvo dodajte stranicu na početni ekran.</li>
-          <li><b>Aplikacija za vesti:</b> u Feedly, Inoreader ili sličnu aplikaciju dodajte adresu <code id="feedUrl">feed.xml</code>.</li>
-          <li><b>Na mejl:</b> tu adresu unesite u besplatan servis koji RSS šalje mejlom (npr. Blogtrottr ili Follow.it).</li>
-          <li><b>Kao aplikacija na telefonu:</b> otvorite ovu stranicu u Chrome-u (meni ⋮ → Dodaj na početni ekran) ili u Safariju (Podeli → Dodaj na početni ekran).</li>
-        </ol>
-      </details>
-    </section>
+    <p class="ioshelp" id="iosHelp" hidden><b>Na iPhone-u i iPad-u:</b> u Safariju dodirnite dugme <b>Podeli</b> (kvadrat sa strelicom nagore), pa izaberite <b>Dodaj na početni ekran</b>. Ikonica sa crvenom trojkom pojaviće se među aplikacijama.<span id="iosNotify" hidden> Obaveštenja na iPhone-u rade kada aplikaciju otvorite sa početnog ekrana: tamo dodirnite <b>Obaveštenja</b>.</span></p>
     <div class="updated" id="updated"></div>
   </header>
 </div>
@@ -94,6 +81,7 @@ gtag("config", "G-VCDPZRL457");
 <div class="wrap">
   <main id="main"><div class="empty">Učitavam unose…</div></main>
   <footer>
+    <p class="feedrow"><b>Pretplata:</b> <a href="feed.xml">RSS</a> <code id="feedUrl">feed.xml</code> <button class="linkbtn" id="copyFeed" type="button">Kopiraj adresu</button> · radi u Feedly, Inoreader ili servisima koji RSS šalju mejlom. Ažuriramo dva puta dnevno, ujutru i popodne.</p>
     <p>Izvori: <a href="https://studenti.org.rs/vesti/" target="_blank" rel="noopener">studenti.org.rs</a>, <a href="https://n1info.rs/" target="_blank" rel="noopener">N1</a>, <a href="https://www.rts.rs/lat/vesti/politika.html" target="_blank" rel="noopener">RTS</a>, <a href="https://www.rtv.rs/sr_lat/politika" target="_blank" rel="noopener">RTV</a>, <a href="https://tehnickavlada.rs/" target="_blank" rel="noopener">Tehnička vlada</a> (Transparentnost Srbija), <a href="https://razglas-news.com/" target="_blank" rel="noopener">Razglas</a>, Danas, 021, KRIK, BIRN i drugi mediji navedeni uz svaki unos.</p>
     <p>Sajt broji posete preko Google Analytics-a. Kolačići se koriste samo ako ih prihvatite. <button class="linkbtn" id="kolaciciOpet" type="button">Podešavanja kolačića</button></p>
     <p><b>Navod</b> znači tvrdnju političara, medija ili istraživača koju sud ili nadležni organ još nije potvrdio. <b>Zvanično</b> znači odluku ili saopštenje tužilaštva, suda, MUP-a ili RIK-a. Krivična prijava nije presuda.</p>
@@ -164,14 +152,54 @@ function spisak(list, item){
   return grupe(list.filter(x=>!(x.datum>d))) + (buduci.length ? `<h2 class="predstoji">Predstoji</h2>${grupe(buduci)}` : "");
 }
 
+// Predsednički izbori: uključuju se kad u stanju postoji predsednicki.aktivno = true (ili za probu sa ?predsednicki u adresi)
+const PRES_STATUS = { najavljeni:"Najavljeni", raspisani:"Raspisani", kampanja:"Kampanja u toku", prvi_krug:"Prvi krug održan", drugi_krug:"Drugi krug", zavrseni:"Završeni" };
+function predsednicki(){
+  const p = state.stanje && state.stanje.predsednicki;
+  if(p && p.aktivno) return p;
+  if(new URLSearchParams(location.search).has("predsednicki")) return Object.assign({ status:"najavljeni", kandidati:[] }, p||{}, { aktivno:true });
+  return null;
+}
+const kratko = t => { const x = String(t||"").split(";")[0].trim(); return x.length > 80 ? x.slice(0,78).replace(/\s+\S*$/,"") + "…" : x; };
+const danaIzmedju = (a,b) => Math.round((new Date(b+"T12:00:00") - new Date(a+"T12:00:00"))/86400000);
+const dana = n => (n%10===1 && n%100!==11) ? "dan" : "dana";
+
 function renderStatus(){
   const s = state.stanje; if(!s) return;
-  const start = new Date((s.izbori||"2026-10-25")+"T00:00:00");
-  const n = Math.max(0, Math.floor((new Date() - start)/86400000));
-  $("#dayN").textContent = n;
-  $("#dayL").textContent = n===1 ? "dan od izbora" : "dana od izbora";
-  $("#facts").innerHTML = [["Izbori",fmtDate(s.izbori)],["Rezultat",`${esc(s.procenat)} · ${esc(s.mandati)} od 250 mandata`],["Vlada",esc(s.vlada)],["Skupština",esc(s.skupstina)]]
-    .map(([k,v])=>`<div class="fact"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  const p = predsednicki(), danasD = danas();
+  document.body.dataset.mode = p ? "predsednicki" : "skupstinski";
+  const seats = `<span class="seatmini" aria-hidden="true"><i style="width:${(Number(s.mandati)||0)/2.5}%"></i></span>`;
+  let n, label, facts;
+  if(p){
+    $("#heroKicker").textContent = "Predsednički izbori · " + (p.datum ? fmtDate(p.datum) : "datum još nije raspisan");
+    $("#heroTitle").textContent = "Studenti ponovo pobeđuju";
+    if(p.datum && p.datum > danasD){ n = danaIzmedju(danasD, p.datum); label = `${dana(n)} do izbora`; }
+    else if(p.datum){ n = danaIzmedju(p.datum, danasD); label = n===0 ? "dan izbora" : `${dana(n)} od izbora`; if(n===0) n = "Danas"; }
+    else { n = danaIzmedju(s.izbori||"2026-10-25", danasD); label = `${dana(n)} od parlamentarnih izbora`; }
+    facts = [
+      ["Kandidat Studentske liste", esc(p.kandidat || "Biće objavljen"), ""],
+      ["Status", esc(PRES_STATUS[p.status] || p.status || "Najavljeni") + (p.drugi_krug ? ` · drugi krug ${fmtDate(p.drugi_krug)}` : ""), ""],
+      ["Skupština", `${esc(s.mandati)} od 250 mandata ${seats}`, "vlast"],
+    ];
+  } else {
+    $("#heroKicker").textContent = "Parlamentarni izbori · " + fmtDate(s.izbori||"2026-10-25");
+    $("#heroTitle").textContent = "Studenti su pobedili";
+    n = danaIzmedju(s.izbori||"2026-10-25", danasD); label = `${dana(n)} od izbora`;
+    facts = [
+      ["Rezultat", `${esc(s.procenat)} · ${esc(s.mandati)} od 250 ${seats}`, ""],
+      ["Skupština", esc(kratko(s.skupstina)), "vlast"],
+      ["Vlada", esc(kratko(s.vlada)), "vlast"],
+    ];
+  }
+  $("#dayN").textContent = n; $("#dayL").textContent = label;
+  $("#facts").innerHTML = facts.map(([k,v,go]) => go
+    ? `<button type="button" class="fact" data-goto="${go}" title="Otvori tab Skupština i Vlada"><span class="k">${k}</span><span class="v">${v}</span><span class="go" aria-hidden="true">→</span></button>`
+    : `<div class="fact"><span class="k">${k}</span><span class="v">${v}</span></div>`).join("");
+  // rezultati kandidata, kad postoje
+  const kand = (p && p.kandidati || []).slice().sort((a,b)=>(b.procenat||0)-(a.procenat||0));
+  $("#pres").hidden = !(p && (kand.length || p.napomena));
+  if(p) $("#pres").innerHTML = (kand.length ? `<div class="kand">${kand.map(k=>`<div class="krow${k.studenti?" sl":""}"><div class="kime"><b>${esc(k.ime)}</b>${k.lista?`<span>${esc(k.lista)}</span>`:""}</div><div class="kbar"><i style="width:${Math.min(100,Number(k.procenat)||0)}%"></i></div><div class="kpct">${k.procenat!=null?esc(String(k.procenat).replace(".",","))+"%":"–"}</div></div>`).join("")}</div>` : "")
+    + (p.napomena ? `<p class="pnapomena">${esc(p.napomena)}</p>` : "");
 }
 
 function renderTally(){
@@ -335,6 +363,7 @@ function setView(v){ state.view=v; state.q=""; render(); if(v!=="vesti") scrollT
 
 document.addEventListener("click", async e=>{
   const tab = e.target.closest(".tab"); if(tab){ setView(tab.dataset.view); return; }
+  const go = e.target.closest("[data-goto]"); if(go){ setView(go.dataset.goto); return; }
   const hb = e.target.closest("[data-heart]"); if(hb){ dajSrca(hb.closest(".hearts").dataset.hid, Number(hb.dataset.heart)); return; }
   const nb = e.target.closest(".news > button"); if(nb){ const a=nb.parentElement; a.classList.toggle("open"); nb.setAttribute("aria-expanded", String(a.classList.contains("open"))); if(a.classList.contains("open")) track("otvorena_vest", { id:a.dataset.id }); return; }
   const fc = e.target.closest("[data-cat]"); if(fc){ state.cat=fc.dataset.cat||null; render(); return; }
@@ -353,7 +382,7 @@ document.addEventListener("click", async e=>{
     track("rss", { nacin:"kopiranje" });
     const btn=$("#copyFeed"), url=$("#feedUrl").textContent;
     try{ await navigator.clipboard.writeText(url); btn.textContent="Kopirano"; }
-    catch{ const r=document.createRange(); r.selectNodeContents($("#feedUrl")); const s=getSelection(); s.removeAllRanges(); s.addRange(r); $(".sub details").open=true; btn.textContent="Adresa je označena"; }
+    catch{ const r=document.createRange(); r.selectNodeContents($("#feedUrl")); const s=getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent="Adresa je označena"; }
     setTimeout(()=>{ btn.textContent="Kopiraj adresu"; },2500);
   }
 });
@@ -427,7 +456,7 @@ if(ONESIGNAL_APP_ID && "serviceWorker" in navigator && "PushManager" in window){
   // pretplata je aktivna tek kad postoje i dozvola pregledača i OneSignal prijava; stanje stiže sa zakašnjenjem, zato i događaji i ponovna provera
   const isOn = () => !!(OS && OS.Notifications.permission && sub().optedIn);
   const show = (on = isOn()) => {
-    btn.querySelector("span").textContent = on ? "Obaveštenja uključena" : "Uključi obaveštenja";
+    btn.querySelector("span").textContent = on ? "Uključena" : "Obaveštenja";
     btn.classList.toggle("on", on); btn.title = on ? "Kliknite da isključite obaveštenja" : "";
   };
   const nedostupno = razlog => { if(!OS && !greska){ greska = razlog; console.warn("Obaveštenja nisu dostupna:", razlog); } };
