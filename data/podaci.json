@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-10T16:54+00:00",
+ "generisano": "2026-12-11T06:47+00:00",
  "stanje": {
   "azurirano": "2026-12-10",
   "izbori": "2026-10-25",
@@ -39,6 +39,26 @@
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
  },
  "vesti": [
+  {
+   "datum": "2026-12-11",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Treće OJT u predistražnom postupku proverava radove na Starom železničkom mostu",
+   "red": 44,
+   "sazetak": "Portparolka Trećeg OJT u Beogradu Jovana Pavlica rekla je da je tužilac sa policijom izvršio uviđaj i da tužilaštvo utvrđuje da li su pre početka radova pribavljeni potrebni akti i da li je izvedeno ono što je odobreno; građevinska inspekcija sačinila je zapisnik. Radovi su obustavljeni, a prema RTS-u Ministarstvo građevinarstva je tri puta odbilo zahtev za odobrenje radova. Beograd na vodi navodi da su uzorci čelične konstrukcije poslati na analizu.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6103852/stari-zeleznicki-most-ceka-nastavak-radova-tuzilastvo-pokrenulo-postupak.html",
+   "id": "v899"
+  },
+  {
+   "datum": "2026-12-10",
+   "izvor": "RTS / N1",
+   "kategorija": "institucije",
+   "naslov": "SBPOK ušao u VJT u Beogradu: Stefanoviću i Markoviću oduzeti telefoni i uručeni pozivi za saslušanje u JTOK",
+   "red": 84,
+   "sazetak": "JTOK je za RTS potvrdio da su pripadnici SBPOK, na predlog tog tužilaštva, izvršili naredbe Višeg suda u Beogradu – Posebnog odeljenja za organizovani kriminal; glavnom tužiocu VJT u Beogradu Nenadu Stefanoviću i zameniku Miodragu Markoviću oduzeti su mobilni telefoni i uručeni pozivi za saslušanje. JTOK je ranije formirao predmete na osnovu izveštaja Komisije Vrhovnog javnog tužilaštva o sedam predmeta. Stefanović kaže da je sve urađeno po zakonu i da očekuje isto postupanje prema Zagorki Dolovac; prema nezvaničnim saznanjima RTS-a, 11. decembra slede saslušanja još nekih tužilaca VJT.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6103867/vjt-sbpok-tuzioci.html",
+   "id": "v896"
+  },
   {
    "datum": "2026-12-10",
    "izvor": "RTS / FoNet",
@@ -81,6 +101,16 @@
   },
   {
    "datum": "2026-12-10",
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Radomir Saičić podneo ostavku na mesto narodnog poslanika",
+   "red": 68,
+   "sazetak": "Kandidat Studentskog pokreta za predsednika Republike Radomir Saičić podneo je ostavku na funkciju narodnog poslanika. RIK ga je 2. decembra proglasio za kandidata na izborima 27. decembra, na predlog grupe građana „Studenti ponovo pobeđuju”.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6103976/saicic-poslanik-ostavka.html",
+   "id": "v897"
+  },
+  {
+   "datum": "2026-12-10",
    "izvor": "RTV",
    "kategorija": "institucije",
    "naslov": "Odbor za odbranu i unutrašnje poslove jednoglasno odbio izveštaj MUP-a o stanju bezbednosti",
@@ -118,6 +148,16 @@
    "sazetak": "Viši sud u Zaječaru produžio je pritvor osmorici pripadnika MUP-a osumnjičenih za zlostavljanje i smrt Dalibora Dragijevića u Policijskoj upravi u Boru 2024. Viši sud u Nišu se prethodno oglasio mesno nenadležnim, pa je predmet prešao u Zaječar.",
    "url": "https://www.rts.rs/lat/vesti/hronika/6103614/produzen-pritvor-osmorici-pripadnika-mup-a-osumnjicenih-da-su-nasmrt-pretukli-dalibora-dragijevica.html",
    "id": "v879"
+  },
+  {
+   "datum": "2026-12-10",
+   "izvor": "RTS / Narodna skupština",
+   "kategorija": "institucije",
+   "naslov": "Čupić delegaciji BIE: zbog nedostatka informacija nema konačnog stava o Ekspu 2027",
+   "red": 54,
+   "sazetak": "Predsednik Skupštine Aleksandar Čupić i predsednici nadležnih odbora rekli su generalnom sekretaru Međunarodnog biroa za izložbe Dimitriju Kerkentzesu da ne mogu da zauzmu konačan stav o daljim koracima jer nemaju potpune informacije, naročito o bezbednosti i finansijama, i da treba otkloniti sumnje u nepravilnosti i korupciju. Kerkentzes je ukazao na mogućnost da Srbija angažuje nezavisnu međunarodnu kompaniju za procenu bezbednosti prostora izložbe.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6103915/ekspo-cupic-delegacija-biro.html",
+   "id": "v898"
   },
   {
    "datum": "2026-12-10",
@@ -188,6 +228,26 @@
    "sazetak": "Za pokrajinski budžet za 2027. glasala su 74 poslanika, a 16 je bilo protiv. Za sekretarku za socijalnu politiku izabrana je Zdravka Milenković, umesto Predraga Vuletića, koji je posle hapšenja podneo ostavku 18. novembra; opozicija je glasala protiv.",
    "url": "https://www.rtv.rs/sr_lat/vojvodina/novi-sad/usvojeni-budzet-ap-vojvodine-i-kadrovski-plan-za-2027.-godinu-(prenos-na-rtv1)_1765127.html",
    "id": "v885"
+  },
+  {
+   "datum": "2026-12-10",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Agencija za sprečavanje korupcije izrekla opomenu Zaštitniku građana Zoranu Pašaliću zbog neprijavljene promene imovine",
+   "red": 36,
+   "sazetak": "Kako je objavila pravnica Jelena Jerinić (ZLF), ASK je Pašaliću izrekla opomenu jer nije prijavio bitnu promenu imovine. Pašalić je za FoNet rekao da je postupak završen i da je reč o oružju koje je dobio od prijatelja koji je otišao u inostranstvo; Jerinić tvrdi da ga je Agencija „sve vreme štitila”.",
+   "url": "https://n1info.rs/vesti/jerinic-o-neprijavljenom-oruzju-pasalica-agencija-za-sprecavanje-korupcije-ga-je-sve-vreme-stitila/",
+   "id": "v900"
+  },
+  {
+   "datum": "2026-12-10",
+   "izvor": "RTV / UNS",
+   "kategorija": "mediji",
+   "naslov": "RTS prekinuo saradnju sa Aleksandrom Apostolovskim, autorom emisije „Za stolom sa Apostolom”",
+   "red": 30,
+   "sazetak": "Prema UNS-u, RTS je prekinuo saradnju sa autorom nedeljne društveno-političke emisije na Prvom programu, koja se emitovala od 31. maja. Apostolovski nije želeo da komentariše, a v.d. glavnog urednika Informativnog programa Milan Srdić nije odgovorio UNS-u.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/rts-prekinula-saradnju-sa-apostolovskim-autorom-emisije-za-stolom-sa-apostolom_1765336.html",
+   "id": "v901"
   },
   {
    "datum": "2026-12-09",
@@ -9008,10 +9068,11 @@
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6100598/zorana-mihajlovic-predsednik-izbori.html",
     "https://www.rtv.rs/sr_lat/izbori-2026/predsednicki-izbori/proglasena-kandidatura-zorane-mihajlovic-za-predsednicke-izbore_1764646.html",
     "https://n1info.rs/vesti/odgovor-zorane-mihajlovic-na-apel-vucica-da-se-povuce-iz-izborne-trke/",
-    "https://n1info.rs/vesti/rik-zreb-za-redosled-predsednickih-kandidata-na-glasackom-listicu-planiran-za-petak-u-18-casova/"
+    "https://n1info.rs/vesti/rik-zreb-za-redosled-predsednickih-kandidata-na-glasackom-listicu-planiran-za-petak-u-18-casova/",
+    "https://www.rts.rs/lat/vesti/politika/6103976/saicic-poslanik-ostavka.html"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature. Žreb za redosled na glasačkom listiću najavljen je za 11. decembar oko 18 časova.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. Žreb za redosled na glasačkom listiću najavljen je za 11. decembar oko 18 časova.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -9177,7 +9238,7 @@
    "tip": "korak",
    "status": "zvanicno",
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca. 7. dec: Stefanović je TOK-u podneo krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića zbog sumnje na zloupotrebu službenog položaja, tvrdeći da je tužiocima uskratio pravo na odbranu i postupao pod pritiskom Zagorke Dolovac i predsednika Komisije Gorana Ilića. 9. dec: VST je za N1 potvrdio da je Disciplinska komisija dostavila Stefanoviću i tužiocima VJT predloge za vođenje disciplinskog postupka na izjašnjenje.",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca. 7. dec: Stefanović je TOK-u podneo krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića zbog sumnje na zloupotrebu službenog položaja, tvrdeći da je tužiocima uskratio pravo na odbranu i postupao pod pritiskom Zagorke Dolovac i predsednika Komisije Gorana Ilića. 9. dec: VST je za N1 potvrdio da je Disciplinska komisija dostavila Stefanoviću i tužiocima VJT predloge za vođenje disciplinskog postupka na izjašnjenje. 10. dec: VJT u Beogradu ponovo se obratilo evropskim institucijama i UN zbog, kako navodi, pritiska. Istog dana pripadnici SBPOK ušli su u VJT u Beogradu i, kako je JTOK potvrdio za RTS i N1, po naredbama Višeg suda u Beogradu (Posebno odeljenje za organizovani kriminal) donetim na predlog JTOK-a, Stefanoviću i Markoviću oduzeli mobilne telefone; JTOK im je uručio pozive za saslušanje. Stefanović kaže da je sve urađeno po zakonu i da očekuje isto postupanje prema Zagorki Dolovac.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zoran Vidaković · Zagorka Dolovac",
    "izvori": [
     "https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika/",
@@ -9186,7 +9247,10 @@
     "https://n1info.rs/vesti/novars-jtok-uputio-poziv-za-saslusanje-nenadu-stefanovicu-i-njegovim-lojalistima-u-svojstvu-osumnjicenih/",
     "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/",
     "https://beograd.vjt.rs/aktuelnosti/podneta-krivicna-prijava-protiv-disciplinskog-tuzioca-vst/",
-    "https://n1info.rs/vesti/vst-za-n1-stefanovicu-i-drugim-tuziocima-dostavljeni-na-izjasnjenje-predlozi-za-vodjenje-disciplinskog-postupka/"
+    "https://n1info.rs/vesti/vst-za-n1-stefanovicu-i-drugim-tuziocima-dostavljeni-na-izjasnjenje-predlozi-za-vodjenje-disciplinskog-postupka/",
+    "https://beograd.vjt.rs/aktuelnosti/dopunsko-obracanje-evropskim-i-medjunarodnim-institucijama/",
+    "https://www.rts.rs/lat/vesti/hronika/6103867/vjt-sbpok-tuzioci.html",
+    "https://n1info.rs/vesti/najnovija-vest-sbpok-usao-u-vjt/"
    ],
    "id": "h128"
   },
@@ -11126,9 +11190,9 @@
    "id": "o05"
   },
   {
-   "azurirano": "2026-12-04",
+   "azurirano": "2026-12-11",
    "datum": "2026-10-29",
-   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor. 4. dec: Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za disciplinski postupak protiv Stefanovića i šest tužilaca VJT u Beogradu. Smene čelnika BIA, VBA, Ustavnog suda i VJT još nisu sprovedene.",
+   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor. 4. dec: Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za disciplinski postupak protiv Stefanovića i šest tužilaca VJT u Beogradu. 10. dec: po naredbi Višeg suda na predlog JTOK-a, SBPOK je Stefanoviću i zameniku Miodragu Markoviću oduzeo telefone, a JTOK im je uručio pozive za saslušanje. Smene čelnika BIA, VBA, Ustavnog suda i VJT još nisu sprovedene.",
    "naslov": "Smena čelnika policije, BIA, VBA, Ustavnog suda i VJT",
    "opis": "Tražene ostavke: Vasiljević, Orlić, Jovanić, Petrov, Stefanović; smene u vrhu policije (Kričak, Repac i drugi).",
    "status": "najavljeno",
