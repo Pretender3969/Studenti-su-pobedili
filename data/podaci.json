@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-11T15:16+00:00",
+ "generisano": "2026-12-12T06:50+00:00",
  "stanje": {
-  "azurirano": "2026-12-10",
+  "azurirano": "2026-12-12",
   "izbori": "2026-10-25",
   "mandati": 140,
   "procenat": "53,01%",
@@ -36,9 +36,51 @@
    }
   ],
   "skupstina": "Konstituisana 17. nov 2026 (15. saziv); predsednik Aleksandar Čupić, šest potpredsednika i generalna sekretarka Mirjana Radaković izabrani 19. nov; članovi 20 odbora izabrani 24. nov (SNS ne učestvuje u radu odbora); stalne delegacije izabrane 25. nov, čime je završena konstitutivna sednica. Predsednici odbora izabrani 26. i 30. nov i 2. dec (Studentska lista vodi sve osim jednog odbora).",
-  "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026."
+  "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026.",
+  "predsednicki": {
+   "aktivno": true,
+   "datum": "2026-12-27",
+   "status": "kampanja",
+   "kandidat": "Radomir Saičić",
+   "kandidati": [
+    {
+     "ime": "Bogoljub Karić",
+     "lista": "Pokret snaga Srbije"
+    },
+    {
+     "ime": "Ivica Dačić",
+     "lista": "Koalicija „Ivica Dačić – Nema predaje, živela Srbija” (SPS, Jedinstvena Srbija, Zeleni Srbije)"
+    },
+    {
+     "ime": "Radomir Saičić",
+     "lista": "Grupa građana „Studenti ponovo pobeđuju”",
+     "studenti": true
+    }
+   ],
+   "napomena": "RIK je utvrdio listu od tri kandidata; redosled na listiću određen žrebom 11. decembra."
+  }
  },
  "vesti": [
+  {
+   "datum": "2026-12-12",
+   "red": 92,
+   "izvor": "RTS / N1",
+   "kategorija": "bezbednost",
+   "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču: vanredna situacija u Obrenovcu, evakuisano naselje",
+   "sazetak": "Oko 3.30 eksplodirao je blok A fabrike; prema direktoru, prva eksplozija bila je u objektu za sušenje eksploziva, a Sektor za vanredne situacije navodi mnogo povređenih i pokušava da zaštiti blok B. Urgentni centar je u prvom talasu primio oko 300 pacijenata; podaci o eventualno stradalima zasad nisu zvanično saopšteni. Opština Obrenovac proglasila je vanrednu situaciju i evakuaciju Bariča, a prva merenja vazduha su u dozvoljenim granicama.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6105180/razorne-eksplozije-u-fabrici-namenske-industrije-u-baricu-kod-obrenovca---veliki-broj-povredjenih-evakuacija-mestana.html",
+   "id": "v911"
+  },
+  {
+   "datum": "2026-12-12",
+   "red": 50,
+   "izvor": "Studenti",
+   "kategorija": "izbori",
+   "naslov": "Saičić otkazao sve predizborne obilaske i skupove posle eksplozije u Bariču",
+   "sazetak": "Studentski pokret objavio je da su svi planirani predizborni obilasci i skupovi Radomira Saičića za naredni period otkazani i pozvao građane da prate zvanična obaveštenja. Pokret je prenosio i obaveštenja Kriznog štaba Obrenovca i pozvao na donacije za evakuisane.",
+   "url": "https://studenti.org.rs/vesti/baric/",
+   "id": "v912"
+  },
   {
    "datum": "2026-12-11",
    "red": 74,
@@ -48,6 +90,16 @@
    "sazetak": "Bivši rukometaš i član SNS Vladimir Mandić uhapšen je 11. decembra u Istočnom Sarajevu po međunarodnoj poternici Interpola Beograd. Sud BiH odredio mu je ekstradicioni pritvor do 18 dana (do 28. decembra); Mandić je rekao da se protivi izručenju i traži redovan ekstradicioni postupak. VJT u Nišu ga sumnjiči za zloupotrebu položaja u IPA projektu Srbija–Bugarska vrednom oko 275.000 evra.",
    "url": "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
    "id": "v902"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 70,
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "RIK žrebom utvrdio redosled: Karić prvi, Dačić drugi, Saičić treći na listiću",
+   "sazetak": "Na listi kandidata za predsedničke izbore 27. decembra su Bogoljub Karić (broj 1), Ivica Dačić – koalicija „Ivica Dačić – Nema predaje, živela Srbija” (broj 2) i Radomir Saičić – grupa građana „Studenti ponovo pobeđuju” (broj 3). Protiv odluke o utvrđivanju liste kandidata prigovor se može podneti RIK-u u roku od 48 časova.",
+   "url": "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html",
+   "id": "v913"
   },
   {
    "datum": "2026-12-11",
@@ -71,6 +123,16 @@
   },
   {
    "datum": "2026-12-11",
+   "red": 62,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Gradonačelnica Smedereva Jasmina Vojinović podnela ostavku iz pritvora",
+   "sazetak": "Vojinović je, prema lokalnom portalu SDcafe, Skupštini grada uputila neopozivu ostavku iz ličnih razloga. U pritvoru je od 13. novembra zbog sumnje u vezi sa divljom deponijom Jelen Do, a pritvor joj je 9. decembra produžen za 30 dana. O ostavci odbornici odlučuju na sednici 14. decembra.",
+   "url": "https://www.rtv.rs/sr_lat/politika/gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora_1765712.html",
+   "id": "v914"
+  },
+  {
+   "datum": "2026-12-11",
    "red": 60,
    "izvor": "N1 / FoNet",
    "kategorija": "izbori",
@@ -88,6 +150,16 @@
    "sazetak": "Prema izveštajima o troškovima kampanje za izbore 25. oktobra, SNS je potrošila oko milijardu dinara, od čega 725 miliona na oglašavanje. Studentska lista potrošila je 527 miliona, uz donacije građana veće od 255 miliona, i navodi da je budžetu vratila 426 miliona dinara.",
    "url": "https://n1info.rs/vesti/cins-sns-za-kampanju-potrosila-rekordnih-milijardu-dinara-sl-od-gradjana-dobila-preko-255-miliona-dinara/",
    "id": "v906"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 50,
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Topola: razrešena predsednica opštine Jasna Vuković (SNS), nova većina čeka privremeni organ i nove izbore",
+   "sazetak": "Za razrešenje su glasala sva 22 prisutna odbornika; nedelju dana ranije za predsednika Skupštine opštine izabran je Mirko Jevtić iz grupe građana „Novi ljudi – Bolja Topola”. Vuković ostaje u tehničkom mandatu, a nova većina kaže da neće birati novog predsednika opštine, već čeka da nova vlada uvede privremeni organ i raspiše izbore.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6105049/topola-smenjena-predsednica-opstine.html",
+   "id": "v915"
   },
   {
    "datum": "2026-12-11",
@@ -111,6 +183,16 @@
   },
   {
    "datum": "2026-12-11",
+   "red": 44,
+   "izvor": "FoNet / Razglas",
+   "kategorija": "mediji",
+   "naslov": "VJT u Kraljevu vodi postupak protiv Dragana J. Vučićevića zbog izjave o studentima iz Novog Pazara",
+   "sazetak": "Prema FoNetu, osumnjičeni D.V. u postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje je vlasnik TV Informer Dragan J. Vučićević. Postupak se odnosi na njegov komentar o studentima Državnog univerziteta u Novom Pazaru koji su u oktobru 2025. pešačili do Novog Sada, a koje je nazvao „Hamasovcima”; odluka sledi posle dokaznih radnji.",
+   "url": "https://razglas-news.com/2026/12/11/dragan-j-vucicevic-osumnjicen-za-rasnu-diskriminaciju-i-izazivanje-nacionalne-i-verske-mrznje/",
+   "id": "v916"
+  },
+  {
+   "datum": "2026-12-11",
    "red": 42,
    "izvor": "N1 / FoNet",
    "kategorija": "mediji",
@@ -118,6 +200,16 @@
    "sazetak": "Novinarke su dale izjave povodom krivične prijave koju je 2. decembra protiv njih podneo član SNS Vukša Dragović zbog izveštavanja sa protesta u Novom Sadu, i same su podnele prijavu protiv njega zbog lažnog prijavljivanja. Tužilaštvo treba da odluči da li će prijavu odbaciti.",
    "url": "https://n1info.rs/vesti/novinarke-podnele-krivicnu-prijavu-protiv-vukse-zbog-laznog-prijavljivanja/",
    "id": "v908"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 42,
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Skupštinski odbori za privredu i finansije 14. decembra zajedno o stanju u EPS-u",
+   "sazetak": "Zajedničku sednicu sazvali su Ivan Ćirić i Dejan Šoškić, a jedina tačka je stanje u elektroprivredi i troškovi poslovanja. EPS traži poskupljenje struje od 21,8 odsto; AERS je ranije ocenio da su neki troškovi precenjeni i zatražio dodatne informacije.",
+   "url": "https://www.rtv.rs/sr_lat/politika/u-ponedeljak-skupstinski-odbori-o-stanju-u-elektroprivredi-srbije_1765665.html",
+   "id": "v917"
   },
   {
    "datum": "2026-12-11",
@@ -131,6 +223,26 @@
   },
   {
    "datum": "2026-12-11",
+   "red": 32,
+   "izvor": "RTV",
+   "kategorija": "mediji",
+   "naslov": "Medijska udruženja ponovo traže obustavu poziva za komisije za sufinansiranje medija do izbora vlade",
+   "sazetak": "ANEM, NUNS, Asocijacija medija, Asocijacija onlajn medija, Slavko Ćuruvija fondacija i Lokal pres traže od Ministarstva informisanja da do nove vlade obustavi javni poziv za Registar kandidata za članove komisija. Ministar u tehničkoj vladi Boris Bratina ranije je odbio zahtev navodeći da za to nema pravnog osnova.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/novinarska-udruzenja-obustaviti-javni-poziv-za-upis-u-registar-kandidata-za-clanove-komisija-za-projektno-sufinansiranje-medijskih-sadrzaja-do-izbora-vlade_1765728.html",
+   "id": "v918"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 30,
+   "izvor": "RTS",
+   "kategorija": "program",
+   "naslov": "Delegacija EU organizovala prvi sastanak predstavnika Studentske liste i evropskih kompanija (CEBAC)",
+   "sazetak": "Otpravnik poslova Delegacije EU Džulijan Vasalo rekao je da su reforme vladavine prava ključne za očuvanje radnih mesta i investicija. Najavljeni su novi susreti predstavnika Studentske liste i evropske poslovne zajednice.",
+   "url": "https://www.rts.rs/lat/vesti/ekonomija/6105041/delegacija-eu-sa-predstavnicima-studentske-liste-i-cebac-a-o-ekonomskoj-buducnosti-srbije.html",
+   "id": "v920"
+  },
+  {
+   "datum": "2026-12-11",
    "red": 28,
    "izvor": "Studenti",
    "kategorija": "program",
@@ -138,6 +250,16 @@
    "sazetak": "Povodom prinudnog iseljenja zakazanog za 15. decembar, studenti traže od javnih izvršitelja da ne sprovode iseljenja iz jedinih domova dok se ne izmeni Zakon o izvršenju i obezbeđenju. Najavljuju da će izmenama zakona proširiti zaštitu prava na dom.",
    "url": "https://studenti.org.rs/vesti/apel_3/",
    "id": "v910"
+  },
+  {
+   "datum": "2026-12-11",
+   "red": 28,
+   "izvor": "VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Evropska komisija odgovorila VJT u Beogradu da prati razvoj situacije u tužilaštvu",
+   "sazetak": "Prema saopštenju VJT u Beogradu, Generalni direktorat za proširenje odgovorio je na obraćanje s kraja novembra da prati događaje u pravosuđu i da hijerarhijski nadzor u tužilaštvu treba da bude uređen zakonom uz procesne garancije. Komisija podseća na zabrinutost zbog političkog pritiska na pravosuđe iz izveštaja od 4. novembra.",
+   "url": "https://beograd.vjt.rs/aktuelnosti/odgovor-evropske-komisije/",
+   "id": "v919"
   },
   {
    "datum": "2026-12-10",
@@ -9161,15 +9283,35 @@
     "https://n1info.rs/vesti/rik-zreb-za-redosled-predsednickih-kandidata-na-glasackom-listicu-planiran-za-petak-u-18-casova/",
     "https://www.rts.rs/lat/vesti/politika/6103976/saicic-poslanik-ostavka.html",
     "https://n1info.rs/vesti/zorana-mihajlovic-povukla-kandidaturu-za-predsednicke-izbore/",
-    "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/"
+    "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html",
+    "https://studenti.org.rs/vesti/baric/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Žreb za redosled na glasačkom listiću najavljen je za 11. decembar oko 18 časova.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
    "status": "najavljeno",
    "tip": "izbori",
    "id": "h119"
+  },
+  {
+   "datum": "2026-12-12",
+   "izvori": [
+    "https://www.rts.rs/lat/vesti/hronika/6105180/razorne-eksplozije-u-fabrici-namenske-industrije-u-baricu-kod-obrenovca---veliki-broj-povredjenih-evakuacija-mestana.html",
+    "https://n1info.rs/vesti/najnovije-vesti-eksplozija-u-baricu-blog/",
+    "https://n1info.rs/vesti/krizni-stab-proglasena-vanredna-situacija-u-obrenovcu-gradjani-iz-barica-se-smestaju-u-skole/",
+    "https://n1info.rs/vesti/potvrdjeno-eksplodirao-blok-a-u-prvoj-iskri-u-baricu-iz-mup-a-kazu-da-ima-mnogo-povredjenih/",
+    "https://n1info.rs/vesti/prema-prvim-rezultatima-vazduh-u-obrenovcu-bezbedan/",
+    "https://studenti.org.rs/vesti/baric/"
+   ],
+   "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknulo je više snažnih eksplozija, koje je registrovao i Republički seizmološki zavod. Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike i da ima mnogo povređenih, a vatrogasci pokušavaju da spreče širenje požara na blok B sa eksplozivnim sredstvima. Prema direktoru fabrike, prva eksplozija dogodila se u objektu za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja Barič, a evakuisani se smeštaju u obrenovačke škole. Urgentni centar je u prvom talasu primio oko 300 pacijenata. Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić rekao je da zasad nema podataka o eventualno stradalima u krugu fabrike. Prva merenja kvaliteta vazduha su u dozvoljenim granicama. Uzrok nije zvanično utvrđen.",
+   "osobe": "„Prva iskra Namenska” · Sektor za vanredne situacije MUP · Krizni štab GO Obrenovac · Ivica Dačić",
+   "red": 88,
+   "status": "zvanicno",
+   "tip": "incident",
+   "id": "h138"
   },
   {
    "datum": "2026-12-11",
@@ -9477,10 +9619,11 @@
     "https://n1info.rs/vesti/tuzilastvo-predlozilo-pritvor-za-dragana-j-vucicevica/",
     "https://www.rts.rs/lat/vesti/hronika/6093467/dragan-j-vucicevic-pritvor-30-dana-informer.html",
     "https://n1info.rs/vesti/vucicevicu-odredjen-pritvor-do-30-dana-njegov-advokat-na-putu-je-ka-cz-u/",
-    "https://n1info.rs/vesti/odbijene-zalbe-advokata-vucicevic-ostaje-u-pritvoru/"
+    "https://n1info.rs/vesti/odbijene-zalbe-advokata-vucicevic-ostaje-u-pritvoru/",
+    "https://razglas-news.com/2026/12/11/dragan-j-vucicevic-osumnjicen-za-rasnu-diskriminaciju-i-izazivanje-nacionalne-i-verske-mrznje/"
    ],
    "naslov": "Uhapšen vlasnik TV Informer Dragan J. Vučićević",
-   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra.",
+   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru.",
    "osobe": "Dragan J. Vučićević · TV Informer · Drugo OJT Beograd",
    "red": 90,
    "status": "zvanicno",
@@ -9950,10 +10093,11 @@
     "https://n1info.rs/vesti/uhapsena-gradonacelnica-smedereva/",
     "https://www.rtv.rs/sr_lat/drustvo/uhapsena-gradonacelnica-smedereva-i-jos-dve-osobe-zbog-divlje-deponije_1758339.html",
     "https://razglas-news.com/2026/11/12/uhapsena-gradonacelnica-smedereva-jasmina-vojinovic/",
-    "https://www.rts.rs/lat/vesti/hronika/6103163/produzen-pritvor-gradonacelnici-smedereva-nacelnici-gradske-uprave-i-direktoru-jkp-zbog-divlje-deponije.html"
+    "https://www.rts.rs/lat/vesti/hronika/6103163/produzen-pritvor-gradonacelnici-smedereva-nacelnici-gradske-uprave-i-direktoru-jkp-zbog-divlje-deponije.html",
+    "https://www.rtv.rs/sr_lat/politika/gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora_1765712.html"
    ],
    "naslov": "Uhapšena gradonačelnica Smedereva zbog nelegalnog odlaganja otpada",
-   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke.",
+   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke. 11. dec: Vojinović je iz pritvora podnela neopozivu ostavku na funkciju gradonačelnice, navodeći lične razloge; Skupština grada o ostavci odlučuje 14. decembra.",
    "osobe": "Jasmina Vojinović · Ivana Mitrović Stamenković · Miroslav Ilić · JKP „Zelenilo i groblja” · OJT u Smederevu",
    "red": 85,
    "status": "zvanicno",
