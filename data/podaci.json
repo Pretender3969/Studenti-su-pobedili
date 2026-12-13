@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-12T15:14+00:00",
+ "generisano": "2026-12-13T06:48+00:00",
  "stanje": {
   "azurirano": "2026-12-12",
   "izbori": "2026-10-25",
@@ -62,6 +62,16 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-13",
+   "red": 85,
+   "izvor": "RTS",
+   "kategorija": "bezbednost",
+   "naslov": "Trodnevna žalost zbog Bariča; Čupić sazvao sednicu Saveta za nacionalnu bezbednost uz prisustvo tužilaca",
+   "sazetak": "Vlada u tehničkom mandatu proglasila je Dane žalosti od 13. do 15. decembra; premijer u tehničkom mandatu Đuro Macut saopštio je da je najmanje 1.772 ljudi zatražilo pomoć u bolnicama, a poginulo je najmanje 11. V.d. predsednika Republike Aleksandar Čupić sazvao je za 13. decembar u 12 časova sednicu Saveta za nacionalnu bezbednost, kojoj prisustvuju i pojedini tužioci, i poručio da saniranje posledica mora biti prioritet sadašnje i buduće vlade.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6105512/eksplozija-prva-iskra-baric-obrenovac-srbija.html",
+   "id": "v926"
+  },
+  {
    "datum": "2026-12-12",
    "red": 95,
    "izvor": "RTS",
@@ -113,6 +123,26 @@
   },
   {
    "datum": "2026-12-12",
+   "red": 50,
+   "izvor": "Razglas",
+   "kategorija": "izbori",
+   "naslov": "RIK: pravo glasa na predsedničkim izborima ima 6.448.062 birača",
+   "sazetak": "Na 98. sednici RIK je, na osnovu rešenja Ministarstva državne uprave o zaključenju jedinstvenog biračkog spiska, utvrdio broj birača i isto toliko glasačkih listića, koji se štampaju u 29 jezičkih varijanti. Predsednik RIK-a Vladimir Dimitrijević najavio je početak štampanja izbornog materijala 13. decembra u 18 časova u Službenom glasniku.",
+   "url": "https://razglas-news.com/2026/12/12/rik-na-predsednickim-izborima-pravo-glasa-ce-imati-6-448-062-biraca/",
+   "id": "v927"
+  },
+  {
+   "datum": "2026-12-12",
+   "red": 45,
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "Grad Beograd proglasio vanrednu situaciju u Obrenovcu i na Čukarici, Hala 3 Sajma prihvatni centar",
+   "sazetak": "Gradonačelnik Aleksandar Šapić rekao je posle sednice Gradskog štaba za vanredne situacije da će Hala 3 Beogradskog sajma biti prihvatni centar za građane koji su ostali bez domova, a da će Grad posle ukidanja vanredne situacije formirati komisiju za popis štete od kuće do kuće i isplatu odštete. Informacije sa terena Grad će dostavljati Generalnom sekretarijatu Vlade radi centralizovanog obaveštavanja javnosti.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/sapic-vanredna-situacija-u-obrenovcu-i-cukarici-hala-3-od-sutra-prihvatni-centar_1765993.html",
+   "id": "v928"
+  },
+  {
+   "datum": "2026-12-12",
    "red": 40,
    "izvor": "N1",
    "kategorija": "izbori",
@@ -120,6 +150,16 @@
    "sazetak": "Predsednički kandidat Ivica Dačić otkazao je sve predizborne aktivnosti posle eksplozije u Bariču; isto je ranije učinio i Studentski pokret za skupove Radomira Saičića.",
    "url": "https://n1info.rs/vesti/dacic-otkazao-sve-predizborne-aktivnosti-zbog-eksplozije-u-baricu/",
    "id": "v924"
+  },
+  {
+   "datum": "2026-12-12",
+   "red": 35,
+   "izvor": "N1 / Insajder",
+   "kategorija": "institucije",
+   "naslov": "Mrđa (Studentska lista): uzrok eksplozije u Bariču biće jasan tek posle istrage TOK",
+   "sazetak": "Zamenik predsednice Odbora za odbranu i unutrašnje poslove Predrag Mrđa rekao je za Insajder da odbori očekuju maksimalno angažovanje nadležnih institucija. Povodom izjave ministra odbrane u tehničkom mandatu Bratislava Gašića da se ne isključuje diverzija, upitao je da li ministar u tehničkom mandatu ima pravo da zloupotrebljava tu poziciju; direktor VBA Nenad Nešović rekao je u Skupštini da nema saznanja o diverziji.",
+   "url": "https://n1info.rs/vesti/mrdja-studentska-lista-bice-jasno-sta-se-dogodilo-u-prvoj-iskri-u-baricu-tek-posle-istrage-tok/",
+   "id": "v929"
   },
   {
    "datum": "2026-12-12",
@@ -9336,10 +9376,11 @@
     "https://n1info.rs/vesti/rik-nestorovic-definitivno-odbijen-za-kandidaturu-mihajlovic-odustala/",
     "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html",
     "https://studenti.org.rs/vesti/baric/",
-    "https://n1info.rs/vesti/dacic-otkazao-sve-predizborne-aktivnosti-zbog-eksplozije-u-baricu/"
+    "https://n1info.rs/vesti/dacic-otkazao-sve-predizborne-aktivnosti-zbog-eksplozije-u-baricu/",
+    "https://razglas-news.com/2026/12/12/rik-na-predsednickim-izborima-pravo-glasa-ce-imati-6-448-062-biraca/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti; štampanje počinje 13. decembra.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -9357,10 +9398,15 @@
     "https://studenti.org.rs/vesti/baric/",
     "https://www.rts.rs/lat/vesti/hronika/6105329/baric-eksplozija-prva-iskra.html",
     "https://n1info.rs/vesti/stradali-u-eksploziji-u-fabrici-prva-iskra-u-baricu/",
-    "https://www.rtv.rs/sr_lat/politika/pocela-hitna-sednica-vlade-srbije-u-tehnickom-mandatu-povodom-nesrece-u-baricu_1765968.html"
+    "https://www.rtv.rs/sr_lat/politika/pocela-hitna-sednica-vlade-srbije-u-tehnickom-mandatu-povodom-nesrece-u-baricu_1765968.html",
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1534/",
+    "https://n1info.rs/vesti/causic-ogromne-kolicine-eksploziva-u-bloku-b-vec-eksplodirale-vatrogasci-brane-od-vatre-opasne-hemikalije/",
+    "https://www.rtv.rs/sr_lat/drustvo/sapic-vanredna-situacija-u-obrenovcu-i-cukarici-hala-3-od-sutra-prihvatni-centar_1765993.html",
+    "https://www.rts.rs/lat/vesti/drustvo/6105512/eksplozija-prva-iskra-baric-obrenovac-srbija.html",
+    "https://studenti.org.rs/vesti/dani_zalosti/"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike, a vatrogasci su do 9 časova sprečili širenje požara na blok B, u kojem je bilo nekoliko stotina tona eksploziva. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; oko 340 ljudi bez krova smešteno je u obrenovačke škole. Prema Čaušiću na zajedničkoj sednici skupštinskih odbora, poginulo je najmanje 11 ljudi, među njima vatrogasac iz Obrenovca, 21 osoba izvučena je iz ruševina, a 1.642 je zatražilo medicinsku pomoć (policija je ranije saopštila sedam poginulih; konačan broj nije saopšten). Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. V.d. predsednika Republike Aleksandar Čupić sazvao je za 13. decembar sednicu Saveta za nacionalnu bezbednost uz prisustvo pojedinih tužilaca.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
