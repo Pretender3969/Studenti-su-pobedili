@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-13T06:48+00:00",
+ "generisano": "2026-12-13T15:13+00:00",
  "stanje": {
   "azurirano": "2026-12-12",
   "izbori": "2026-10-25",
@@ -70,6 +70,36 @@
    "sazetak": "Vlada u tehničkom mandatu proglasila je Dane žalosti od 13. do 15. decembra; premijer u tehničkom mandatu Đuro Macut saopštio je da je najmanje 1.772 ljudi zatražilo pomoć u bolnicama, a poginulo je najmanje 11. V.d. predsednika Republike Aleksandar Čupić sazvao je za 13. decembar u 12 časova sednicu Saveta za nacionalnu bezbednost, kojoj prisustvuju i pojedini tužioci, i poručio da saniranje posledica mora biti prioritet sadašnje i buduće vlade.",
    "url": "https://www.rts.rs/lat/vesti/drustvo/6105512/eksplozija-prva-iskra-baric-obrenovac-srbija.html",
    "id": "v926"
+  },
+  {
+   "datum": "2026-12-13",
+   "izvor": "RTV / Tanjug",
+   "kategorija": "bezbednost",
+   "naslov": "Održana sednica Saveta za nacionalnu bezbednost o Bariču: broj poginulih porastao na 13, JTOK već vrši istražne radnje",
+   "red": 82,
+   "sazetak": "Sednici koju je sazvao v.d. predsednika Republike Aleksandar Čupić prisustvovali su i premijer u tehničkom mandatu Đuro Macut, ministri odbrane, unutrašnjih poslova i pravde, direktori BIA, VBA i VOA, vrhovna javna tužiteljka Zagorka Dolovac i glavni tužilac za organizovani kriminal Mladen Nenadić. Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje i da je pojačana bezbednost vojnih objekata i namenske industrije; JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Prema dosadašnjim informacijama poginulo je 13 osoba.",
+   "url": "https://www.rtv.rs/sr_lat/politika/cupic-nakon-sednice-saveta-situacija-se-stabilizuje-pozari-pod-kontrolom-jtok-vec-vrsi-istrazne-radnje_1766024.html",
+   "id": "v930"
+  },
+  {
+   "datum": "2026-12-13",
+   "izvor": "N1 / FoNet",
+   "kategorija": "izbori",
+   "naslov": "Transparentnost Srbija: o budžetskom novcu za kampanju predsedničkih kandidata odlučuje Vlada, ne kandidati",
+   "red": 38,
+   "sazetak": "Povodom poziva Bogoljuba Karića da se kandidati odreknu budžetskih sredstava za kampanju u korist obnove Bariča, Transparentnost Srbija navodi da kandidati ne mogu da odlučuju o nameni tog novca, već Vlada (iz budžetske rezerve) ili Skupština pri usvajanju budžeta. U tekstu se navodi i da će SNS novac namenjen kampanji donirati žrtvama u Bariču.",
+   "url": "https://n1info.rs/vesti/transparentnost-srbija-bogoljub-karic-novac/",
+   "id": "v931"
+  },
+  {
+   "datum": "2026-12-13",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Baucal (Studentska lista) poziva Vladu u tehničkom mandatu da aktivira Mehanizam civilne zaštite EU",
+   "red": 32,
+   "sazetak": "Predsednik skupštinskog Odbora za evropske integracije Aleksandar Baucal ocenio je da bi Vlada u tehničkom mandatu trebalo što pre da aktivira Mehanizam civilne zaštite Evropske unije zbog posledica eksplozije u Bariču. Predsednica Evropske komisije Ursula fon der Lajen dan ranije je poručila da je EU spremna da pruži svu potrebnu pomoć.",
+   "url": "https://www.rtv.rs/sr_lat/politika/baucal-pozvao-vladu-srbije-u-tehnickom-mandatu-da-sto-pre-aktivira-mehanizam-civilne-zastite-eu_1766092.html",
+   "id": "v932"
   },
   {
    "datum": "2026-12-12",
@@ -9403,10 +9433,13 @@
     "https://n1info.rs/vesti/causic-ogromne-kolicine-eksploziva-u-bloku-b-vec-eksplodirale-vatrogasci-brane-od-vatre-opasne-hemikalije/",
     "https://www.rtv.rs/sr_lat/drustvo/sapic-vanredna-situacija-u-obrenovcu-i-cukarici-hala-3-od-sutra-prihvatni-centar_1765993.html",
     "https://www.rts.rs/lat/vesti/drustvo/6105512/eksplozija-prva-iskra-baric-obrenovac-srbija.html",
-    "https://studenti.org.rs/vesti/dani_zalosti/"
+    "https://studenti.org.rs/vesti/dani_zalosti/",
+    "https://n1info.rs/vesti/blog-najnovije-vesti-eksplozija-u-baricu-trodnevna-zalost/",
+    "https://www.rtv.rs/sr_lat/politika/cupic-nakon-sednice-saveta-situacija-se-stabilizuje-pozari-pod-kontrolom-jtok-vec-vrsi-istrazne-radnje_1766024.html",
+    "https://n1info.rs/vesti/cupic-pozari-u-baricu-pod-kontrolom-povratak-se-preporucuje/"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. V.d. predsednika Republike Aleksandar Čupić sazvao je za 13. decembar sednicu Saveta za nacionalnu bezbednost uz prisustvo pojedinih tužilaca.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
