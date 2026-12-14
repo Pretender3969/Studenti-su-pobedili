@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-14T08:09+00:00",
+ "generisano": "2026-12-14T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-12",
   "izbori": "2026-10-25",
@@ -73,6 +73,56 @@
   },
   {
    "datum": "2026-12-14",
+   "red": 78,
+   "izvor": "N1 / Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Sanja Fric prihvatila predlog studenata da bude kandidatkinja za mandatarku: „ekspoze je spreman”",
+   "sazetak": "Poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara i da, po njenoj proceni, mandatar može biti poznat do kraja meseca, a vlada nekoliko dana kasnije. Navodi da imena koja su kružila posle sastanka studenata i poslanika nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana.",
+   "url": "https://n1info.rs/vesti/fric-moja-ocena-je-da-cemo-imati-mandatara-do-kraja-meseca-ekspoze-spreman/",
+   "id": "v939"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 72,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Republički štab odlučio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada proglasila elementarnu nepogodu zbog Bariča",
+   "sazetak": "Premijer u tehničkom mandatu Đuro Macut rekao je posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije da Srbija aktivira Mehanizam civilne zaštite EU, pre svega za saniranje ekoloških posledica i merne instrumente. Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću), dala saglasnost RFZO-u da donira opremu za smeštaj na Beogradskom sajmu i otvorila dinarski i devizni račun pri Ministarstvu za javna ulaganja za donacije.",
+   "url": "https://n1info.rs/vesti/macut-srbija-ce-aktivirati-mehanizam-civilne-zastite-eu/",
+   "id": "v940"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 62,
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Skupština grada Smedereva konstatovala ostavku gradonačelnice Jasmine Vojinović, prestao mandat zameniku i Gradskom veću",
+   "sazetak": "Ostavka koju je Vojinović podnela 11. decembra iz pritvora zavedena je i saopštena na sednici Skupštine grada; time je prestao mandat i zameniku gradonačelnika i članovima Gradskog veća, koji vode tekuće poslove do izbora novog rukovodstva na sednici u roku od 30 dana. Glavni pretres u predmetu divlje deponije Jelen Do zakazan je za 30. decembar.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6106187/smederevo-ostavka.html",
+   "id": "v941"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 60,
+   "izvor": "N1 / Beta",
+   "kategorija": "izbori",
+   "naslov": "VJT u Nišu formiralo predmet zbog sumnje na kupovinu glasova i fiktivne birače u Surdulici pred izbore 25. oktobra",
+   "sazetak": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu formiralo je predmet po krivičnoj prijavi od 11. decembra protiv neimenovanih aktivista SNS iz Leskovca i zaposlenih u opštinskoj upravi Surdulice i zatražilo informacije od policije. Sumnja se da su ljudi iz Žitorađe, Prekodolca, Dekutinca i Poloma plaćani da podnesu lažne prijave promene prebivališta.",
+   "url": "https://n1info.rs/vesti/tuzilastvo-proverava-navode-o-kupovini-glasova-i-fantomskim-biracima-u-surdulici/",
+   "id": "v942"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 56,
+   "izvor": "N1 / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Skupštinski Odbor za kulturu pokreće inicijativu za ukidanje leks specijalisa o Generalštabu",
+   "sazetak": "Na predlog poslanice Studentske liste Milene Đorđijević, Odbor za kulturu i informisanje odlučio je da pokrene inicijativu za donošenje zakona o prestanku važenja leks specijalisa o Generalštabu, uz otklanjanje pravnih posledica njegove primene. Odbor traži dokumentaciju o zaštiti i prestanku zaštite Generalštaba od zavoda za zaštitu spomenika, ministarstava i drugih organa, a od Ustavnog suda informaciju o postupku po predlogu 48 poslanika iz novembra 2025.",
+   "url": "https://n1info.rs/vesti/odbor-za-kulturu-i-informisanje-odlucio-da-se-pokrene-inicijativa-za-ukidanje-leks-specijalisa-o-generalstabu/",
+   "id": "v943"
+  },
+  {
+   "datum": "2026-12-14",
    "red": 52,
    "izvor": "N1 / TV Kurir",
    "kategorija": "bezbednost",
@@ -80,6 +130,46 @@
    "sazetak": "Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da se godinama obraćao nadležnima zbog nedostatka prostora za skladištenje eksploziva, ali da ne može da tvrdi da je to uzrok nesreće, što će utvrditi istraga. Naveo je da je operacija u noći nesreće bila bezbedna, da će kao direktor odgovarati bez obzira na ishod istrage i da fabriku ne treba obnavljati na istom mestu.",
    "url": "https://n1info.rs/vesti/stanoje-biocanin-prva-iskra-eksploziv/",
    "id": "v935"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 48,
+   "izvor": "N1 / RTS",
+   "kategorija": "izbori",
+   "naslov": "Skupštinski odbor usvojio ostavku Radomira Saičića na mesto poslanika; novac od opomena poslanicima ide za Barič",
+   "sazetak": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja usvojio je ostavku predsedničkog kandidata studentskog pokreta Radomira Saičića. Predsednik Odbora Stanko Fuštar predložio je da se 156.938 dinara obustavljenih od plata poslanika zbog disciplinskih mera prebaci sa solidarnog fonda Skupštine na račun za vanredne situacije.",
+   "url": "https://n1info.rs/vesti/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/",
+   "id": "v944"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 44,
+   "izvor": "N1 / FT",
+   "kategorija": "bezbednost",
+   "naslov": "Evropski komesar za odbranu Kubilijus: Srbija da ispita da li je eksplozija u Bariču bila namerni čin",
+   "sazetak": "Prema Fajnenšel tajmsu, komesar Andrijus Kubilijus rekao je da se nada da će srpske vlasti ispitati mogućnost namernog čina, ne isključujući „državni terorizam”, i savetovao evropskim zemljama da pojačaju bezbednost fabrika oružja i transporta vojne opreme. Istragu vodi Tužilaštvo za organizovani kriminal; dokazi o sabotaži zasad nisu javno predstavljeni.",
+   "url": "https://n1info.rs/vesti/evropski-komesar-za-odbranu-ispitati-da-li-je-eksplozija-u-baricu-delo-terorizma/",
+   "id": "v945"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 34,
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Smederevo: uhapšena odgovorna osoba osnovne škole zbog sumnje da je radnike premeštala na manje plaćena mesta",
+   "sazetak": "Policija je uhapsila S.M. (48) zbog sumnje da je aneksima ugovora, suprotno kolektivnom ugovoru, zaposlene premeštala na slabije plaćena radna mesta, a najviše su, prema navodima, oštećeni oni koji je nisu podržali na konkursu za direktora 2023. Po nalogu OJT u Smederevu zadržana je do 48 sati i biće sprovedena tužilaštvu uz krivičnu prijavu.",
+   "url": "https://n1info.rs/vesti/uhapsena-odgovorna-osoba-osnovne-skole-u-smederevu-sumnja-se-da-je-radnike-premestala-na-manje-placena-mesta/",
+   "id": "v946"
+  },
+  {
+   "datum": "2026-12-14",
+   "red": 30,
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Skupštinski Odbor za prostorno planiranje poziva državu da stambeno zbrine stanovnike Bariča",
+   "sazetak": "Odbor je pozvao nadležne da hitno obezbede smeštaj postradalima u objektima u državnom vlasništvu i apelovao na meštane da se ne vraćaju u kuće dok ne budu proverene; na sednici je govorila i poslanica Studentske liste Sanja Fric.",
+   "url": "https://n1info.rs/vesti/skupstinski-odbor-za-prostorno-planiranje-pozvao-drzavu-da-stambeno-zbrine-stanovnike-barica/",
+   "id": "v947"
   },
   {
    "datum": "2026-12-13",
@@ -9479,6 +9569,19 @@
    "id": "h119"
   },
   {
+   "datum": "2026-12-14",
+   "red": 58,
+   "tip": "prijava",
+   "status": "zvanicno",
+   "naslov": "Surdulica: VJT u Nišu formiralo predmet zbog sumnje na kupovinu glasova i fiktivne birače",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu formiralo je 14. decembra predmet po krivičnoj prijavi podnetoj 11. decembra protiv za sada neimenovanih aktivista SNS iz Leskovca i zaposlenih u opštinskoj upravi Surdulice, zbog sumnje na kupovinu glasova i fiktivne prijave prebivališta pred parlamentarne izbore 25. oktobra, i zatražilo informacije od policijske službe za borbu protiv korupcije. Sumnja se da su meštani Žitorađe, Prekodolca, Dekutinca i Poloma plaćani da podnesu lažne zahteve za promenu prebivališta. Formiranje predmeta ne znači da je krivica utvrđena.",
+   "osobe": "VJT u Nišu · opštinska uprava Surdulica · aktivisti SNS iz Leskovca",
+   "izvori": [
+    "https://n1info.rs/vesti/tuzilastvo-proverava-navode-o-kupovini-glasova-i-fantomskim-biracima-u-surdulici/"
+   ],
+   "id": "h139"
+  },
+  {
    "datum": "2026-12-12",
    "izvori": [
     "https://www.rts.rs/lat/vesti/hronika/6105180/razorne-eksplozije-u-fabrici-namenske-industrije-u-baricu-kod-obrenovca---veliki-broj-povredjenih-evakuacija-mestana.html",
@@ -9501,10 +9604,13 @@
     "https://n1info.rs/vesti/dacic-broj-smrtno-stradalih-u-baricu-porastao-na-14/",
     "https://www.rts.rs/lat/vesti/politika/6105919/cupic-baric-rts-eksplozija.html",
     "https://www.rts.rs/lat/vesti/drustvo/6106014/baric-nesreca-ekplozija-prva-iskra-namenska-drugi-dan-zalosti.html",
-    "https://n1info.rs/vesti/stanoje-biocanin-prva-iskra-eksploziv/"
+    "https://n1info.rs/vesti/stanoje-biocanin-prva-iskra-eksploziv/",
+    "https://n1info.rs/vesti/macut-srbija-ce-aktivirati-mehanizam-civilne-zastite-eu/",
+    "https://www.rts.rs/lat/vesti/politika/6106338/zavrsena-sednica-vlade-srbije-u-tehnickom-mandatu-povodom-eksplozije-u-baricu-u-toku-sastanak-republickog-staba-za-vanredne-situacije-.html",
+    "https://n1info.rs/vesti/evropski-komesar-za-odbranu-ispitati-da-li-je-eksplozija-u-baricu-delo-terorizma/"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
@@ -9579,11 +9685,12 @@
     "https://n1info.rs/vesti/jugoslav-gasic-kandidata-za-mandatara-vlade/",
     "https://www.rts.rs/lat/vesti/politika/6102881/ilija-srdanovic-studenstka-lista-mandatar.html",
     "https://www.rtv.rs/sr_lat/politika/zavrsen-sastanak-poslanika-i-predstavnika-studenata-ime-mandatara-nije-objavljeno_1764844.html",
-    "https://n1info.rs/vesti/zavrsen-sastanak-studenata-i-studentske-liste-nije-doneta-odluka-o-mandataru/"
+    "https://n1info.rs/vesti/zavrsen-sastanak-studenata-i-studentske-liste-nije-doneta-odluka-o-mandataru/",
+    "https://n1info.rs/vesti/fric-moja-ocena-je-da-cemo-imati-mandatara-do-kraja-meseca-ekspoze-spreman/"
    ],
-   "naslov": "Izbor mandatara: prema medijima Savet delegata glasao za Jugoslava Gašića, konačna odluka još nije doneta",
-   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”.",
-   "osobe": "Jugoslav Gašić · Milica Vasiljević Blagojević · Vesna Spasojević Brkić · Sanja Fric · Studentska lista · Studentski pokret",
+   "naslov": "Izbor mandatara: Sanja Fric prihvatila predlog studenata da bude kandidatkinja, konačna odluka još nije doneta",
+   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana.",
+   "osobe": "Sanja Fric · Jugoslav Gašić · Milica Vasiljević Blagojević · Vesna Spasojević Brkić · Studentska lista · Studentski pokret",
    "red": 85,
    "status": "navod",
    "tip": "korak",
@@ -10292,10 +10399,11 @@
     "https://www.rtv.rs/sr_lat/drustvo/uhapsena-gradonacelnica-smedereva-i-jos-dve-osobe-zbog-divlje-deponije_1758339.html",
     "https://razglas-news.com/2026/11/12/uhapsena-gradonacelnica-smedereva-jasmina-vojinovic/",
     "https://www.rts.rs/lat/vesti/hronika/6103163/produzen-pritvor-gradonacelnici-smedereva-nacelnici-gradske-uprave-i-direktoru-jkp-zbog-divlje-deponije.html",
-    "https://www.rtv.rs/sr_lat/politika/gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora_1765712.html"
+    "https://www.rtv.rs/sr_lat/politika/gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora_1765712.html",
+    "https://www.rts.rs/lat/vesti/politika/6106187/smederevo-ostavka.html"
    ],
    "naslov": "Uhapšena gradonačelnica Smedereva zbog nelegalnog odlaganja otpada",
-   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke. 11. dec: Vojinović je iz pritvora podnela neopozivu ostavku na funkciju gradonačelnice, navodeći lične razloge; Skupština grada o ostavci odlučuje 14. decembra.",
+   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke. 11. dec: Vojinović je iz pritvora podnela neopozivu ostavku na funkciju gradonačelnice, navodeći lične razloge. 14. dec: ostavka je saopštena na sednici Skupštine grada, čime je prestao mandat i zameniku gradonačelnika i članovima Gradskog veća (vode tekuće poslove do izbora novog rukovodstva u roku od 30 dana); glavni pretres zakazan je za 30. decembar.",
    "osobe": "Jasmina Vojinović · Ivana Mitrović Stamenković · Miroslav Ilić · JKP „Zelenilo i groblja” · OJT u Smederevu",
    "red": 85,
    "status": "zvanicno",
@@ -11775,12 +11883,12 @@
    "id": "o19"
   },
   {
-   "azurirano": "2026-11-18",
+   "azurirano": "2026-12-14",
    "datum": "2026-11-12",
-   "napomena": "Najavila kandidatkinja Estela Radonjić Živkov (Nova.rs / N1); vlada još nije formirana. 14–16. nov: ugovor sa Kušnerovom firmom zvanično raskinut bez međusobnih potraživanja. 18. nov: Studentska lista traži da Skupština među prvim zadacima stavi van snage lex specialis za Generalštab, objavi svu dokumentaciju i utvrdi odgovornost; status kulturnog dobra još nije vraćen.",
+   "napomena": "Najavila kandidatkinja Estela Radonjić Živkov (Nova.rs / N1); vlada još nije formirana. 14–16. nov: ugovor sa Kušnerovom firmom zvanično raskinut bez međusobnih potraživanja. 18. nov: Studentska lista traži da Skupština među prvim zadacima stavi van snage lex specialis za Generalštab, objavi svu dokumentaciju i utvrdi odgovornost. 14. dec: skupštinski Odbor za kulturu i informisanje odlučio je, na predlog Milene Đorđijević (Studentska lista), da pokrene inicijativu za zakon o prestanku važenja leks specijalisa o Generalštabu i zatražio dokumentaciju od nadležnih organa; zakon još nije predložen niti usvojen, a status kulturnog dobra nije vraćen.",
    "naslov": "Vraćanje statusa kulturnog dobra Generalštabu",
    "opis": "Generalštabu vratiti pun status kulturnog dobra (odlukom Ustavnog suda ili Skupštine) i predložiti njegovo utvrđivanje za kulturno dobro od izuzetnog značaja.",
-   "status": "najavljeno",
+   "status": "u_toku",
    "url": "https://n1info.rs/vesti/kandidatkinja-studentske-liste-radonjic-zivkov-objasnjava-kakav-je-plan-buduce-vlasti-za-generalstab/",
    "id": "o20"
   },
