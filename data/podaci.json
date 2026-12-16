@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-16T09:49+00:00",
+ "generisano": "2026-12-16T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-16",
   "izbori": "2026-10-25",
@@ -61,6 +61,146 @@
   }
  },
  "vesti": [
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Studentski pokret usvojio novi model izbora kandidata za premijera, glasanje do 22. decembra",
+   "red": 88,
+   "sazetak": "Kandidate mogu da predlože studenti i svako od 250 kandidata sa Studentske liste, do 17. decembra u 23.59; predložena osoba ne mora biti sa liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan. Rok za izbor vlade je 15. februar 2027.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6107831/studenti-lista-pokret-formiranje-vlada.html",
+   "id": "v988"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Zoran Đajić podneo ostavku na mesto poslanika Studentske liste",
+   "red": 82,
+   "sazetak": "Đajić je ostavku potvrdio za N1, bez daljeg komentara. Prethodilo joj je ograđivanje studenata više fakulteta od njegove objave o industriji naoružanja i „desničarima”. Studentski pokret naveo je da ti stavovi nisu u skladu sa njegovim načelima i programom i pozdravio preuzimanje odgovornosti.",
+   "url": "https://n1info.rs/vesti/zoran-djajic-podneo-ostavku-na-mesto-poslanika/",
+   "id": "v989"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "VJT Novi Sad",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšen i pomoćnik predsednika opštine Novi Bečej, za kojim se tragalo",
+   "red": 78,
+   "sazetak": "M.M. se sumnjiči za zloupotrebu službenog položaja u saizvršilaštvu. Prema tužilaštvu, overio je račun po fiktivnom ugovoru za materijal za atarske puteve, na osnovu kojeg je predsednik opštine S.M. odobrio isplatu tri miliona dinara. S.M. i vlasniku firme Ž.M. sud je odredio pritvor.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/16-12-2026-saopstenje-za-javnost/",
+   "id": "v990"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Ministarstvo odbrane: „Prva iskra” koristila 59 odsto skladišta koja su joj obezbeđena",
+   "red": 76,
+   "sazetak": "Ministarstvo u tehničkom mandatu odbacilo je tvrdnje da nije dozvolilo izmeštanje eksploziva iz Bariča. Navodi da fabrika nije prijavila prekoračenje dozvoljene količine i da je direktoru Stanoju Biočaninu predstavljeno više od pet lokacija za nova skladišta. Biočanin je ranije tvrdio da ministarstvo godinama nije odgovaralo na njegove zahteve.",
+   "url": "https://n1info.rs/vesti/ministarstvo-odbrane-nije-tacno-da-fabrici-u-baricu-nismo-omogucili-skladistenje-eksploziva/",
+   "id": "v991"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTV",
+   "kategorija": "mediji",
+   "naslov": "REM zabranio Pinku emitovanje Nacionalnog dnevnika na tri dana",
+   "red": 74,
+   "sazetak": "Mera je izrečena zbog emisije od 13. oktobra, u kojoj je u izbornom bloku direktno prenošen govor Aleksandra Vučića u Zaječaru. Prema članici Saveta Dubravki Valić Nedeljković, prenos je trajao 35 minuta, a sve ostale liste dobile su ukupno pet. Predstavnici Pinka tvrde da se zastupljenost određuje srazmerno veličini stranke.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/savet-rem-a-tri-dana-zabrane-emitovanja-nacionalnog-dnevnika-na-tv-pink_1767014.html",
+   "id": "v992"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "Razglas / N1",
+   "kategorija": "korupcija",
+   "naslov": "Sindikat Poštanske štedionice podneo JTOK-u krivičnu prijavu protiv rukovodstva banke",
+   "red": 72,
+   "sazetak": "Sindikat SFOS saopštio je da je prijavu podneo 11. decembra, zbog postupanja koja su, kako tvrdi, štetila banci, a koristila pojedincima bliskim bivšoj vlasti i SNS-u. Navodi i da je jedan klijent posle izbora tražio isplatu milijardu dinara u gotovini, pa novac prebacio u Alta banku. Reč je o navodima podnosioca; u izvoru nema odgovora rukovodstva na prijavu.",
+   "url": "https://razglas-news.com/2026/12/16/sindikat-postanske-stedionice-podneo-jtok-u-krivicnu-prijavu-protiv-rukovodstva/",
+   "id": "v993"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "U Srbiju stigli prvi timovi EU za procenu posledica eksplozije u Bariču",
+   "red": 70,
+   "sazetak": "Iz Slovenije, Rumunije i Italije došlo je 75 stručnjaka sa 25 vozila i mobilnim laboratorijama. Ispitivaće vodu i zemljište i proceniti da li je povratak stanovnika bezbedan. Ministarstvo zdravlja saopštilo je da su 212 povređenih i dalje u bolnicama, od kojih 23 na intenzivnoj nezi.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/pomoc-eu-srbiji-prve-ekipe-strucnjaka-civilne-zastite-stigle-iz-italije-slovenije-i-rumunije_1767115.html",
+   "id": "v994"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "Razglas / JTOK",
+   "kategorija": "hapsenje",
+   "naslov": "JTOK: uhapšeno 15 osoba zbog sumnje na pranje oko 40 miliona evra preko IT firmi",
+   "red": 64,
+   "sazetak": "Sumnja se da je grupa od 2022. do sredine 2025. kontrolisala više firmi, među njima „Decode”, „My case” i „Sanway services”, koje su kao navodni dobavljači od 14 društava primile oko 4,5 milijardi dinara. Deo novca pretvoren je u kriptovalute i uložen u nekretnine. Pokrenuta je i finansijska istraga; veza sa nosiocima vlasti nije navedena.",
+   "url": "https://razglas-news.com/2026/12/16/zbog-pranja-40-miliona-evra-uhapseno-15-osoba-novac-ulagali-u-kriptovalute-luksuzne-stanove-i-automobile/",
+   "id": "v995"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Savet Evrope ponudio Srbiji paket podrške reformama",
+   "red": 60,
+   "sazetak": "Delegacija Saveta Evrope razgovarala je sa predsednikom Skupštine Aleksandrom Čupićem o pomoći u borbi protiv korupcije, zaštiti novinara i medijskim slobodama. Čupić je rekao da će nova vlast biti posvećena načelima te organizacije, posebno Evropskoj konvenciji o ljudskim pravima.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6108019/cupic-sa-delegacijom-saveta-evrope--podrska-reformama-u-srbiji-od-borbe-protiv-korupcije-do-medijskih-sloboda.html",
+   "id": "v996"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTV",
+   "kategorija": "mediji",
+   "naslov": "REM prijavljuje Telekom i 10 televizija zbog emitovanja bez dozvole",
+   "red": 56,
+   "sazetak": "Savet REM-a odlučio je da podnese prijave za privredni prestup protiv 10 pružalaca usluga koji su program emitovali u mreži MUX 3 bez dozvole, kao i protiv Telekoma Srbija. Superstaru je zabranio oglašavanje na jedan dan, a Superstaru 3 na tri dana, jer su tokom izborne kampanje emitovali vesti mimo dozvole za filmski kanal.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/savet-rem-a-zabrana-oglasavanja-na-tv-superstar-i-superstar-3_1767079.html",
+   "id": "v997"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "CEPRIS traži da Visoki savet sudstva zastane sa izborom sudija i predsednika sudova",
+   "red": 54,
+   "sazetak": "Centar za pravosudna istraživanja smatra da te odluke treba prepustiti novom, zakonito izabranom sazivu, zbog sumnji u legitimitet sadašnjeg. Ranije je predložio da nova parlamentarna većina nađe način da se ponove izbori za članove VSS-a i VST-a.",
+   "url": "https://n1info.rs/vesti/cepris-zastati-sa-izborom-sudija/",
+   "id": "v998"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "Razglas / RERI",
+   "kategorija": "korupcija",
+   "naslov": "RERI podneo krivičnu prijavu protiv rukovodilaca u Opštini Raška zbog mini hidroelektrana",
+   "red": 50,
+   "sazetak": "Prijava VJT-u u Kraljevu tereti bivšu i sadašnjeg rukovodioca odeljenja za urbanizam i NN službenike. RERI tvrdi da su odbijali da utvrde prestanak važenja isteklih građevinskih dozvola za MHE „Vituš” i „Tošović” na Planskoj reci. Reč je o navodima podnosioca.",
+   "url": "https://razglas-news.com/2026/12/16/krivicna-prijava-protiv-rukovodilaca-u-opstini-raska-zbog-krsenja-zakona-u-korist-investitora-mhe-na-planskoj-reci/",
+   "id": "v999"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "Razglas",
+   "kategorija": "korupcija",
+   "naslov": "Novi Sad dao Novosadskoj televiziji 600.000 dinara bez konkursa",
+   "red": 44,
+   "sazetak": "Novac za emisiju o pokojnom mitropolitu Irineju Buloviću odobren je 11. decembra, tri dana posle prijave, iz budžeta za subvencije privatnim preduzećima. U rešenju se navodi da emisija doprinosi javnom interesu. Nezakonitost nije utvrđena.",
+   "url": "https://razglas-news.com/2026/12/16/grad-novi-sad-ekspresno-i-vanredno-dao-600-000-novosadskoj-televiziji-za-emisiju-o-irineju-bulovicu/",
+   "id": "v1000"
+  },
+  {
+   "datum": "2026-12-16",
+   "izvor": "RTV / ANEM",
+   "kategorija": "mediji",
+   "naslov": "ANEM: 152 predmeta zbog ugrožavanja bezbednosti novinara, tri osuđujuće presude",
+   "red": 40,
+   "sazetak": "Podaci Vrhovnog javnog tužilaštva zaključno sa 30. novembrom pokazuju 15 predmeta više nego krajem oktobra, a broj je već veći nego u celoj 2025. U 31 predmetu prijava je odbačena ili nije bilo osnova za postupak.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/anem-u-javnim-tuzilastvima-152-predmeta-ugrozavanja-bezbednosti-novinara-i-medijskih-radnika_1766928.html",
+   "id": "v1001"
+  },
   {
    "datum": "2026-12-15",
    "izvor": "RTS",
@@ -9983,6 +10123,19 @@
    "id": "h140"
   },
   {
+   "datum": "2026-12-16",
+   "izvori": [
+    "https://razglas-news.com/2026/12/16/sindikat-postanske-stedionice-podneo-jtok-u-krivicnu-prijavu-protiv-rukovodstva/"
+   ],
+   "naslov": "Krivična prijava sindikata protiv rukovodstva Poštanske štedionice",
+   "opis": "Sindikat SFOS Banke Poštanska štedionica saopštio je da je 11. decembra podneo krivičnu prijavu Javnom tužilaštvu za organizovani kriminal. Tvrdi da je rukovodstvo postupalo na štetu banke, a u korist pojedinaca bliskih bivšoj vlasti i SNS-u, i da je pritiskalo zaposlene da napuste sindikat. Navodi i da je klijent posle izbora tražio isplatu milijardu dinara u gotovini, pa novac elektronski preusmerio u Alta banku. Reč je o navodima podnosioca; u izvoru nije navedeno da se tužilaštvo oglasilo o prijavi.",
+   "osobe": "Sindikat SFOS · Bojan Kekić · Banka Poštanska štedionica · JTOK",
+   "red": 58,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h143"
+  },
+  {
    "datum": "2026-12-15",
    "izvori": [
     "https://nis.vjt.rs/aktuelnosti/saopstenje-za-javnost-1450/",
@@ -10058,10 +10211,14 @@
     "https://birn.rs/prva-iskra-baric-mup-upozorio-na-opasnost-od-eksplozije/",
     "https://n1info.rs/vesti/direktor-prve-iskre-daje-izjavu-u-policiji/",
     "https://vreme.com/vesti/biocanin-trazio-izmestanje-skladista-eksploziva-iz-barica/",
-    "https://www.rtv.rs/sr_lat/politika/fon-der-lajen-i-marta-kos-dolaze-u-cetvrtak-u-srbiju-solidarnost-znaci-biti-prisutan_1766625.html"
+    "https://www.rtv.rs/sr_lat/politika/fon-der-lajen-i-marta-kos-dolaze-u-cetvrtak-u-srbiju-solidarnost-znaci-biti-prisutan_1766625.html",
+    "https://n1info.rs/vesti/ministarstvo-odbrane-nije-tacno-da-fabrici-u-baricu-nismo-omogucili-skladistenje-eksploziva/",
+    "https://www.rtv.rs/sr_lat/drustvo/vba-nismo-nadlezni-za-bezbednost-fabrike-prva-iskra-u-baricu_1766908.html",
+    "https://www.rtv.rs/sr_lat/drustvo/u-bolnicama-212-povredjenih-iz-barica-23-pacijenta-na-intenzivnoj-nezi_1766956.html",
+    "https://www.rtv.rs/sr_lat/drustvo/pomoc-eu-srbiji-prve-ekipe-strucnjaka-civilne-zastite-stigle-iz-italije-slovenije-i-rumunije_1767115.html"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos. 16. dec: Ministarstvo odbrane odbacilo je Biočaninove tvrdnje i navelo da je fabrika koristila 59 odsto obezbeđenih skladišta i da nije prijavila prekoračenje dozvoljene količine. VBA je saopštila da nije nadležna za bezbednost fabrike. U bolnicama je još 212 povređenih, od kojih 23 na intenzivnoj nezi. Stigli su prvi timovi EU iz Slovenije, Rumunije i Italije, koji će ispitati vodu i zemljište i proceniti da li je povratak stanovnika bezbedan.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
@@ -10139,10 +10296,12 @@
     "https://www.rtv.rs/sr_lat/politika/zavrsen-sastanak-poslanika-i-predstavnika-studenata-ime-mandatara-nije-objavljeno_1764844.html",
     "https://n1info.rs/vesti/zavrsen-sastanak-studenata-i-studentske-liste-nije-doneta-odluka-o-mandataru/",
     "https://n1info.rs/vesti/fric-moja-ocena-je-da-cemo-imati-mandatara-do-kraja-meseca-ekspoze-spreman/",
-    "https://www.rtv.rs/sr_lat/politika/baucal-ne-zuriti-sa-formiranjem-vlade_1766402.html"
+    "https://www.rtv.rs/sr_lat/politika/baucal-ne-zuriti-sa-formiranjem-vlade_1766402.html",
+    "https://www.rts.rs/lat/vesti/politika/6107831/studenti-lista-pokret-formiranje-vlada.html",
+    "https://www.rtv.rs/sr_lat/politika/studentska-lista-i-studentski-pokret-do-22.-decembra-odlucuju-o-kandidatu-za-premijera_1767010.html"
    ],
-   "naslov": "Izbor mandatara: Sanja Fric prihvatila predlog studenata da bude kandidatkinja, konačna odluka još nije doneta",
-   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste.",
+   "naslov": "Izbor mandatara: usvojen novi model, studenti i kandidati sa Studentske liste glasaju do 22. decembra",
+   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste. 16. dec: RTS-u je potvrđeno da je Studentski pokret usvojio novi model izbora. Kandidate predlažu studenti i svako od 250 kandidata sa liste do 17. decembra u 23.59, a moguće je predložiti i osobu van liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan; glasanje treba da bude završeno do 22. decembra u ponoć.",
    "osobe": "Sanja Fric · Jugoslav Gašić · Milica Vasiljević Blagojević · Vesna Spasojević Brkić · Studentska lista · Studentski pokret",
    "red": 85,
    "status": "navod",
@@ -10196,18 +10355,19 @@
   },
   {
    "datum": "2026-12-07",
-   "red": 65,
-   "tip": "hapsenje",
-   "status": "zvanicno",
-   "naslov": "Novi Bečej: uhapšen predsednik opštine S.M. zbog fiktivne javne nabavke",
-   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su 7. decembra lišeni slobode predsednik opštine Novi Bečej S.M., zbog sumnje na produženo krivično delo zloupotrebe službenog položaja, i Ž.M., vlasnik preduzetničke radnje „Dijagonala-NB”, zbog pomaganja i pranja novca, dok se za još jednim osumnjičenim traga. Sumnja se da je S.M. na osnovu fiktivnog ugovora o nabavci materijala za atarske puteve odobrio isplatu 3.000.000 dinara, iako je materijal već bio obezbeđen donacijom, i da je firmama u vlasništvu srodnika omogućio radove vredne više od 9.000.000 dinara suprotno Zakonu o javnim nabavkama. Obojici je određeno zadržavanje do 48 sati. 9. dec: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i predložilo Višem sudu u Novom Sadu pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela.",
-   "osobe": "S.M. (predsednik opštine Novi Bečej) · Ž.M. · „Dijagonala-NB” · VJT Novi Sad",
    "iznos": "≈ 3 mil. RSD (+ radovi > 9 mil. RSD)",
    "izvori": [
     "https://novisad.vjt.rs/aktuelnosti/7-12-2026-saopstenje-za-javnost/",
     "https://www.novosti.rs/hronika/hapsenja-i-istraga/1678541/uhapsen-predsednik-opstine-novi-becej-oglasilo-vjt-novom-sadu",
-    "https://novisad.vjt.rs/aktuelnosti/9-12-2026-saopstenje-za-javnost/"
+    "https://novisad.vjt.rs/aktuelnosti/9-12-2026-saopstenje-za-javnost/",
+    "https://novisad.vjt.rs/aktuelnosti/16-12-2026-saopstenje-za-javnost/"
    ],
+   "naslov": "Novi Bečej: uhapšeni predsednik opštine S.M. i njegov pomoćnik zbog fiktivne javne nabavke",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da su 7. decembra lišeni slobode predsednik opštine Novi Bečej S.M., zbog sumnje na produženo krivično delo zloupotrebe službenog položaja, i Ž.M., vlasnik preduzetničke radnje „Dijagonala-NB”, zbog pomaganja i pranja novca, dok se za još jednim osumnjičenim traga. Sumnja se da je S.M. na osnovu fiktivnog ugovora o nabavci materijala za atarske puteve odobrio isplatu 3.000.000 dinara, iako je materijal već bio obezbeđen donacijom, i da je firmama u vlasništvu srodnika omogućio radove vredne više od 9.000.000 dinara suprotno Zakonu o javnim nabavkama. Obojici je određeno zadržavanje do 48 sati. 9. dec: tužilaštvo je donelo naredbu o sprovođenju istrage, saslušalo osumnjičene i predložilo Višem sudu u Novom Sadu pritvor zbog opasnosti od uticaja na svedoke i ponavljanja dela. 16. dec: uhapšen je i M.M., pomoćnik predsednika opštine, za kojim se tragalo; sumnja se da je overio račun po kojem je isplaćeno tri miliona dinara. Tužilaštvo navodi da je sud S.M. i Ž.M. u međuvremenu odredio pritvor.",
+   "osobe": "S.M. (predsednik opštine Novi Bečej) · M.M. (pomoćnik predsednika opštine) · Ž.M. · „Dijagonala-NB” · VJT Novi Sad",
+   "red": 65,
+   "status": "zvanicno",
+   "tip": "hapsenje",
    "id": "h132"
   },
   {
@@ -12873,16 +13033,32 @@
    "id": "s25"
   },
   {
-   "organ": "skupstina",
-   "telo": "Odbor za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
    "datum": "2026-12-16",
-   "status": "zakazana",
-   "naslov": "Sednica Odbora",
-   "opis": "Zakazana za 12 časova; posle sednice predviđena je konferencija za novinare.",
-   "odluke": [],
    "izvori": [
+    "https://n1info.rs/vesti/odbor-skupstine-prihvatio-informacije-o-radu-ministarstva-za-brigu-o-porodici-i-demografiju/",
     "https://www.parlament.gov.rs/info-tabla.3041.html"
    ],
+   "naslov": "Sednica Odbora",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Informacija o radu Ministarstva za brigu o porodici i demografiju, jul–septembar 2026."
+    },
+    {
+     "ishod": "u_raspravi",
+     "napomena": "Odloženo za narednu sednicu jer nije došao predstavnik ministarstva.",
+     "naslov": "Informacija o radu Ministarstva za rad, jul–septembar 2026."
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Za socijalna pitanja, bezbednost i zdravlje na radu, penzijsko i invalidsko osiguranje i predstavke građana.",
+     "naslov": "Obrazovani pododbori"
+    }
+   ],
+   "opis": "Sednica je počela minutom ćutanja za žrtve u Bariču.",
+   "organ": "skupstina",
+   "status": "odrzana",
+   "telo": "Odbor za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
    "id": "s26"
   },
   {
