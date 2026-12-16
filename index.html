@@ -18,7 +18,7 @@
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0} img{max-width:100%} [hidden]{display:none!important}
 </style>
-<link rel="stylesheet" href="assets/stil.css?v=13">
+<link rel="stylesheet" href="assets/stil.css?v=14">
 <!-- Google Analytics: bez kolačića dok posetilac ne prihvati (Consent Mode) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -268,23 +268,35 @@ function renderVlast(){
       : `<p class="vnote">Raspodela mandata po listama pojaviće se kad RIK objavi konačne rezultate.</p>`}</section>`;
   }
 
-  const ljudi = state.funkcije.filter(f=>f.organ===o);
-  const ljudiHtml = `<section class="vcard"><h3>${o==="skupstina" ? "Rukovodstvo Skupštine" : "Sastav Vlade"}</h3>${ljudi.length ? `<div class="people-grid">${ljudi.map(f=>{ const st=FSTAT[f.status]||FSTAT.izabran; const u=safeUrl(f.url);
-      return `<article class="person${f.status==="razresen"||f.status==="ostavka"?" past":""}"><div class="uloga">${esc(f.uloga)}</div><div class="ime">${esc(f.ime)}</div>
-        <div class="pmeta"><span class="pill" style="--pc:var(${st.c})">${st.l}</span>${f.lista?`<span>${esc(f.lista)}</span>`:""}${f.od?`<span>od ${fmtDate(f.od)}</span>`:""}${f.do?`<span>do ${fmtDate(f.do)}</span>`:""}</div>
-        ${f.napomena?`<p>${esc(f.napomena)}</p>`:""}${u?`<div class="links"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))} ↗</a></div>`:""}</article>`;}).join("")}</div>`
-    : `<p class="vnote">${o==="skupstina" ? "Kad se Skupština konstituiše, ovde će biti predsednik, potpredsednici i predsednici odbora. Kandidati se prikazuju čim budu predloženi." : "Kad mandatar predloži Vladu, ovde će biti premijer i svi ministri po resorima, sa listom kojoj pripadaju i datumom izbora."}</p>`}</section>`;
+  // Skupština je izabrana: prikazuju se samo izabrani, a predsednici odbora kao poseban, zbijen spisak
+  const jeOdbor = f => /^Predsedni(k|ca) Odbora /.test(f.uloga);
+  const svi = state.funkcije.filter(f=>f.organ===o && (o!=="skupstina" || f.status==="izabran"));
+  const ljudi = o==="skupstina" ? svi.filter(f=>!jeOdbor(f)) : svi, odbori = o==="skupstina" ? svi.filter(jeOdbor) : [];
+  const osoba = f => { const st=FSTAT[f.status]||FSTAT.izabran, u=safeUrl(f.url);
+    return `<article class="person${f.status==="razresen"||f.status==="ostavka"?" past":""}${f.red===99?" glavni":""}"><div class="uloga">${esc(f.uloga)}</div><div class="ime">${esc(f.ime)}</div>
+        <div class="pmeta">${o==="skupstina"?"":`<span class="pill" style="--pc:var(${st.c})">${st.l}</span>`}${f.lista?`<span>${esc(f.lista)}</span>`:""}${f.od?`<span>od ${fmtDate(f.od)}</span>`:""}${f.do?`<span>do ${fmtDate(f.do)}</span>`:""}</div>
+        ${f.napomena?`<p>${esc(f.napomena)}</p>`:""}${u?`<div class="links"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))} ↗</a></div>`:""}</article>`; };
+  const ljudiHtml = `<section class="vcard" id="v-ljudi"><h3>${o==="skupstina" ? "Rukovodstvo Skupštine" : "Sastav Vlade"}</h3>${ljudi.length ? `<div class="people-grid">${ljudi.map(osoba).join("")}</div>`
+    : `<p class="vnote">${o==="skupstina" ? "Kad Skupština izabere predsednika i potpredsednike, biće ovde." : "Kad mandatar predloži Vladu, ovde će biti premijer i svi ministri po resorima, sa listom kojoj pripadaju i datumom izbora."}</p>`}</section>`;
+  const odboriHtml = odbori.length ? `<section class="vcard" id="v-odbori"><h3>Predsednici odbora <span class="vbroj">${odbori.length}</span></h3><ul class="odbori">${odbori.map(f=>({f, n:f.uloga.replace(/^Predsedni(k|ca) Odbora/,"Odbor")})).sort((a,b)=>a.n.localeCompare(b.n,"sr-Latn")).map(({f,n})=>{ const u=safeUrl(f.url), ime=`<b>${esc(f.ime)}</b>`;
+      return `<li><span class="onaziv">${esc(n)}</span><span class="oime">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${ime}</a>`:ime}<small>${esc(f.lista||"")}</small></span></li>`;}).join("")}</ul></section>` : "";
 
-  const sed = state.sednice.filter(x=>x.organ===o);
-  const sedHtml = `<section class="vcard"><h3>${o==="skupstina" ? "Sednice i glasanja" : "Sednice i odluke Vlade"}</h3>${sed.length ? `<div class="sessions">${sed.map(x=>{
-      const odl = (x.odluke||[]).map(d=>{ const ish=ISHOD[d.ishod]; const glas = [d.za!=null?`<span class="za">za ${d.za}</span>`:"", d.protiv!=null?`<span class="protiv">protiv ${d.protiv}</span>`:"", d.uzdrzano!=null?`<span>uzdržano ${d.uzdrzano}</span>`:""].join("");
-        return `<li><div class="otit">${esc(d.naslov)}</div><div class="ometa">${ish?`<span class="pill" style="--pc:var(${ish.c})">${ish.l}</span>`:""}${glas}</div>${d.napomena?`<div class="onote">${esc(d.napomena)}</div>`:""}</li>`; }).join("");
-      const links=(x.izvori||[]).map(safeUrl).filter(Boolean).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))} ↗</a>`).join("");
-      return `<article class="session" id="sednica-${esc(x.id)}"><div class="shead"><span class="idate">${fmtDate(x.datum)}</span>${x.status==="zakazana"?`<span class="badge b-najavljeno">Zakazana</span>`:""}</div>
-        <h4>${esc(x.naslov)}</h4>${x.opis?`<p>${esc(x.opis)}</p>`:""}${odl?`<ul class="odluke">${odl}</ul>`:""}<div class="links">${links}</div></article>`;}).join("")}</div>`
-    : `<p class="vnote">${o==="skupstina" ? "Ovde će se pojaviti svaka sednica: dnevni red, šta je izglasano i kako se glasalo (za, protiv, uzdržano)." : "Ovde će se pojaviti sednice Vlade i odluke koje donosi: uredbe, imenovanja, razrešenja i predlozi zakona."}</p>`}</section>`;
+  const sednica = x => {
+    const odl = (x.odluke||[]).map(d=>{ const ish=ISHOD[d.ishod]; const glas = [d.za!=null?`<span class="za">za ${d.za}</span>`:"", d.protiv!=null?`<span class="protiv">protiv ${d.protiv}</span>`:"", d.uzdrzano!=null?`<span>uzdržano ${d.uzdrzano}</span>`:""].join("");
+      return `<li><div class="otit">${esc(d.naslov)}</div><div class="ometa">${ish?`<span class="pill" style="--pc:var(${ish.c})">${ish.l}</span>`:""}${glas}</div>${d.napomena?`<div class="onote">${esc(d.napomena)}</div>`:""}</li>`; }).join("");
+    const links=(x.izvori||[]).map(safeUrl).filter(Boolean).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))} ↗</a>`).join("");
+    return `<article class="session" id="sednica-${esc(x.id)}"><div class="shead"><span class="idate">${fmtDate(x.datum)}</span>${x.status==="zakazana"?`<span class="badge b-najavljeno">Zakazana</span>`:""}${x.telo?`<span class="stelo">${esc(x.naslov)}</span>`:""}</div>
+        <h4>${esc(x.telo||x.naslov)}</h4>${x.opis?`<p>${esc(x.opis)}</p>`:""}${odl?`<ul class="odluke">${odl}</ul>`:""}<div class="links">${links}</div></article>`; };
+  // sednice sa poljem "telo" su sednice odbora (ili odluke predsednika Skupštine); bez njega je plenarna sednica
+  const sed = state.sednice.filter(x=>x.organ===o), plenum = sed.filter(x=>!x.telo), tela = sed.filter(x=>x.telo);
+  const brOdluka = l => l.reduce((n,x)=>n+(x.odluke||[]).length,0);
+  const blok = (id,h,l,prazno) => `<section class="vcard" id="${id}"><h3>${h}${brOdluka(l)?` <span class="vbroj">${brOdluka(l)}</span>`:""}</h3>${l.length ? `<div class="sessions">${l.map(sednica).join("")}</div>` : `<p class="vnote">${prazno}</p>`}</section>`;
+  const sedHtml = o==="skupstina"
+    ? blok("v-odluke","Odluke Skupštine",plenum,"Ovde će se pojaviti svaka sednica: dnevni red, šta je izglasano i kako se glasalo (za, protiv, uzdržano).") + (tela.length ? blok("v-tela","Odluke odbora i predsednika Skupštine",tela,"") : "")
+    : blok("v-odluke","Sednice i odluke Vlade",sed,"Ovde će se pojaviti sednice Vlade i odluke koje donosi: uredbe, imenovanja, razrešenja i predlozi zakona.");
+  const skok = o==="skupstina" ? `<div class="filters vskok" role="group" aria-label="Idi na">${[["v-odluke","Odluke Skupštine",plenum.length],["v-tela","Odluke odbora",tela.length],["v-ljudi","Rukovodstvo",ljudi.length],["v-odbori","Odbori",odbori.length]].filter(x=>x[2]).map(([id,l])=>`<button class="fbtn" data-skok="${id}">${l} ↓</button>`).join("")}</div>` : "";
 
-  return sub + status + sastav + ljudiHtml + sedHtml;
+  return sub + status + skok + sastav + ljudiHtml + odboriHtml + sedHtml;
 }
 
 function render(){
@@ -368,6 +380,7 @@ document.addEventListener("click", async e=>{
   const nb = e.target.closest(".news > button"); if(nb){ const a=nb.parentElement; a.classList.toggle("open"); nb.setAttribute("aria-expanded", String(a.classList.contains("open"))); if(a.classList.contains("open")) track("otvorena_vest", { id:a.dataset.id }); return; }
   const fc = e.target.closest("[data-cat]"); if(fc){ state.cat=fc.dataset.cat||null; render(); return; }
   const ft = e.target.closest("[data-tip]"); if(ft){ state.tip=ft.dataset.tip||null; render(); return; }
+  const sk = e.target.closest("[data-skok]"); if(sk){ $("#"+sk.dataset.skok).scrollIntoView(); return; }
   const fo = e.target.closest("[data-organ]"); if(fo){ state.organ=fo.dataset.organ; render(); return; }
   const fp = e.target.closest("[data-ps]"); if(fp){ state.ps=fp.dataset.ps||null; render(); return; }
   if(e.target.closest('a[href="feed.xml"]')) track("rss", { nacin:"link" });

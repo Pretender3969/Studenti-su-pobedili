@@ -331,3 +331,17 @@ footer .feedrow code{font-family:var(--f-mono);font-size:12.5px;background:var(-
   .krow{grid-template-columns:1fr 48px}.kbar{grid-column:1/-1;grid-row:2}
 }
 @media (prefers-reduced-motion:reduce){.markdot{animation:none}}
+
+/* Skupština i Vlada: skokovi, spisak odbora, odluke odbora */
+.vskok{margin-top:12px}
+.vcard[id]{scroll-margin-top:84px}
+.vbroj{font-family:var(--f-mono);font-weight:500;font-size:13px;padding:1px 8px;border-radius:999px;background:var(--soft-teal);color:var(--t-ostavka);vertical-align:2px}
+.person.glavni{grid-column:1/-1;background:var(--soft-teal)}
+.person.glavni .ime{font-size:22px}
+.odbori{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));column-gap:28px}
+.odbori li{display:grid;grid-template-columns:1fr 150px;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding:9px 0;font-family:var(--f-display);font-size:14.5px;line-height:1.35}
+.odbori small{display:block;color:var(--muted);font-size:12.5px}
+.stelo{font-family:var(--f-display);font-size:13.5px;color:var(--muted)}
+.vstatus .v{font-size:16px;line-height:1.45}
+@media (max-width:640px){.odbori li{grid-template-columns:1fr 125px}.vcard[id]{scroll-margin-top:12px}}
+@media (min-width:641px){.odluke li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:start}.odluke .ometa{margin-top:0}.odluke .onote{grid-column:1/-1;margin-top:0}}

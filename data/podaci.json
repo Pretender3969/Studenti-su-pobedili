@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-16T06:45+00:00",
+ "generisano": "2026-12-16T09:49+00:00",
  "stanje": {
-  "azurirano": "2026-12-12",
+  "azurirano": "2026-12-16",
   "izbori": "2026-10-25",
   "mandati": 140,
   "procenat": "53,01%",
@@ -35,7 +35,7 @@
     "mandati": 1
    }
   ],
-  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); predsednik Aleksandar Čupić, šest potpredsednika i generalna sekretarka Mirjana Radaković izabrani 19. nov; članovi 20 odbora izabrani 24. nov (SNS ne učestvuje u radu odbora); stalne delegacije izabrane 25. nov, čime je završena konstitutivna sednica. Predsednici odbora izabrani 26. i 30. nov i 2. dec (Studentska lista vodi sve osim jednog odbora).",
+  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
   "vlada": "Nije formirana (tehnički mandat); rok od 90 dana za izbor Vlade teče od 17. nov 2026.",
   "predsednicki": {
    "aktivno": true,
@@ -12659,7 +12659,7 @@
    "ime": "Šaip Kamberi",
    "lista": "Albanska koalicija",
    "status": "izabran",
-   "od": "2026-12-04",
+   "od": "2026-12-02",
    "red": 42,
    "napomena": "Prvi Albanac na čelu skupštinskog odbora; jedini odbor koji ne vodi Studentska lista.",
    "url": "https://www.rtv.rs/sr_lat/politika/kamberi-prvi-albanac-na-celu-skupstinskog-odbora-za-ljudska-i-manjinska-prava-velika-cast-i-odgovornost_1763743.html",
@@ -12702,6 +12702,138 @@
    "id": "f22"
   },
   {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za zaštitu životne sredine",
+   "ime": "Imre Krizmanić",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Gordana Stefanović.",
+   "url": "https://www.parlament.gov.rs/sednica.54135.941.html",
+   "id": "f29"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za prostorno planiranje, saobraćaj, infrastrukturu i telekomunikacije",
+   "ime": "Aleksandar Milojković",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Sanja Fric.",
+   "url": "https://www.parlament.gov.rs/sednica.54147.941.html",
+   "id": "f30"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za poljoprivredu, šumarstvo i vodoprivredu",
+   "ime": "Zlatko Kokanović",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Zorica Stojanović.",
+   "url": "https://www.parlament.gov.rs/sednica.54149.941.html",
+   "id": "f31"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednica Odbora za zdravlje i porodicu",
+   "ime": "Katarina Stanković",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenik je Miroslav Andrić.",
+   "url": "https://www.parlament.gov.rs/sednica.54153.941.html",
+   "id": "f32"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za kulturu i informisanje",
+   "ime": "Slobodan Bubnjević",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenik je Visar Mehmeti.",
+   "url": "https://www.parlament.gov.rs/sednica.54158.941.html",
+   "id": "f33"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
+   "ime": "Mario Reljanović",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenik je Jugoslav Ristić.",
+   "url": "https://www.parlament.gov.rs/sednica.54166.941.html",
+   "id": "f34"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednica Odbora za Kosovo i Metohiju",
+   "ime": "Milena Petrović",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenik je Dušan Đurđević.",
+   "url": "https://www.parlament.gov.rs/sednica.54168.941.html",
+   "id": "f35"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za privredu, regionalni razvoj, trgovinu, turizam i energetiku",
+   "ime": "Ivan Ćirić",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Marija Džunić.",
+   "url": "https://www.parlament.gov.rs/sednica.54170.941.html",
+   "id": "f36"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za dijasporu i Srbe u regionu",
+   "ime": "Uroš Mikić",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Katarina Šćepanović.",
+   "url": "https://www.parlament.gov.rs/sednica.54182.941.html",
+   "id": "f37"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednica Odbora za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+   "ime": "Katarina Šćepanović",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Zamenica je Milica Jovanović.",
+   "url": "https://www.parlament.gov.rs/sednica.54184.941.html",
+   "id": "f38"
+  },
+  {
+   "organ": "skupstina",
+   "uloga": "Predsednik Odbora za prava deteta",
+   "ime": "Aleksandar Čupić",
+   "lista": "Studentska lista",
+   "status": "izabran",
+   "od": "2026-12-02",
+   "red": 40,
+   "napomena": "Predsednik Skupštine; zamenica je Maja Crnogorac Đurić.",
+   "url": "https://www.parlament.gov.rs/sednica.54193.941.html",
+   "id": "f39"
+  },
+  {
    "do": "2026-11-17",
    "ime": "Nikola Selaković",
    "lista": "Aleksandar Vučić – Srbija pobeđuje",
@@ -12728,95 +12860,657 @@
  ],
  "sednice": [
   {
+   "organ": "skupstina",
+   "telo": "Odbor za kulturu i informisanje",
+   "datum": "2026-12-17",
+   "status": "zakazana",
+   "naslov": "Javno slušanje o EXPO 2027",
+   "opis": "Počinje u 14 časova u maloj sali Doma Narodne skupštine. Teme su preuzete obaveze, dosadašnja realizacija i rizici.",
+   "odluke": [],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54385.941.html"
+   ],
+   "id": "s25"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
+   "datum": "2026-12-16",
+   "status": "zakazana",
+   "naslov": "Sednica Odbora",
+   "opis": "Zakazana za 12 časova; posle sednice predviđena je konferencija za novinare.",
+   "odluke": [],
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html"
+   ],
+   "id": "s26"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za dijasporu i Srbe u regionu",
+   "datum": "2026-12-15",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Traženi odgovori o nepravilnostima na izborima 25. oktobra i biračkom spisku",
+     "ishod": "usvojeno",
+     "napomena": "Dopisi ministarstvima državne uprave i unutrašnjih poslova; od Uprave za saradnju s dijasporom traži se izveštaj o finansiranju projekata."
+    },
+    {
+     "naslov": "Sednice Odbora se tonski snimaju",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54387.941.html",
+    "https://www.danas.rs/vesti/politika/odbor-za-dijasporu-trazi-odgovore-o-izbornim-nepravilnostima-i-trosenju-sredstava/"
+   ],
+   "id": "s24"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Četvrta sednica",
+   "odluke": [
+    {
+     "naslov": "Predlog da se konstatuje prestanak mandata Radomira Saičića",
+     "ishod": "usvojeno",
+     "napomena": "Ostavka zbog predsedničke kandidature; prestanak mandata konstatuje Skupština na plenarnoj sednici."
+    },
+    {
+     "naslov": "156.938 dinara iz Fonda solidarnosti Skupštine za Štab za vanredne situacije",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54330.941.html",
+    "https://n1info.rs/vesti/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/"
+   ],
+   "id": "s17"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za ljudska i manjinska prava i ravnopravnost polova",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Apel za zaštitu najugroženijih posle tragedije u Bariču",
+     "ishod": "usvojeno",
+     "napomena": "Jednoglasno."
+    },
+    {
+     "naslov": "Plan rada Odbora za 2027. godinu",
+     "ishod": "usvojeno",
+     "napomena": "Uključuje aktivnosti o položaju LGBTIQ+ osoba."
+    },
+    {
+     "naslov": "Traženi podaci o rodnoj ravnopravnosti i sprečavanju nasilja nad ženama",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54347.941.html"
+   ],
+   "id": "s18"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za odbranu i unutrašnje poslove",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Treća sednica",
+   "opis": "Sednica je bila zatvorena za javnost.",
+   "odluke": [
+    {
+     "naslov": "Izveštaj o stanju priprema za odbranu za 2025. godinu",
+     "ishod": "odbijeno"
+    },
+    {
+     "naslov": "Informacija o radu Ministarstva odbrane, april–jun 2026.",
+     "ishod": "odbijeno",
+     "napomena": "Ministarstvo mora da je dopuni i da dostavi informaciju za jul–septembar."
+    },
+    {
+     "naslov": "Traženi svi podaci o eksploziji u fabrici „Prva iskra – Namenska”",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54351.941.html",
+    "https://studenti.org.rs/vesti/godisnji-izvestaj-odbrana/"
+   ],
+   "id": "s19"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za pravosuđe, državnu upravu i lokalnu samoupravu",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Postupanje Ministarstva pravde u vezi sa 49 pomilovanja",
+     "ishod": "u_raspravi",
+     "napomena": "Odbor nije dobio tražene odgovore i zatražiće uvid u dokumentaciju od Tužilaštva za organizovani kriminal."
+    },
+    {
+     "naslov": "Predlog da se obustavi izbor Poverenika za informacije i raspiše novi poziv",
+     "ishod": "usvojeno",
+     "napomena": "Upućuje se predsedniku Skupštine."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54357.941.html",
+    "https://www.danas.rs/vesti/drustvo/odbor-predlaze-obustavu-izbora-poverenika-na-konkurs-se-prijavilo-pet-kandidata/"
+   ],
+   "id": "s20"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za prostorno planiranje, saobraćaj, infrastrukturu i telekomunikacije",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "opis": "Dogovarano je učešće na javnom slušanju o EXPO 2027. Odbor je pozvao državu da hitno smesti stanovnike Bariča u objekte u državnom vlasništvu.",
+   "odluke": [],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54364.941.html",
+    "https://n1info.rs/vesti/skupstinski-odbor-za-prostorno-planiranje-pozvao-drzavu-da-stambeno-zbrine-stanovnike-barica/"
+   ],
+   "id": "s21"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbori za privredu i za finansije",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Zajednička sednica o stanju u elektroprivredi",
+   "odluke": [
+    {
+     "naslov": "Stanje u EPS-u, troškovi poslovanja i zahtev za poskupljenje struje",
+     "ishod": "u_raspravi",
+     "napomena": "Zaključak nije objavljen."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54372.941.html",
+    "https://www.rtv.rs/sr_lat/politika/skupstinski-odbori-o-stanju-u-elektroprivredi;-soskic-da-li-je-eps-profitabilan-ili-nije_1766412.html"
+   ],
+   "id": "s22"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za kulturu i informisanje",
+   "datum": "2026-12-14",
+   "status": "odrzana",
+   "naslov": "Treća sednica",
+   "odluke": [
+    {
+     "naslov": "Inicijativa za ukidanje leks specijalisa o Generalštabu",
+     "ishod": "usvojeno",
+     "napomena": "Odbor pokreće donošenje zakona o prestanku važenja; o samom zakonu odlučuje Skupština."
+    },
+    {
+     "naslov": "Javno slušanje o EXPO 2027, 17. decembra",
+     "ishod": "usvojeno",
+     "napomena": "Jednoglasno."
+    },
+    {
+     "naslov": "Tražena dokumentacija o Beogradskoj filharmoniji i programu „Prestonica kulture Srbije 2026”",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54385.941.html",
+    "https://n1info.rs/vesti/odbor-za-kulturu-i-informisanje-odlucio-da-se-pokrene-inicijativa-za-ukidanje-leks-specijalisa-o-generalstabu/"
+   ],
+   "id": "s23"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbori za odbranu i unutrašnje poslove i za zdravlje",
+   "datum": "2026-12-12",
+   "status": "odrzana",
+   "naslov": "Zajednička sednica o eksploziji u Bariču",
+   "opis": "Odbori su u zajedničkom saopštenju najavili da će od ministarstava tražiti izveštaje o okolnostima, evakuaciji i ranijim nadzorima u fabrici „Prva iskra – Namenska”, kao i o posledicama po zdravlje stanovnika.",
+   "odluke": [],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54314.941.html",
+    "https://n1info.rs/vesti/stradali-u-eksploziji-u-fabrici-prva-iskra-u-baricu/"
+   ],
+   "id": "s27"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za odbranu i unutrašnje poslove",
+   "datum": "2026-12-10",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Izveštaj MUP-a o stanju bezbednosti, januar–jun 2026.",
+     "ishod": "odbijeno",
+     "protiv": 10,
+     "napomena": "Zamereno je što nema podataka o kampu u Pionirskom parku; MUP mora da dostavi dopune."
+    },
+    {
+     "naslov": "Informacija o radu MUP-a, jul–septembar 2026.",
+     "ishod": "odbijeno"
+    },
+    {
+     "naslov": "Sednice Odbora se tonski snimaju",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54285.941.html",
+    "https://www.rtv.rs/sr_lat/politika/odbor-za-odbranu-i-unutrasnje-poslove-nije-usvojio-izvestaj-o-stanju-bezbednosti_1765280.html"
+   ],
+   "id": "s15"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za kontrolu službi bezbednosti",
+   "datum": "2026-12-10",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Odluka o neposrednom nadzoru nad radom službi bezbednosti",
+     "ishod": "usvojeno",
+     "za": 5,
+     "napomena": "Uređuje nadzorne posete službama i sastav delegacija."
+    },
+    {
+     "naslov": "Odluka o sednicama na kojima se razmatraju tajni podaci",
+     "ishod": "usvojeno"
+    },
+    {
+     "naslov": "Sednice Odbora se tonski snimaju",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54287.941.html",
+    "https://www.rtv.rs/sr_lat/politika/odbor-za-kontrolu-sluzbi-bezbednosti-usvojio-nacin-nadzora-nad-radom-tih-sluzbi_1765379.html"
+   ],
+   "id": "s16"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+   "datum": "2026-12-09",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "opis": "Razmatrani su i esDnevnik, bezbednost u Gimnaziji u Prokuplju, stanje na fakultetima u Nišu i Novom Pazaru i otkazi prosvetarima; zaključci se šalju nadležnim institucijama.",
+   "odluke": [
+    {
+     "naslov": "Rok od sedam dana za dva ministarstva da dostave izveštaje o radu",
+     "ishod": "usvojeno",
+     "napomena": "Ministarstvo nauke i Ministarstvo turizma i omladine."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54272.941.html",
+    "https://www.rtv.rs/sr_lat/politika/odbor-o-problemima-u-funkcionisanju-esdnevnika-i-zastiti-radnih-prava-prosvetara_1764816.html"
+   ],
+   "id": "s14"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava",
+   "datum": "2026-12-08",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Prevremena otplata kredita Ujedinjenih Arapskih Emirata",
+     "ishod": "u_raspravi",
+     "napomena": "Ministar Siniša Mali rekao je da se od otplate odustalo. Od Ministarstva finansija traže se dopisi, pa će Odbor doneti zaključke."
+    },
+    {
+     "naslov": "Pokrenut izbor predsednika i članova Komisije za hartije od vrednosti",
+     "ishod": "usvojeno",
+     "napomena": "Postojećoj Komisiji mandat je istekao 24. novembra; poslaničke grupe imaju 30 dana da predlože kandidate."
+    },
+    {
+     "naslov": "Pokrenut izbor dva člana Republičke komisije za zaštitu prava u javnim nabavkama",
+     "ishod": "usvojeno",
+     "napomena": "Dvama članovima mandat ističe 27. decembra."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54249.941.html",
+    "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/odrzana-sednica-odbora-za-finansije-rasprava-soskica-i-malog-o-prevremenoj-otplati-kredita-uae_1764570.html"
+   ],
+   "id": "s12"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za zdravlje i porodicu",
+   "datum": "2026-12-08",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Traženi podaci o bezbednosti zgrade GAK-a u Višegradskoj",
+     "ishod": "usvojeno",
+     "napomena": "Nalazi inspekcija, planovi izmeštanja pacijenata i ugovori o adaptaciji."
+    },
+    {
+     "naslov": "Tražene mere za otklanjanje nedostataka u beogradskoj Hitnoj pomoći",
+     "ishod": "usvojeno",
+     "napomena": "Na osnovu izveštaja Državne revizorske institucije."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54253.941.html"
+   ],
+   "id": "s13"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja",
+   "datum": "2026-12-07",
+   "status": "odrzana",
+   "naslov": "Treća sednica",
+   "odluke": [
+    {
+     "naslov": "Novčane kazne poslanicima zbog opomena na konstitutivnoj sednici",
+     "ishod": "usvojeno",
+     "napomena": "Po 20% osnovne plate (26.156 dinara): Samir Tandir i Miloš Stojković. Po 10% (13.078 dinara): Aleksandar Vučić, Milenko Jovanov, Jovo Bakić, Nina Kuburović, Vjerica Radeta i Ana Brnabić (tri puta)."
+    },
+    {
+     "naslov": "Raspored sedenja u Velikoj sali i raspored kancelarija",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54227.941.html",
+    "https://www.rts.rs/lat/vesti/politika/6100865/odbor-kazne-skupstine-.html"
+   ],
+   "id": "s07"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za zaštitu životne sredine",
+   "datum": "2026-12-07",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Poziv ministarki zaštite životne sredine zbog projekta Jadar",
+     "ishod": "usvojeno",
+     "napomena": "Jednoglasno; ministarka u tehničkom mandatu poziva se na narednu sednicu."
+    },
+    {
+     "naslov": "Poziv ministru rudarstva i energetike zbog rudarenja u Boru, Majdanpeku i Zaječaru",
+     "ishod": "usvojeno",
+     "napomena": "Jednoglasno, povodom zahteva kompanije Ziđin."
+    },
+    {
+     "naslov": "Predlog reorganizacije Ministarstva zaštite životne sredine",
+     "ishod": "u_raspravi",
+     "napomena": "Sektor voda prešao bi iz Ministarstva poljoprivrede; zaključak je odložen za narednu sednicu."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54230.941.html",
+    "https://razglas-news.com/2026/12/07/odbor-za-zastitu-zivotne-sredine-trazi-preispitivanje-dozvola-za-rudarska-istrazivanja-u-boru-majdanpeku-i-zajecaru/"
+   ],
+   "id": "s08"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za privredu, regionalni razvoj, trgovinu, turizam i energetiku",
+   "datum": "2026-12-07",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "opis": "Razmotrena je informacija Agencije za energetiku o cenama struje.",
+   "odluke": [
+    {
+     "naslov": "Obrazovan Pododbor za energetiku i rudarstvo",
+     "ishod": "usvojeno",
+     "napomena": "Predsednica je Gordana Stefanović."
+    },
+    {
+     "naslov": "Određeni predstavnici u Parlamentarnom plenumu Energetske zajednice",
+     "ishod": "usvojeno",
+     "napomena": "Članovi su Gordana Stefanović i Ivan Ćirić, zamenici Dražen Drašković i Goran Perišić."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54233.941.html"
+   ],
+   "id": "s09"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za poljoprivredu, šumarstvo i vodoprivredu",
+   "datum": "2026-12-07",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "opis": "Ministar u tehničkom mandatu Dragan Glamočić predstavio je rad ministarstva u 2026. Odbor će od institucija pismeno tražiti odgovore na postavljena pitanja, pre svega o podsticajima.",
+   "odluke": [],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54235.941.html"
+   ],
+   "id": "s10"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za kulturu i informisanje",
+   "datum": "2026-12-07",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Odložen izbor devetog člana Saveta REM-a",
+     "ishod": "usvojeno",
+     "napomena": "Čeka se konstituisanje nacionalnih saveta nacionalnih manjina, koji predlažu kandidata."
+    },
+    {
+     "naslov": "Sastanak sa sindikatima RTS-a i dopis REM-u o statusu Upravnog odbora RTS-a",
+     "ishod": "usvojeno"
+    },
+    {
+     "naslov": "Tražena dokumentacija o Jugoslovenskoj kinoteci i garaži kod Narodne biblioteke",
+     "ishod": "usvojeno"
+    },
+    {
+     "naslov": "Predlog Nebojše Bakareca (SNS) da se osudi pritvaranje Dragana J. Vučićevića",
+     "ishod": "odbijeno",
+     "napomena": "Nije uvršten u dnevni red."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54241.941.html",
+    "https://n1info.rs/vesti/odbor-postupak-deveti-clan-savet-rem-nacionalni-saveti-manjina/"
+   ],
+   "id": "s11"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "17 odbora",
+   "datum": "2026-12-02",
+   "status": "odrzana",
+   "naslov": "Prve sednice 17 odbora",
+   "odluke": [
+    {
+     "naslov": "Izabrana rukovodstva 17 odbora",
+     "ishod": "usvojeno",
+     "napomena": "Time je popunjeno rukovodstvo svih 20 odbora; imena su u odeljku „Predsednici odbora”."
+    }
+   ],
+   "izvori": [
+    "https://www.rts.rs/lat/vesti/politika/6097524/formirano-jos-18-skupstinskih-odbora.html",
+    "https://www.parlament.gov.rs/aktivnosti/narodna-skupština.942.html"
+   ],
+   "id": "s06"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja",
+   "datum": "2026-11-30",
+   "status": "odrzana",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "naslov": "Predlog da se konstatuje prestanak mandata četiri poslanika",
+     "ishod": "usvojeno",
+     "napomena": "Ostavke su podneli Dejan Bodiroga, Slobodan Vukosavić, Marko Korać i Dženan Palamar. Prestanak mandata konstatuje Skupština na plenarnoj sednici."
+    },
+    {
+     "naslov": "Dejan Pavlović postavljen za šefa Kabineta predsednika Skupštine",
+     "ishod": "usvojeno"
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54129.941.html",
+    "https://www.rts.rs/lat/vesti/politika/6095735/administrativni-odbor-usvojio-ostavke-cetiri-poslanika-pavlovic-novi-sef-kabineta-predsednika-parlamenta.html"
+   ],
+   "id": "s04"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbori za ustavna pitanja i za pravosuđe",
+   "datum": "2026-11-30",
+   "status": "odrzana",
+   "naslov": "Prve sednice dva odbora",
+   "odluke": [
+    {
+     "naslov": "Izbor predsednice Odbora za ustavna pitanja i zakonodavstvo: Sanja Savčić",
+     "ishod": "usvojeno",
+     "napomena": "Zamenik je Mirza Ramusović."
+    },
+    {
+     "naslov": "Izbor predsednice Odbora za pravosuđe, državnu upravu i lokalnu samoupravu: Aleksandra Ilić",
+     "ishod": "usvojeno",
+     "napomena": "Zamenik je Feđa Dimović."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54126.941.html",
+    "https://www.parlament.gov.rs/sednica.54132.941.html"
+   ],
+   "id": "s05"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Predsednik Narodne skupštine",
+   "datum": "2026-11-26",
+   "status": "odrzana",
+   "naslov": "Raspisani izbori za predsednika Republike",
+   "odluke": [
+    {
+     "naslov": "Izbori za predsednika Republike raspisani za 27. decembar 2026.",
+     "ishod": "usvojeno",
+     "napomena": "Odluku donosi predsednik Skupštine po Ustavu; o njoj se ne glasa."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54114.941.html"
+   ],
+   "id": "s02"
+  },
+  {
+   "organ": "skupstina",
+   "telo": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja",
+   "datum": "2026-11-26",
+   "status": "odrzana",
+   "naslov": "Prva sednica",
+   "odluke": [
+    {
+     "naslov": "Izbor predsednika Odbora: Stanko Fuštar",
+     "ishod": "usvojeno",
+     "napomena": "Zamenica je Sanja Belić."
+    }
+   ],
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54111.941.html"
+   ],
+   "id": "s03"
+  },
+  {
    "datum": "2026-11-17",
    "izvori": [
-    "https://www.rts.rs/lat/vesti/politika/6079105/brnabic-konstitutivna-sednica-17-novembra-u-10-casova.html",
-    "https://www.rtv.rs/sr_lat/politika/konstitutivna-sednica-skupstine-17.-novembra-sest-tacaka-dnevnog-reda_1757273.html",
-    "https://studenti.org.rs/vesti/s_budna/",
-    "https://studenti.org.rs/vesti/sta_dalje/",
-    "https://studenti.org.rs/vesti/izvesta_konsultacija/",
-    "https://www.rtv.rs/sr_lat/politika/aleksandra-stimac-sa-studentske-liste-predloge-za-predsednika-i-potpredsednike-predacemo-sutra_1759115.html",
-    "https://www.rts.rs/lat/vesti/politika/6085037/skupstina-konstituisanje-poslanici-studentska-lista-sns.html",
-    "https://studenti.org.rs/vesti/cupic_gasic/",
-    "https://n1info.rs/vesti/blog-konstitutivna-sednica-skupstine-srbije-uzivo-2026/",
-    "https://www.rts.rs/lat/vesti/politika/6085901/poslanici-raspravljali-o-kandidatu-za-predsednika-parlamenta-nastavak-sutra-u-10-casova.html",
-    "https://n1info.rs/vesti/blog-nastavak-konstitutivne-sednice-skupstine-srbije-uzivo-2026/",
-    "https://www.rtv.rs/sr_lat/politika/pastor-svm-ce-glasati-za-cupica-za-predsednika-skupstine_1759590.html",
-    "https://www.rts.rs/lat/vesti/politika/6087124/sdp-cupic-skupstina.html",
+    "https://www.parlament.gov.rs/sednica.54099.941.html",
     "https://www.rts.rs/lat/vesti/politika/6087079/skupstina-nastavak-sednica-cupic.html",
-    "https://n1info.rs/vesti/cupic-izabran-za-predsednika-narodne-skupstine/",
-    "https://n1info.rs/vesti/blog-konstitutivna-sednica-skupstine-treci-dan-izbori-2026/",
-    "https://studenti.org.rs/vesti/cupic_pobedio/",
     "https://studenti.org.rs/vesti/nasi_zamenici/",
-    "https://www.rtv.rs/sr_lat/politika/aleksandar-cupic-izabran-za-predsednika-skupstine-srbije-izglasano-i-sest-potpredsednika_1759743.html",
-    "https://www.rts.rs/lat/vesti/politika/6090791/skupstina-srbija-nastavak-24-novembar-2026-rts.html",
-    "https://n1info.rs/vesti/spisak-clanova-skupstinskih-odbora/",
     "https://n1info.rs/vesti/blog-nastavak-konstitutivne-sednica-skupstine/",
-    "https://www.rtv.rs/sr_lat/politika/parlament-usvojio-odluku-o-clanovima-i-zamenicima-clanova-skupstinskih-odbora_1760932.html",
-    "https://www.rtv.rs/sr_lat/politika/skupstina-nastavlja-konstitutivnu-sednicu-poslednja-tacka-izbor-delegacija_1761188.html",
-    "https://www.rts.rs/lat/vesti/politika/6091774/skupstina-odbori-parlamentarne-delegacije.html",
     "https://www.rtv.rs/sr_lat/politika/zavrsena-konstitutivna-sednica-skupstine-srbije-usvojena-odluka-o-delegacijama-u-medjunarodnim-institucijama_1761188.html"
    ],
    "naslov": "Konstitutivna sednica Narodne skupštine",
    "odluke": [
     {
+     "naslov": "Obrazovanje komisije za potvrđivanje mandata",
      "ishod": "usvojeno",
-     "napomena": "Većinom glasova prisutnih; broj glasova nije objavljen.",
-     "naslov": "Obrazovanje tročlane komisije za potvrđivanje mandata (Drašković, Mitov, Radeta)"
+     "napomena": "17. nov. Članovi: Dražen Drašković, Petar Mitov i Vjerica Radeta."
     },
     {
+     "naslov": "Potvrđivanje mandata 250 narodnih poslanika",
      "ishod": "usvojeno",
-     "napomena": "Predsedavajući je konstatovao da su svi mandati potvrđeni i da je Skupština konstituisana; poslanici su položili zakletvu.",
-     "naslov": "Potvrđivanje mandata 250 narodnih poslanika"
+     "napomena": "17. nov. Time je Skupština konstituisana; poslanici su položili zakletvu."
     },
     {
+     "naslov": "Izbor predsednika Narodne skupštine: Aleksandar Čupić",
      "ishod": "usvojeno",
-     "napomena": "Glasalo 239 prisutnih poslanika, javno prozivkom; za Stojana Radenovića 97 glasova.",
-     "naslov": "Izbor predsednika Narodne skupštine – izabran Aleksandar Čupić",
+     "za": 140,
      "uzdrzano": 2,
-     "za": 140
+     "napomena": "19. nov. Javno glasanje prozivkom, 239 prisutnih; protivkandidat Stojan Radenović dobio je 97 glasova."
     },
     {
+     "naslov": "Skupština ima šest potpredsednika",
      "ishod": "usvojeno",
-     "napomena": "Predlog predsednika Skupštine; broj glasova za ovu odluku nije objavljen u izvorima.",
-     "naslov": "Utvrđivanje broja potpredsednika Narodne skupštine – šest"
+     "napomena": "19. nov. Broj glasova nije objavljen."
     },
     {
+     "naslov": "Potpredsednici se biraju javnim glasanjem, prozivkom",
      "ishod": "usvojeno",
-     "naslov": "Javno glasanje (prozivkom) o izboru potpredsednika",
-     "za": 133
+     "za": 133,
+     "napomena": "19. nov."
     },
     {
+     "naslov": "Izbor šest potpredsednika Narodne skupštine",
      "ishod": "usvojeno",
-     "napomena": "Adem Mavrić 137 glasova; Marija Bjelobrk, Sara Valentik, Lidija Dimitrijević, Tibor Lazar i Jelena Petrović po 136. Kandidati grupe „Srbija pobeđuje” (Vukićević, Vučević, Gujon, Đukanović, Raguš, Stanković) dobili su po šest glasova.",
-     "naslov": "Izbor šest potpredsednika Narodne skupštine – izabrani kandidati Studentske liste"
+     "napomena": "19. nov. Adem Mavrić 137 glasova; Marija Bjelobrk, Sara Valentik, Lidija Dimitrijević, Tibor Lazar i Jelena Petrović po 136. Šest kandidata grupe „Srbija pobeđuje” dobilo je po šest glasova."
     },
     {
+     "naslov": "Imenovanje generalne sekretarke: Mirjana Radaković",
      "ishod": "usvojeno",
-     "napomena": "Glasali su svi prisutni poslanici (138).",
-     "naslov": "Imenovanje generalnog sekretara Narodne skupštine – Mirjana Radaković",
-     "za": 138
+     "za": 138,
+     "napomena": "19. nov."
     },
     {
+     "naslov": "Konstatovan prestanak mandata ministara Adrijane Mesarović i Nikole Selakovića",
      "ishod": "usvojeno",
-     "napomena": "Usvojeno 24. nov: izabrani članovi i zamenici članova 20 odbora; 3 poslanika nisu glasala. Poslanička grupa „Aleksandar Vučić – Srbija pobeđuje”, SVM i SDP ne učestvuju u radu odbora; članovi su poslanici Studentske liste, SDA Sandžaka, SPP i Albanske koalicije. Predsednici odbora biraju se na prvim sednicama odbora.",
-     "naslov": "Izbor članova i zamenika članova 20 skupštinskih odbora",
+     "napomena": "24. nov. Mandat u Vladi prestao im je potvrđivanjem poslaničkih mandata."
+    },
+    {
+     "naslov": "Izbor članova i zamenika članova 20 odbora",
+     "ishod": "usvojeno",
+     "za": 133,
      "protiv": 93,
-     "za": 133
+     "napomena": "24. nov. Tri poslanika nisu glasala. Grupa „Srbija pobeđuje”, SVM i SDP ne učestvuju u radu odbora."
     },
     {
+     "naslov": "Sastav stalnih delegacija u međunarodnim parlamentarnim institucijama",
      "ishod": "usvojeno",
-     "napomena": "Skupština je konstatovala ostavke; mandat članova Vlade prestao im je danom potvrđivanja poslaničkih mandata (17. nov).",
-     "naslov": "Konstatovanje prestanka mandata ministara Nikole Selakovića (kultura) i Adrijane Mesarović (privreda)"
+     "za": 136,
+     "napomena": "25. nov. Uz to i delegacije u Parlamentarnom odboru za stabilizaciju i pridruživanje i u Parlamentarnom forumu Srbija – Republika Srpska."
     },
     {
+     "naslov": "Utvrđeno šest povreda Poslovnika tokom sednice",
      "ishod": "usvojeno",
-     "napomena": "Usvojeno 25. nov sa 136 glasova za (ostali brojevi nisu objavljeni u izvorima); time je završena konstitutivna sednica.",
-     "naslov": "Izbor stalnog sastava parlamentarnih delegacija u međunarodnim institucijama",
-     "za": 136
+     "napomena": "25. nov. Na njih su ukazali Petar Mitov (četiri), Ilija Srdanović i Dejan Šoškić; u ostalim slučajevima Skupština je odlučila da povrede nije bilo."
     }
    ],
-   "opis": "Sednicu je za 17. novembar u 10 časova zakazala predsednica Skupštine iz prethodnog saziva Ana Brnabić. Dnevni red ima šest tačaka: potvrđivanje mandata, izbor predsednika i potpredsednika Skupštine, generalnog sekretara, radnih tela i stalnih delegacija. Do izbora predsednika predsedava najstariji poslanik Stojan Radenović; konstituisanjem počinje rok od 90 dana za izbor Vlade. Na konsultacijama 13. nov dogovoreno je javno glasanje. 17. nov (prvi dan): potvrđeni su mandati svih 250 poslanika i Skupština je konstituisana; formirane su dve poslaničke grupe, a za predsednika Skupštine predloženi su Aleksandar Čupić (Studentska lista) i Stojan Radenović („Aleksandar Vučić – Srbija pobeđuje”). 18. nov (drugi dan): rasprava o kandidatima trajala je do 18 časova bez glasanja; SVM, SPP, SDA Sandžaka i SDP najavili su glasanje za Čupića. 19. nov (treći dan): Čupić je javnim glasanjem prozivkom izabran za predsednika Skupštine i preuzeo predsedavanje; predložio je šest potpredsednika, a obe poslaničke grupe predložile su po šest kandidata. Grupa „Srbija pobeđuje” tvrdi da nije konsultovana; Čupić je izrekao opomene njenim poslanicima Samiru Tandiru i Milošu Stojkoviću. Nešto pre ponoći izabrano je svih šest kandidata Studentske liste za potpredsednike (poslanici „Srbija pobeđuje” napustili su salu tokom glasanja, a SVM i SPP nisu podržali predlog), a za generalnu sekretarku Mirjana Radaković. Nastavak sednice – izbor radnih tela i stalnih delegacija – zakazan je za 24. novembar. 24. nov: posle celodnevne rasprave usvojena je odluka o članovima i zamenicima članova 20 odbora (133 za, 93 protiv), a konstatovan je i prestanak mandata ministara Selakovića i Mesarović. 25. nov: usvojena je odluka o stalnim delegacijama u međunarodnim parlamentarnim institucijama (136 za) i Čupić je zaključio konstitutivnu sednicu; poslanici „Srbija pobeđuje” napustili su zasedanje posle vesti o hapšenju Dragana J. Vučićevića.",
+   "opis": "Trajala je pet radnih dana: 17, 18, 19, 24. i 25. novembra. Skupština je konstituisana, izabrano je rukovodstvo, članovi odbora i stalne delegacije, čime je dnevni red od šest tačaka iscrpljen.",
    "organ": "skupstina",
    "status": "odrzana",
    "id": "s01"
