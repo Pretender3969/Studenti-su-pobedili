@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-17T06:47+00:00",
+ "generisano": "2026-12-17T15:14+00:00",
  "stanje": {
   "azurirano": "2026-12-16",
   "izbori": "2026-10-25",
@@ -61,6 +61,106 @@
   }
  },
  "vesti": [
+  {
+   "datum": "2026-12-17",
+   "izvor": "N1 / CRTA",
+   "kategorija": "izbori",
+   "naslov": "CRTA: SNS u kampanji potrošio 9,25 miliona evra, 54 odsto iznad zakonskog limita",
+   "red": 78,
+   "sazetak": "Prema analizi CRTA izveštaja podnetih Agenciji za sprečavanje korupcije, lista SNS prijavila je 1,085 milijardi dinara troškova, uz limit od šest miliona evra uveden u julu 2026. Studentska lista potrošila je 528 miliona dinara, od čega je oko 256 miliona uplatilo oko 28.400 građana, i posle izbora vratila 426 miliona dinara neutrošenog javnog novca. Reč je o analizi organizacije, ne o odluci nadležnog organa.",
+   "url": "https://n1info.rs/vesti/crta-kampanja-od-milijardu-dinara-/",
+   "id": "v1006"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Fon der Lajen i Marta Kos u Beogradu: obilazak kampa EU za Barič i sastanak sa Čupićem",
+   "red": 72,
+   "sazetak": "Predsednica Evropske komisije i komesarka za proširenje obišle su Operativni kamp Mehanizma EU za civilnu zaštitu, u kojem je 75 stručnjaka iz Slovenije, Rumunije i Italije. Potom su se u Narodnoj skupštini sastale sa predsednikom Skupštine i v.d. predsednika Republike Aleksandrom Čupićem, uz predsednike skupštinskih odbora Aleksandra Baucala i Dejana Šoškića.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6108824/ursula-fon-der-lajen-i-marta-u-poseti-beogradu-sastanak-sa-cupicem-u-skupstini-srbije.html",
+   "id": "v1007"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Bivši načelnik beogradske policije Veselin Milić na suđenju negirao optužbe u slučaju ubistva na Senjaku",
+   "red": 64,
+   "sazetak": "Pred Prvim osnovnim sudom u Beogradu Milić je rekao da ga je vlasnik restorana „27” te noći zvao, ali da mu nije rekao da se dogodilo ubistvo. Tvrdi da je žrtva postupka pokrenutog po „falsifikovanoj” prijavi rukovodilaca UKP-a na čelu sa Markom Kričkom, koji su uhapšeni u drugom postupku.",
+   "url": "https://n1info.rs/vesti/veselin-milic-na-sudjenju-negirao-sve-iz-optuznog-predloga-njegov-advokat-pomenuo-i-vucica/",
+   "id": "v1008"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "Razglas",
+   "kategorija": "bezbednost",
+   "naslov": "Advokatska kancelarija Vučenović: fabrika „Mei Ta” u Bariču radila bez dozvola, sa 335 tona opasnog otpada",
+   "red": 56,
+   "sazetak": "Kancelarija tvrdi, na osnovu dokumentacije Sektora za vanredne situacije i Agencije za zaštitu životne sredine, da pogon pored „Prve iskre” nije imao potrebne dozvole. Ministarstvo zaštite životne sredine u tehničkom mandatu, kako navodi, nije u roku od 48 sati dostavilo tražene podatke, pa je izjavljena žalba Povereniku. Reč je o navodima kancelarije.",
+   "url": "https://razglas-news.com/2026/12/17/kancelarija-vucenovic-fabrika-mei-ta-u-baricu-radila-bez-dozvola-imala-335-tona-opasnog-otpada/",
+   "id": "v1009"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "NUNS traži od MUP-a da identifikuje napadača na zgradu redakcija Danasa, Nove i Maximum medije",
+   "red": 52,
+   "sazetak": "Nadzorna kamera zabeležila je kako nepoznata osoba kamenom gađa staklena vrata zgrade i beži; policija je izašla na lice mesta. NUNS je ocenio da svaki takav incident izaziva dodatnu zabrinutost za bezbednost zaposlenih u redakcijama.",
+   "url": "https://n1info.rs/vesti/nuns-mup-da-identifikuje-napadaca-na-zgradu-gde-se-nalaze-redakcije-danasa-nove-i-maximum-medija/",
+   "id": "v1010"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Treće OJT odbacilo prijavu člana SNS Vukše Dragovića protiv novinarki N1 Danice Vučenić i Žakline Tatalović",
+   "red": 48,
+   "sazetak": "Prijava ih je teretila da su 5. septembra 2025, izveštavajući uživo sa protesta u Novom Sadu, širile lažne vesti i izazvale paniku. Tužilaštvo je utvrdilo da izostaju i umišljaj i zakonom propisana posledica.",
+   "url": "https://n1info.rs/vesti/trece-tuzilastvo-odbacilo-prijavu-dragovica-iz-sns-protiv-novinarki/",
+   "id": "v1011"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Srbijagas blokirao račun „Beogradskih elektrana”, direktor kaže da Grad duguje za grejanje",
+   "red": 46,
+   "sazetak": "Prema medijima, Srbijagas je aktivirao menice i blokirao račun JKP-a na 6,36 milijardi dinara. Direktor Vanja Vukić kaže za RTS da je dug manji od 4,8 milijardi, da preduzeće od korisnika, među kojima su i ustanove koje finansira Grad Beograd, potražuje oko šest milijardi i da bi obustava gasa mogla da ugrozi grejanje.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6108662/vukic-ucinicu-sve-da-gradjani-ne-ostanu-bez-grejanja-dug-beogradskih-elektrana-manji-od-48-milijardi-dinara.html",
+   "id": "v1012"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "Razglas",
+   "kategorija": "mediji",
+   "naslov": "Stupila na snagu sedmodnevna zabrana emitovanja TV Informera, program preseljen na Jutjub",
+   "red": 44,
+   "sazetak": "Zabrana Saveta REM-a važi od ponoći 17. decembra; Informer je nastavio da emituje program na Jutjubu.",
+   "url": "https://razglas-news.com/2026/12/17/u-ponoc-stupila-na-snagu-rem-ova-zabrana-emitovanja-informer-program-preselio-na-youtube/",
+   "id": "v1013"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Parlamentarna skupština Saveta Evrope šalje 17 posmatrača na predsedničke izbore",
+   "red": 40,
+   "sazetak": "Delegacija koju predvodi Rajan Fogel boraviće u Srbiji od 26. do 28. decembra, zajedno sa posmatračima Evropskog parlamenta i ODIHR-a. Prethodno će 18. decembra imati onlajn sastanke sa izbornom administracijom, civilnim društvom i medijima.",
+   "url": "https://n1info.rs/vesti/parlamentarna-skupstina-saveta-evrope-salje-posmatrace-na-predsednicke-izbore-u-srbiji/",
+   "id": "v1014"
+  },
+  {
+   "datum": "2026-12-17",
+   "izvor": "Razglas",
+   "kategorija": "korupcija",
+   "naslov": "Pokret Bravo: poslanica SNS Dina Vučinić godinama prijavljena kao zaposlena u Elektrodistribuciji",
+   "red": 36,
+   "sazetak": "Pokret navodi da je predsednica Skupštine grada Novog Sada od 2016. do 2020. bila prijavljena na osiguranje kao zaposlena u Elektrodistribuciji dok je obavljala stranačke i odborničke funkcije, i pita da li je ikada tamo radila. Reč je o navodima pokreta; u izvoru nema njenog odgovora.",
+   "url": "https://razglas-news.com/2026/12/17/bravo-dinu-vucinic-vec-deset-godina-ceka-posao-u-elektrodistribuciji-pitanje-da-li-je-ikada-radila/",
+   "id": "v1015"
+  },
   {
    "datum": "2026-12-16",
    "izvor": "RTS",
@@ -10147,6 +10247,21 @@
    "status": "najavljeno",
    "tip": "izbori",
    "id": "h119"
+  },
+  {
+   "datum": "2026-12-17",
+   "red": 70,
+   "tip": "otkrice",
+   "status": "navod",
+   "naslov": "CRTA: kampanja SNS koštala 9,25 miliona evra, 54 odsto iznad zakonskog limita",
+   "opis": "CRTA je analizirala izveštaje o troškovima kampanje za parlamentarne izbore 25. oktobra podnete Agenciji za sprečavanje korupcije. Lista SNS prijavila je 1,085 milijardi dinara troškova, iako je u julu 2026. uveden limit od šest miliona evra po listi; polovinu je pokrio budžet za kampanju, a polovinu redovni stranački račun, bez ijednog prijavljenog priloga. Studentska lista prijavila je 528 miliona dinara troškova i oko 28.400 donatora, a posle izbora vratila je 426 miliona dinara neutrošenog javnog novca. Reč je o analizi organizacije; nadležni organ se o prekoračenju nije oglasio.",
+   "osobe": "CRTA · SNS · Agencija za sprečavanje korupcije · Studentska lista",
+   "iznos": "≈ 9,25 mil. € (limit 6 mil. €)",
+   "izvori": [
+    "https://n1info.rs/vesti/crta-kampanja-od-milijardu-dinara-/",
+    "https://razglas-news.com/2026/12/17/crta-sns-u-kampanji-potrosio-54-odsto-vise-od-zakonskog-limita/"
+   ],
+   "id": "h144"
   },
   {
    "datum": "2026-12-17",
