@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-18T06:47+00:00",
+ "generisano": "2026-12-18T15:14+00:00",
  "stanje": {
   "azurirano": "2026-12-16",
   "izbori": "2026-10-25",
@@ -63,6 +63,46 @@
  "vesti": [
   {
    "datum": "2026-12-18",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "U užem krugu za mandatara četiri imena: Pavlović, Šoškić, Spasojević Brkić i Gašić",
+   "red": 90,
+   "sazetak": "Prema rečima učesnika procesa za FoNet, u uži krug izbora za mandatara ušli su Miloš Pavlović, Dejan Šoškić, Vesna Spasojević Brkić i Jugoslav Gašić. Plenumi i kandidati sa Studentske liste rangiraće ih od nedelje do utorka u ponoć, kada bi trebalo da bude saopšteno ime mandatara; zvanično saopštenje pokreta još nije objavljeno.",
+   "url": "https://www.rtv.rs/sr_lat/politika/u-uzem-krugu-za-mandatara-cetiri-imena_1767717.html",
+   "id": "v1028"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "Razglas",
+   "kategorija": "korupcija",
+   "naslov": "Mićin: policija ušla u više javnih preduzeća i gradskih uprava u Novom Sadu",
+   "red": 55,
+   "sazetak": "Gradonačelnik Novog Sada Žarko Mićin potvrdio je da policija sprovodi istrage u više javnih preduzeća i gradskih uprava na osnovu različitih krivičnih prijava, ne navodeći koje su. Krivične prijave odbornika Mirana Pogačara (Bravo) i Miše Bačulova (Budi heroj) protiv njega i 10–15 ljudi iz gradskih uprava nazvao je besmislenim i opstrukcijom.",
+   "url": "https://razglas-news.com/2026/12/18/micin-policija-usla-u-vise-javnih-preduzeca-i-gradskih-uprava-pogacar-i-baculov-podnose-besmislene-prijave-video/",
+   "id": "v1030"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "MUP: broj poginulih u Bariču porastao na 16, iz ruševina spaseno 48 osoba",
+   "red": 45,
+   "sazetak": "Na sednici Republičkog štaba za vanredne situacije saopšteno je da je u nesreći u Bariču stradalo 16 osoba, jedan vatrogasac-spasilac i 15 građana, među njima i pripadnica Žandarmerije. Posle gašenja požara koordinaciju sanacije preuzimaju Grad Beograd i GO Obrenovac.",
+   "url": "https://n1info.rs/vesti/broj-zrtava-u-baricu-porastao-na-16/",
+   "id": "v1029"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "RTS",
+   "kategorija": "korupcija",
+   "naslov": "Mićin: Novi Sad vratio 5,2 milijarde dinara iz Alta banke, deo novca javnih preduzeća ostao zarobljen",
+   "red": 45,
+   "sazetak": "Gradonačelnik Novog Sada Žarko Mićin potvrdio je da je grad imao ugovor sa Alta bankom i da je 5,2 milijarde dinara vraćeno sa računa pre aktiviranja sredstava obezbeđenja. U banci je, kako kaže, ostao zarobljen deo novca JP Informatika i Vodovoda i kanalizacije, a grad je podneo zahteve u stečajnom postupku.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6109649/micin-vracene-52-milijarde-dinara-sa-racuna-grada-novog-sada-u-alta-banci-deo-novca-javnih-preduzeca-ostao-zarobljen.html",
+   "id": "v1031"
+  },
+  {
+   "datum": "2026-12-18",
    "izvor": "RTS",
    "kategorija": "korupcija",
    "naslov": "Beogradska komunalna preduzeća duguju dobavljačima 33 milijarde dinara",
@@ -70,6 +110,46 @@
    "sazetak": "Prema Centru za lokalnu samoupravu, 11 milijardi već je dospelo na naplatu, a jedan od uzroka su dugovi Grada prema JKP-ima (Beogradskim elektranama 1,5 milijardi, Vodovodu 500 miliona). Nikola Jovanović iz Centra ukazuje na ugovore sa privatnim prevoznicima po ceni višoj od ekonomske računice, uz sumnju na koruptivne svrhe; reč je o njegovoj oceni.",
    "url": "https://www.rts.rs/lat/vesti/drustvo/6109126/grad-beograd-duguje-komunalnim-preduzecima-preduzeca-dobavljacima--ko-ce-platiti-ceh.html",
    "id": "v1024"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "RTS",
+   "kategorija": "korupcija",
+   "naslov": "DRI: neizmirene obaveze Grada Beograda krajem 2025. dostigle 52 milijarde dinara",
+   "red": 40,
+   "sazetak": "Predsednik Saveta Državne revizorske institucije Ivica Gavrilović rekao je za RTS da su neplaćeni rashodi i izdaci Beograda krajem 2025. iznosili preko 52 milijarde dinara (94% više nego godinu ranije), od čega preko 42 milijarde prema dobavljačima, što povećava rizik po likvidnost grada. DRI je zatražila razrešenje gradonačelnika Beograda zbog neotklanjanja nepravilnosti iz prethodne revizije.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6109295/drzavni-revizor-za-rts-raste-rizik-po-likvidnost-beograda-odlaganje-placanja-poskupljuje-dugove.html",
+   "id": "v1032"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Čupić sa Stevandićem; predsednik Skupštine RS izrazio žaljenje zbog ranijih izjava o Studentskoj listi",
+   "red": 30,
+   "sazetak": "Predsednik Narodne skupštine Aleksandar Čupić sastao se u Beogradu sa predsednikom Narodne skupštine Republike Srpske Nenadom Stevandićem i poručio da će odnosi sa RS ostati najbliži mogući i neuslovljeni političkom podrškom. Stevandić, koji je u kampanji oštro kritikovao Studentsku listu, izrazio je žaljenje ako su njegove izjave nekoga pogodile ili uvredile.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6109805/cupic-odnosi-sa-republikom-srpskom-ostace-najblizi-moguci-stevandic-saradnja-sa-srbijom-je-aksiom.html",
+   "id": "v1033"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "NUNS ponovo traži ostavku Šapića posle odbijanja da odgovori novinarkama N1 i Nove o Bariču",
+   "red": 25,
+   "sazetak": "NUNS je osudio gradonačelnika Beograda Aleksandra Šapića, koji je na konferenciji za medije ponovo odbio da odgovori na pitanja novinarki N1 i Nove o tragediji u Bariču, i ponovio zahtev za njegovu ostavku zbog odnosa prema novinarima.",
+   "url": "https://n1info.rs/vesti/nuns-sapic-ponovo-pokazao-da-nije-dostojan-funkcije-koju-obavlja-hitno-da-podnese-ostavku/",
+   "id": "v1034"
+  },
+  {
+   "datum": "2026-12-18",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšen carinik sa prelaza Brnjački most zbog izbegavanja dažbina za 32 automobila",
+   "red": 20,
+   "sazetak": "MUP je saopštio da je carinski službenik S. B. (36) uhapšen zbog sumnje na zloupotrebu službenog položaja, a S. K. (30) zbog podstrekavanja: lažnim evidentiranjem izlaska vozila iz Srbije omogućeno je izbegavanje poreskih i carinskih dažbina od preko 3 miliona dinara. Obojici je određeno zadržavanje do 48 sati.",
+   "url": "https://n1info.rs/vesti/uhapsen-carinik-s-brnjackog-mosta-omogucio-izbegavanje-placanja-dazbina-za-32-automobila/",
+   "id": "v1035"
   },
   {
    "datum": "2026-12-17",
@@ -10579,11 +10659,12 @@
     "https://www.rtv.rs/sr_lat/politika/baucal-ne-zuriti-sa-formiranjem-vlade_1766402.html",
     "https://www.rts.rs/lat/vesti/politika/6107831/studenti-lista-pokret-formiranje-vlada.html",
     "https://www.rtv.rs/sr_lat/politika/studentska-lista-i-studentski-pokret-do-22.-decembra-odlucuju-o-kandidatu-za-premijera_1767010.html",
-    "https://www.rtv.rs/sr_lat/politika/cupic-nadam-se-da-cu-23.-decembra-ujutro-imati-ime-mandatara-na-svom-stolu_1767192.html"
+    "https://www.rtv.rs/sr_lat/politika/cupic-nadam-se-da-cu-23.-decembra-ujutro-imati-ime-mandatara-na-svom-stolu_1767192.html",
+    "https://www.rtv.rs/sr_lat/politika/u-uzem-krugu-za-mandatara-cetiri-imena_1767717.html"
    ],
    "naslov": "Izbor mandatara: usvojen novi model, studenti i kandidati sa Studentske liste glasaju do 22. decembra",
-   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste. 16. dec: RTS-u je potvrđeno da je Studentski pokret usvojio novi model izbora. Kandidate predlažu studenti i svako od 250 kandidata sa liste do 17. decembra u 23.59, a moguće je predložiti i osobu van liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan; glasanje treba da bude završeno do 22. decembra u ponoć. Iste večeri v.d. predsednika Republike Aleksandar Čupić rekao je da se nada da će 23. decembra ujutro imati ime mandatara; ovlašćenje da ga predloži ima do predsedničkih izbora 27. decembra, a posle toga postupak preuzima novoizabrani predsednik.",
-   "osobe": "Sanja Fric · Jugoslav Gašić · Milica Vasiljević Blagojević · Vesna Spasojević Brkić · Studentska lista · Studentski pokret",
+   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste. 16. dec: RTS-u je potvrđeno da je Studentski pokret usvojio novi model izbora. Kandidate predlažu studenti i svako od 250 kandidata sa liste do 17. decembra u 23.59, a moguće je predložiti i osobu van liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan; glasanje treba da bude završeno do 22. decembra u ponoć. Iste večeri v.d. predsednika Republike Aleksandar Čupić rekao je da se nada da će 23. decembra ujutro imati ime mandatara; ovlašćenje da ga predloži ima do predsedničkih izbora 27. decembra, a posle toga postupak preuzima novoizabrani predsednik. 18. dec: prema učesnicima procesa koje citira FoNet (preneo RTV), posle prvog kruga predlaganja u uži krug ušli su Miloš Pavlović, Dejan Šoškić, Vesna Spasojević Brkić i Jugoslav Gašić; plenumi i kandidati sa liste rangiraće ih od nedelje do utorka u ponoć, kada bi trebalo da bude saopšteno ime mandatara. Zvanično saopštenje pokreta o užem krugu još nije objavljeno.",
+   "osobe": "Miloš Pavlović · Dejan Šoškić · Vesna Spasojević Brkić · Jugoslav Gašić · Sanja Fric · Milica Vasiljević Blagojević · Studentska lista · Studentski pokret",
    "red": 85,
    "status": "navod",
    "tip": "korak",
@@ -13303,26 +13384,38 @@
   {
    "datum": "2026-12-18",
    "izvori": [
+    "https://www.parlament.gov.rs/%C4%8Cetvrta_sednica_Odbora_za_privredu,_regionalni_razvoj,_trgovinu,_turizam_i_energetiku.54471.941.html",
     "https://www.parlament.gov.rs/info-tabla.3041.html"
    ],
    "naslov": "Četvrta sednica",
-   "odluke": [],
-   "opis": "Zakazana za 10 časova u Domu Narodne skupštine.",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Izmena Odluke o obrazovanju Pododbora za energetiku i rudarstvo"
+    }
+   ],
+   "opis": "Odbor je razmatrao izmenu odluke o obrazovanju Pododbora za energetiku i rudarstvo; pododbor je istog dana održao sednicu.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za privredu, regionalni razvoj, trgovinu, turizam i energetiku",
    "id": "s30"
   },
   {
    "datum": "2026-12-18",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/odredjena-delegacija-za-cosac-baucal-i-srdanovic-predsednik-i-zamenik_1767648.html",
     "https://www.parlament.gov.rs/info-tabla.3041.html"
    ],
    "naslov": "Druga sednica",
-   "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine.",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Delegacija Narodne skupštine na COSAC: Aleksandar Baucal (predsednik) i Ilija Srdanović (zamenik)"
+    }
+   ],
+   "opis": "Sednica je počela minutom tišine za stradale u Bariču. Odbor je odredio delegaciju za COSAC (Viljnus, 24–25. januara).",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za spoljne poslove",
    "id": "s31"
   },
