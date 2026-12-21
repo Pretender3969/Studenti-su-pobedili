@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-20T16:37+00:00",
+ "generisano": "2026-12-21T21:45+00:00",
  "stanje": {
   "azurirano": "2026-12-16",
   "izbori": "2026-10-25",
@@ -61,6 +61,106 @@
   }
  },
  "vesti": [
+  {
+   "datum": "2026-12-21",
+   "izvor": "VJT Novi Sad",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšen Miloš Vučević i još osam osoba zbog sumnje na trgovinu uticajem, zloupotrebu položaja, pranje novca i poresku utaju",
+   "red": 98,
+   "sazetak": "Više javno tužilaštvo u Novom Sadu saopštilo je da je po nalogu Posebnog odeljenja za suzbijanje korupcije uhapšeno devet osumnjičenih, među njima M.V., tadašnji gradonačelnik Novog Sada, za kojeg se sumnja da je podstrekao gradskog odbornika S.M. da utiče na službenike JP „Zavod za izgradnju grada” da se parcele firme „Kapitel lajt tim” eksproprišu mimo procedure i po uvećanim cenama za saobraćajnicu koja nikada nije izgrađena (korist preko 38 miliona dinara). Prema tužilaštvu, imovina od preko 124 miliona dinara je uvećavana, a preko milijardu dinara preneto je na firmu „NS skver gradnja”; osumnjičenima je određeno zadržavanje do 48 sati.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/21-12-2026-saopstenje-za-javnost/",
+   "id": "v1058"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "Narodna skupština",
+   "kategorija": "institucije",
+   "naslov": "Stručnjaci: Čupić nastavlja da vrši funkciju predsednika Republike dok novoizabrani ne stupi na dužnost",
+   "red": 88,
+   "sazetak": "Na stručnom sastanku koji je sazvao predsednik Skupštine Aleksandar Čupić, sudije Ustavnog suda i profesori ustavnog prava stali su na stanovište da, radi kontinuiteta ustavnih organa, nadležnost predsednika Republike i posle 27. decembra vrši predsednik Narodne skupštine, do stupanja novog predsednika na dužnost.",
+   "url": "https://www.parlament.gov.rs/Predsednik_%C4%8Cupi%C4%87_odr%C5%BEao_konsultacije_sa_sudijama_Ustavnog_suda_i_profesorima_ustavnog_prava.54517.941.html",
+   "id": "v1060"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "RTS / N1",
+   "kategorija": "institucije",
+   "naslov": "Izbor mandatara nastavlja se po ranijem modelu, glasanje do 22. decembra u ponoć",
+   "red": 86,
+   "sazetak": "Posle vesti da je usvojen amandman o dodatnom potvrđivanju mandatara tropetinskom većinom, studenti su saopštili da je predlog podržan u načelu, ali da su oba načina sprovođenja odbijena, pa se izbor nastavlja po ranijoj proceduri. Uveče su četvoro kandidata iz užeg kruga (Šoškić, Gašić, Spasojević Brkić, Pavlović) predstavljeni na sastanku Studentskog pokreta i poslanika Studentske liste.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6111682/studenti-povukli-amandman-izbor-kandidata-za-mandatara-po-ranije-utvrdjenom-modelu.html",
+   "id": "v1061"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Slučaj Vučević: odbrana govori o političkom progonu, saslušanje u utorak",
+   "red": 70,
+   "sazetak": "N1 navodi da je uhapšeni M.V. bivši premijer, bivši gradonačelnik Novog Sada i potpredsednik SNS Miloš Vučević, a da je reč o parcelama u Kaću, na koje se ukazivalo još 2019. Advokat Dragan Palibrk rekao je da će Vučević biti saslušan u utorak i da nema osnova za pritvor; Ivica Dačić hapšenje je nazvao populističkim marketingom u kampanji.",
+   "url": "https://n1info.rs/vesti/milos-vucevic-hapsenje-trgovina-uticajem/",
+   "id": "v1059"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "Narodna skupština",
+   "kategorija": "korupcija",
+   "naslov": "Odbor za finansije razmatrao izveštaje NBS o Alta banci, poslanici pitali o odgovornosti",
+   "red": 66,
+   "sazetak": "Guvernerka Jorgovanka Tabaković predstavila je izveštaj Izvršnog odbora NBS, a predsednik Saveta guvernera Ivan Nikolić izveštaj Saveta o Alta banci. Poslanici su pitali o odgovornosti za dešavanja u banci, kontroli njenog rada, poslovanju povezanih lica i o tome da li je Savet razmatrao razrešenje guvernerke.",
+   "url": "https://www.parlament.gov.rs/%C4%8Cetvrta_sednica_Odbora_za_finansije,_republi%C4%8Dki_bud%C5%BEet_i_kontrolu_tro%C5%A1enja_javnih_sredstava.54511.941.html",
+   "id": "v1062"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Odbor za prostorno planiranje usvojio dva dokumenta o Ekspu, predlaže zajedničku sednicu odbora 29. decembra",
+   "red": 50,
+   "sazetak": "Odbor je usvojio listu pitanja za učesnike u realizaciji projekta EXPO 2027, radi dokumentacije koja nedostaje u izveštaju Vlade u tehničkom mandatu. Na predlog Sanje Fric pokušaće da se za 29. decembar organizuje zajednička sednica nadležnih odbora, na koju bi bili pozvani premijer i ministri u tehničkom mandatu i komesar izložbe.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6111618/odbor-za-prostorno-planiranje-usvojio-dva-dokumenta-o-ekspu-predlaze-zajednicku-sednicu-svih-nadleznih-odbora.html",
+   "id": "v1063"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "N1 / Nova",
+   "kategorija": "institucije",
+   "naslov": "Pravosnažna optužnica za ubistvo u restoranu „27” na Senjaku",
+   "red": 46,
+   "sazetak": "Apelacioni sud u Beogradu odbio je žalbe odbrane, pa je optužnica VJT u Beogradu protiv Saše Vukovića za teško ubistvo Aleksandra Nešovića i protiv petoro osoba za pomoć učiniocu postala pravosnažna. Istragom je bio obuhvaćen i bivši načelnik beogradske policije Veselin Milić, kojem se sudi u posebnom postupku.",
+   "url": "https://n1info.rs/vesti/optuznica-u-slucaju-senjak-pravosnazna/",
+   "id": "v1066"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Bubnjević: za sada bez izbora devetog člana Saveta REM-a",
+   "red": 45,
+   "sazetak": "Predsednik Odbora za kulturu i informisanje Slobodan Bubnjević rekao je da nisu ispunjeni zakonski uslovi za pokretanje izbora, jer devetog člana predlažu nacionalni saveti manjina, a Nacionalni savet bugarske manjine nije konstituisan. Ako se raspišu novi izbori za taj savet, postupak bi mogao da počne tek za dva i po do tri meseca.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6111634/slobodan-bubnjevic-rem-deveti-clan.html",
+   "id": "v1064"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "RTS",
+   "kategorija": "mediji",
+   "naslov": "Sindikati RTS-a pred Odborom za kulturu: Javni servis bez generalnog direktora i upravnog odbora",
+   "red": 44,
+   "sazetak": "Članovi Odbora sastali su se sa tri reprezentativna sindikata RTS-a i sa grupom „Naš protest”. Sindikati su ukazali da posle ostavke generalne direktorke RTS-om upravlja samo kolegijum direktora, da nije jasan finansijski plan od 1. januara i da zaposleni trpe pritisak.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6111696/odbor-rts-nas-protest-sindikati.html",
+   "id": "v1065"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvor": "Razglas",
+   "kategorija": "bezbednost",
+   "naslov": "U KBC Zemun preminula još jedna osoba povređena u eksploziji u Bariču",
+   "red": 40,
+   "sazetak": "Direktor KBC Zemun rekao je da je pacijentkinja povređena u eksploziji preminula prethodnog dana i da se u bolnici još leči 18 povređenih, od kojih petoro na intenzivnoj nezi. Inženjeri su istog dana počeli procenu štete na objektima u Bariču.",
+   "url": "https://razglas-news.com/2026/12/21/jos-jedna-zrtva-eksplozije-u-baricu-preminula-u-kbc-zemun/",
+   "id": "v1067"
+  },
   {
    "datum": "2026-12-20",
    "izvor": "RTS",
@@ -10670,14 +10770,32 @@
   },
   {
    "datum": "2026-12-21",
+   "iznos": "> 124 mil. RSD (> 1 mlrd. RSD preneto)",
    "izvori": [
-    "https://www.rts.rs/lat/vesti/politika/6110644/cupic-zakazao-konsultacije-sa-pravnicima-o-obavljanju-funkcije-predsednika-posle-27-decembra.html"
+    "https://novisad.vjt.rs/aktuelnosti/21-12-2026-saopstenje-za-javnost/",
+    "https://n1info.rs/vesti/milos-vucevic-hapsenje-trgovina-uticajem/",
+    "https://razglas-news.com/2026/12/21/vucevicev-advokat-saslusanje-u-utorak-nema-osnova-za-odredivanje-pritvora/"
    ],
-   "naslov": "Konsultacije o vršenju funkcije predsednika Republike posle 27. decembra",
-   "opis": "Predsednik Narodne skupštine i v.d. predsednika Republike Aleksandar Čupić zakazao je za 21. decembar konsultacije sa sudijama Ustavnog suda i profesorima ustavnog prava o primeni člana 120. stav 2. Ustava i člana 17. stav 1. Zakona o predsedniku Republike, po kojima predsednik Skupštine može da zamenjuje predsednika Republike najduže tri meseca. Rok, računajući od ostavke Aleksandra Vučića 27. septembra, ističe 27. decembra, na dan predsedničkih izbora, pa je sporan period do stupanja novoizabranog predsednika na dužnost.",
+   "naslov": "Uhapšen Miloš Vučević, bivši premijer i gradonačelnik Novog Sada, sa još osam osoba",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu 21. decembra uhapšeno je devet osumnjičenih (M.V., S.M., S.M., G.V., D.M., P.D., L.J.L., B.M. i R.R.) zbog trgovine uticajem, zloupotrebe službenog položaja, pranja novca i poreske utaje. Tužilaštvo sumnja da je M.V. kao tadašnji gradonačelnik podstrekao odbornika S.M. da utiče na službenike JP „Zavod za izgradnju grada” i gradskog pravobranioca da se parcele firme „Kapitel lajt tim” eksproprišu mimo procedure i po uvećanim cenama za saobraćajnicu koja nije izgrađena (korist preko 38 miliona dinara), a da je preko milijardu dinara potom preneto na „NS skver gradnju” za izgradnju stambeno-poslovnog kompleksa; jednoj osumnjičenoj stavlja se na teret i utaja 52,5 miliona dinara poreza. Prema N1, M.V. je Miloš Vučević, potpredsednik SNS, a parcele su u Kaću. Osumnjičenima je određeno zadržavanje do 48 sati; odbrana tvrdi da je reč o političkom progonu i da nema osnova za pritvor, a saslušanje je najavljeno za utorak. Hapšenje ne znači da je krivica utvrđena.",
+   "osobe": "Miloš Vučević · Slobodan Milić · „Kapitel lajt tim” · JP „Zavod za izgradnju grada” · VJT u Novom Sadu",
+   "red": 97,
+   "status": "zvanicno",
+   "tip": "hapsenje",
+   "id": "h147"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvori": [
+    "https://www.rts.rs/lat/vesti/politika/6110644/cupic-zakazao-konsultacije-sa-pravnicima-o-obavljanju-funkcije-predsednika-posle-27-decembra.html",
+    "https://www.parlament.gov.rs/Predsednik_%C4%8Cupi%C4%87_odr%C5%BEao_konsultacije_sa_sudijama_Ustavnog_suda_i_profesorima_ustavnog_prava.54517.941.html",
+    "https://n1info.rs/vesti/skupstina-srbije-cupic-nastavlja-da-vrsi-funkciju-vd-predsednika-republike-do-izbora-novog-sefa-drzave/"
+   ],
+   "naslov": "Stručnjaci: Čupić vrši funkciju predsednika Republike do stupanja novog predsednika na dužnost",
+   "opis": "Predsednik Narodne skupštine i v.d. predsednika Republike Aleksandar Čupić održao je 21. decembra stručni sastanak sa sudijama Ustavnog suda i profesorima ustavnog prava o primeni člana 120. stav 2. Ustava, po kojem predsednik Skupštine može da zamenjuje predsednika Republike najduže tri meseca; rok, računajući od ostavke Aleksandra Vučića 27. septembra, ističe 27. decembra, na dan predsedničkih izbora. Prema saopštenju Skupštine, okupljeni su stali na stanovište da, radi kontinuiteta funkcionisanja ustavnih organa i pravne sigurnosti, nadležnost predsednika Republike nastavlja da vrši predsednik Narodne skupštine do stupanja novoizabranog predsednika na dužnost.",
    "osobe": "Aleksandar Čupić · Ustavni sud · Narodna skupština",
    "red": 80,
-   "status": "najavljeno",
+   "status": "zvanicno",
    "tip": "korak",
    "id": "h145"
   },
@@ -10911,10 +11029,13 @@
     "https://www.rts.rs/lat/vesti/politika/6107831/studenti-lista-pokret-formiranje-vlada.html",
     "https://www.rtv.rs/sr_lat/politika/studentska-lista-i-studentski-pokret-do-22.-decembra-odlucuju-o-kandidatu-za-premijera_1767010.html",
     "https://www.rtv.rs/sr_lat/politika/cupic-nadam-se-da-cu-23.-decembra-ujutro-imati-ime-mandatara-na-svom-stolu_1767192.html",
-    "https://www.rtv.rs/sr_lat/politika/u-uzem-krugu-za-mandatara-cetiri-imena_1767717.html"
+    "https://www.rtv.rs/sr_lat/politika/u-uzem-krugu-za-mandatara-cetiri-imena_1767717.html",
+    "https://n1info.rs/vesti/nova-dimenzija-izbora-mandatara-donesen-amandman-koji-podrazumeva-dodatno-potvrdjivanje/",
+    "https://www.rts.rs/lat/vesti/politika/6111682/studenti-povukli-amandman-izbor-kandidata-za-mandatara-po-ranije-utvrdjenom-modelu.html",
+    "https://n1info.rs/vesti/sastanak-studentskog-pokreta-i-studentske-liste-predstavljaju-se-kandidati-koji-su-usli-u-uzi-krug-za-izbora-mandatara/"
    ],
    "naslov": "Izbor mandatara: usvojen novi model, studenti i kandidati sa Studentske liste glasaju do 22. decembra",
-   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste. 16. dec: RTS-u je potvrđeno da je Studentski pokret usvojio novi model izbora. Kandidate predlažu studenti i svako od 250 kandidata sa liste do 17. decembra u 23.59, a moguće je predložiti i osobu van liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan; glasanje treba da bude završeno do 22. decembra u ponoć. Iste večeri v.d. predsednika Republike Aleksandar Čupić rekao je da se nada da će 23. decembra ujutro imati ime mandatara; ovlašćenje da ga predloži ima do predsedničkih izbora 27. decembra, a posle toga postupak preuzima novoizabrani predsednik. 18. dec: prema učesnicima procesa koje citira FoNet (preneo RTV), posle prvog kruga predlaganja u uži krug ušli su Miloš Pavlović, Dejan Šoškić, Vesna Spasojević Brkić i Jugoslav Gašić; plenumi i kandidati sa liste rangiraće ih od nedelje do utorka u ponoć, kada bi trebalo da bude saopšteno ime mandatara. Zvanično saopštenje pokreta o užem krugu još nije objavljeno.",
+   "opis": "Od 12 kandidata koje su predložili fakulteti, u završno glasanje ušli su Milica Vasiljević Blagojević, Vesna Spasojević Brkić, Jugoslav Gašić i Sanja Fric (Danas, 4. dec). Prema nezvaničnim informacijama Danasa, Savet svih delegata izabrao je 8. decembra Jugoslava Gašića, profesora Medicinskog fakulteta u Kosovskoj Mitrovici. Zvanične potvrde nema. 9. dec: poslanik Studentske liste Ilija Srdanović rekao je Beti da će izbor kandidata biti objavljen na sajtu pokreta i da je realno da mandatar i vlada budu izabrani do Nove godine. Sastanak Studentskog pokreta i Studentske liste u hotelu „Metropol” iste večeri završen je posle više od četiri sata bez odluke o mandataru; Srdanović je objavljivanje imena nazvao „izletanjem” nekoga ko nije imao pravu informaciju i najavio da će javnost biti obaveštena „vrlo brzo”. 14. dec: poslanica Studentske liste Sanja Fric potvrdila je za Nova.rs da je prihvatila predlog studenata da bude kandidatkinja za mandatara, da je ekspoze spreman i da, po njenoj proceni, mandatar može biti poznat do kraja meseca; navela je da imena koja su kružila nisu zvanično potvrđena i da se odluka očekuje u narednih nekoliko dana. Istog dana poslanik Aleksandar Baucal rekao je da sa formiranjem vlade ne treba žuriti i da treba objediniti stavove studentskog pokreta i Studentske liste. 16. dec: RTS-u je potvrđeno da je Studentski pokret usvojio novi model izbora. Kandidate predlažu studenti i svako od 250 kandidata sa liste do 17. decembra u 23.59, a moguće je predložiti i osobu van liste. U završnom rangiranju glas plenuma vredi tri glasa, a glas kandidata sa liste jedan; glasanje treba da bude završeno do 22. decembra u ponoć. Iste večeri v.d. predsednika Republike Aleksandar Čupić rekao je da se nada da će 23. decembra ujutro imati ime mandatara; ovlašćenje da ga predloži ima do predsedničkih izbora 27. decembra, a posle toga postupak preuzima novoizabrani predsednik. 18. dec: prema učesnicima procesa koje citira FoNet (preneo RTV), posle prvog kruga predlaganja u uži krug ušli su Miloš Pavlović, Dejan Šoškić, Vesna Spasojević Brkić i Jugoslav Gašić; plenumi i kandidati sa liste rangiraće ih od nedelje do utorka u ponoć, kada bi trebalo da bude saopšteno ime mandatara. Zvanično saopštenje pokreta o užem krugu još nije objavljeno. 21. dec: N1 je objavio da je usvojen amandman po kojem bi izabranog mandatara morale da potvrde tri petine kandidata sa liste i tri petine plenuma u roku od 72 sata, a poslanik SL je upozorio da bi to moglo da odloži odluku za posle Nove godine. Studenti su potom saopštili da je predlog podržan u načelu, ali da su oba načina njegovog sprovođenja odbijena, pa se izbor nastavlja po ranijoj proceduri, sa rokom 22. decembra u ponoć. Uveče su četvoro kandidata iz užeg kruga predstavljeni na sastanku Studentskog pokreta i poslanika Studentske liste (glasanje po instant-runoff modelu).",
    "osobe": "Miloš Pavlović · Dejan Šoškić · Vesna Spasojević Brkić · Jugoslav Gašić · Sanja Fric · Milica Vasiljević Blagojević · Studentska lista · Studentski pokret",
    "red": 85,
    "status": "navod",
@@ -13081,9 +13202,9 @@
    "id": "o16"
   },
   {
-   "azurirano": "2026-12-07",
+   "azurirano": "2026-12-21",
    "datum": "2026-11-06",
-   "napomena": "6–7. dec: predsednik skupštinskog Odbora za kulturu i informisanje Slobodan Bubnjević (Studentska lista) najavio je ponovno pokretanje postupka predlaganja devetog člana Saveta REM; tačka je na dnevnom redu sednice Odbora 7. decembra. Član još nije izabran.",
+   "napomena": "21. dec: Bubnjević je rekao da nisu ispunjeni zakonski uslovi za izbor devetog člana, jer Nacionalni savet bugarske manjine nije konstituisan; ako se raspišu novi izbori za taj savet, postupak može početi tek za dva i po do tri meseca. Član još nije izabran.",
    "naslov": "Izbor devetog člana Saveta REM-a",
    "opis": "Marko Đenadić naveo je izbor devetog člana REM-a kao jedan od prioriteta nove skupštinske većine.",
    "status": "u_toku",
@@ -13632,6 +13753,98 @@
   }
  ],
  "sednice": [
+  {
+   "datum": "2026-12-21",
+   "izvori": [
+    "https://www.parlament.gov.rs/Peta_sednica_Odbora_za_administrativno-bud%C5%BEetska_i_mandatno-imunitetska_pitanja.54499.941.html"
+   ],
+   "naslov": "Peta sednica",
+   "odluke": [
+    {
+     "ishod": "povuceno",
+     "napomena": "Komisiji za etiku istekao je mandat.",
+     "naslov": "Izjašnjavanje o prijavama protiv Jova Bakića i Sare Valentik odloženo do formiranja nove Komisije za etiku"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Predlog Skupštini da konstatuje prestanak mandata poslaniku Zoranu Đajiću zbog ostavke"
+    }
+   ],
+   "opis": "Odbor je razmatrao prijave o povredi Kodeksa ponašanja protiv poslanika Jova Bakića i Sare Valentik i ostavku poslanika Zorana Đajića.",
+   "organ": "skupstina",
+   "status": "odrzana",
+   "telo": "Odbor za administrativno-budžetska i mandatno-imunitetska pitanja",
+   "id": "s33"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvori": [
+    "https://www.parlament.gov.rs/Tre%C4%87a_sednica_Odbora_za_prostorno_planiranje,_saobra%C4%87aj,_infrastrukturu_i_telekomunikacije_.54503.941.html",
+    "https://www.rts.rs/lat/vesti/politika/6111618/odbor-za-prostorno-planiranje-usvojio-dva-dokumenta-o-ekspu-predlaze-zajednicku-sednicu-svih-nadleznih-odbora.html"
+   ],
+   "naslov": "Treća sednica",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Obrazovana Radna grupa za razmatranje predstavki i predloga građana (Ivan Milosavljević, Aleksandar Arsić, Igor Mikitišin)"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Usvojena dva dokumenta o projektu EXPO 2027, dostavljaju se ostalim odborima"
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Predlog Sanje Fric; pozivaju se premijer i ministri u tehničkom mandatu i komesar izložbe.",
+     "naslov": "Predlog zajedničke sednice nadležnih odbora o Ekspu za 29. decembar"
+    }
+   ],
+   "opis": "Odbor je obrazovao radnu grupu za predstavke građana i razmatrao listu pitanja o projektu EXPO 2027 radi dokumentacije koja nedostaje u izveštaju Vlade u tehničkom mandatu.",
+   "organ": "skupstina",
+   "status": "odrzana",
+   "telo": "Odbor za prostorno planiranje, saobraćaj, infrastrukturu i telekomunikacije",
+   "id": "s34"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvori": [
+    "https://www.parlament.gov.rs/Tre%C4%87a_sednica_Odbora_za_poljoprivredu,_%C5%A1umarstvo_i_vodoprivredu_.54508.941.html"
+   ],
+   "naslov": "Treća sednica",
+   "odluke": [
+    {
+     "ishod": "u_raspravi",
+     "naslov": "Informacija o izvršenju budžeta za podsticaje u poljoprivredi i predlozi zaključaka o merama do kraja godine"
+    }
+   ],
+   "opis": "Odbor je uz predstavnice Ministarstva poljoprivrede razmatrao izvršenje budžeta za podsticaje u 2026. i rad poljoprivredne inspekcije; ukazano je da su sredstva potrošena, a da bi oko 6 milijardi dinara neutrošenih u vodoprivredi moglo da se preusmeri.",
+   "organ": "skupstina",
+   "status": "odrzana",
+   "telo": "Odbor za poljoprivredu, šumarstvo i vodoprivredu",
+   "id": "s35"
+  },
+  {
+   "datum": "2026-12-21",
+   "izvori": [
+    "https://www.parlament.gov.rs/%C4%8Cetvrta_sednica_Odbora_za_finansije,_republi%C4%8Dki_bud%C5%BEet_i_kontrolu_tro%C5%A1enja_javnih_sredstava.54511.941.html"
+   ],
+   "naslov": "Četvrta sednica",
+   "odluke": [
+    {
+     "ishod": "u_raspravi",
+     "napomena": "Poslanici su pitali o odgovornosti, kontroli banke i poslovanju povezanih lica.",
+     "naslov": "Razmatranje izveštaja Izvršnog odbora NBS o Alta banci"
+    },
+    {
+     "ishod": "u_raspravi",
+     "naslov": "Razmatranje izveštaja Saveta guvernera NBS o Alta banci"
+    }
+   ],
+   "opis": "Odbor je razmatrao izveštaje Izvršnog odbora NBS i Saveta guvernera o Alta banci, uz guvernerku Jorgovanku Tabaković i predsednika Saveta Ivana Nikolića.",
+   "organ": "skupstina",
+   "status": "odrzana",
+   "telo": "Odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava",
+   "id": "s36"
+  },
   {
    "datum": "2026-12-18",
    "izvori": [
