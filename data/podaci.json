@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-23T06:47+00:00",
+ "generisano": "2026-12-23T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-23",
   "izbori": "2026-10-25",
@@ -58,7 +58,7 @@
    }
   ],
   "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
-  "vlada": "Nije formirana, kandidat za mandatara Dejan Šoškić; izabran je na glasanju plenuma i kandidata Studentske liste završenom 22. dec 2026, a Skupštini ga treba predložiti v.d. predsednika Republike. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
+  "vlada": "Nije formirana, kandidat za mandatara Dejan Šoškić; izabran je na glasanju plenuma i kandidata Studentske liste završenom 22. dec 2026, a v.d. predsednika Republike Aleksandar Čupić počeo je 23. dec konsultacije sa izbornim listama, posle kojih kandidata predlaže Skupštini. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
   {
@@ -73,6 +73,36 @@
   },
   {
    "datum": "2026-12-23",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Počele konsultacije kod Čupića o kandidatu za predsednika Vlade",
+   "red": 96,
+   "sazetak": "Prvi su, nešto pre 16 časova, stigli Jovo Bakić i Aleksandra Štimac iz Studentske liste, čiji je kandidat Dejan Šoškić. Čupić potom razgovara sa predstavnicima ostalih izbornih lista, pa Skupštini predlaže kandidata koji može da obezbedi izbor vlade. Ishod konsultacija u trenutku objavljivanja ove vesti nije bio poznat.",
+   "url": "https://www.rtv.rs/sr_lat/politika/predstavnici-studentske-liste-stigli-na-konsultacije-kod-cupica_1768705.html",
+   "id": "v1124"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Pritvor do 30 dana za svih devetoro osumnjičenih u slučaju Vučević",
+   "red": 94,
+   "sazetak": "Viši sud u Novom Sadu saopštio je da je pritvor određen svima zbog mogućeg uticaja na svedoke, a za četvoro (S.M, S.M, B.M. i R.R.) i zbog mogućeg ponavljanja dela. Dan ranije tužilaštvo je navelo da je pritvor određen za šestoro. Na rešenja je dozvoljena žalba.",
+   "url": "https://n1info.rs/vesti/visi-sud-u-novom-sadu-vucevicu-i-osmorici-osumnjicenih-odredio-pritvor-do-30-dana/",
+   "id": "v1125"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1 / Beta",
+   "kategorija": "korupcija",
+   "naslov": "Optužni predlog protiv gradonačelnika Niša Dragoslava Pavlovića zbog privrednog prestupa",
+   "red": 72,
+   "sazetak": "Osnovno javno tužilaštvo u Nišu tereti Pavlovića i Grad Niš da su krajem 2025. kod Donjeg Međurova gradili vodovodnu mrežu bez rešenja „Puteva Srbije” o ispunjenosti uslova. Traži kaznu od 100.000 dinara za Pavlovića i 500.000 za Grad; prijavu je podnelo Ministarstvo građevinarstva posle inspekcijskog nadzora.",
+   "url": "https://n1info.rs/vesti/tuzilastvo-podnelo-optuzni-predlog-protiv-gradonacelnika-nisa/",
+   "id": "v1126"
+  },
+  {
+   "datum": "2026-12-23",
    "izvor": "Vreme",
    "kategorija": "bezbednost",
    "naslov": "Barič: pregledano 950 objekata, oko četvrtine neupotrebljivo",
@@ -80,6 +110,156 @@
    "sazetak": "Za dva dana stručni timovi pregledali su objekte u Bariču, Mislođinu, Maloj Moštanici i na Umki. Deo evakuisanih smešten je u odmaralište u Aranđelovcu, a rezultati dodatnih ispitivanja vode, vazduha i zemljišta očekuju se za nekoliko dana. Crveni krst je prikupio 1,92 milijarde dinara.",
    "url": "https://vreme.com/drustvo/baric-procena-stete-950-objekata/",
    "id": "v1109"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1 / Nova",
+   "kategorija": "hapsenje",
+   "naslov": "Bivšem ministru Radetu Basti ukinut pritvor uz jemstvo",
+   "red": 68,
+   "sazetak": "Viši sud u Beogradu potvrdio je da je pritvor ukinut rešenjem od 18. decembra, pošto je položeno jemstvo. Basti je zabranjeno da napušta Srbiju i mora jednom mesečno da se javlja policiji. Osumnjičen je za zloupotrebu položaja zbog donacija „Beogradskih elektrana”.",
+   "url": "https://n1info.rs/vesti/bivsem-ministru-radetu-basti-ukinut-pritvor/",
+   "id": "v1127"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Vreme / Insajder",
+   "kategorija": "institucije",
+   "naslov": "Goran Vasić, optužen u slučaju Generalštab, podneo ostavku u Zavodu za zaštitu spomenika",
+   "red": 66,
+   "sazetak": "Ostavku na mesto v.d. direktora Republičkog zavoda za zaštitu spomenika kulture potvrdila je konzervatorka Zavoda Estela Radonjić Živkov. Vasić je uhapšen u maju 2025, a na posao se vratio u avgustu iste godine; optužen je u vezi sa ukidanjem zaštite Generalštaba.",
+   "url": "https://vreme.com/vesti/goran-vasic-optuzen-generalstab-ostavka-zavodu-za-zastitu-spomenika/",
+   "id": "v1128"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Evropska komisija traži da Srbija prestane da izdaje pasoše ruskim državljanima po članu 19",
+   "red": 62,
+   "sazetak": "U devetom izveštaju o mehanizmu za suspenziju viza navodi se da je od 2021. po tom članu Zakona o državljanstvu pasoš dobilo najmanje 383 ruskih državljana. Komisija traži potpuni prekid prakse, obustavu preostalih zahteva i reviziju već izdatih dokumenata.",
+   "url": "https://n1info.rs/vesti/izvestaj-ek-o-vizama-brisel-trazi-prekid-prakse-izdavanja-srpskih-pasosa-ruskim-drzavljanima/",
+   "id": "v1129"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Nova.rs / CRTA",
+   "kategorija": "izbori",
+   "naslov": "CRTA: u predsedničkoj kampanji 30 puta manje zloupotreba nego pred parlamentarne izbore",
+   "red": 60,
+   "sazetak": "Preliminarni izveštaj obuhvata period od 26. novembra do 20. decembra i beleži zanemarljiv broj pritisaka na birače. Šef posmatračke misije Raša Nedeljkov kaže da se institucionalni okvir nije promenio i da nema garancija da su promene trajne.",
+   "url": "https://nova.rs/vesti/politika/crta-predstavila-izvestaj-o-kampanji-za-predsednicke-izbore-drasticno-drugacija-od-prethodnih-zabelezen-30-puta-manji-broj-zloupotreba/",
+   "id": "v1130"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Razglas / RERI",
+   "kategorija": "institucije",
+   "naslov": "RERI: Serbia Ziđin koper pravosnažno osuđen za zagađenje životne sredine",
+   "red": 57,
+   "sazetak": "Prema RERI, Viši sud u Zaječaru potvrdio je presudu Osnovnog suda u Boru za zagađenje s kraja 2019. i iz 2020: kompanija je kažnjena sa milion dinara, a odgovorno lice B.T. uslovno sa deset meseci zatvora. Organizacija navodi da je to prva takva pravosnažna krivična presuda kompaniji u Srbiji, ali kazne smatra nesrazmerno niskim.",
+   "url": "https://razglas-news.com/2026/12/23/reri-prva-pravosnazna-presuda-protiv-serbia-zidin-koper-za-zagadenje-zivotne-sredine/",
+   "id": "v1131"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Insajder / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Vučić: Vesna Vidović vodi Beograd dok Šapić ne može da obavlja funkciju",
+   "red": 56,
+   "sazetak": "Predsednik SNS rekao je da će zamenica gradonačelnika rukovoditi svim poslovima u gradu i da se ne zna da li će Šapiću biti određen pritvor. Postupke protiv Šapića i Vučevića nazvao je progonom.",
+   "url": "https://insajder.net/vesti/vucic-zamenica-gradonacelnika-vesna-vidovic-obavljace-sve-poslove-u-gradu-beogradu",
+   "id": "v1132"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Razglas / FoNet",
+   "kategorija": "mediji",
+   "naslov": "Šest prijava za direktora REM-a, jedan kandidat odustao; Savet odlučuje 24. decembra",
+   "red": 54,
+   "sazetak": "Prema FoNetu, prijavili su se Brankica Janković, Mario Brudar, Milan Todorović, Milica Filipović Rakić, Svetlana Trajković i Rastko Stefanović, koji se povukao. Studentski pokret demantovao je da podržava bilo kog kandidata i pozvao REM da objavi sva imena. REM je bez direktora dva meseca.",
+   "url": "https://razglas-news.com/2026/12/23/fonet-sest-prijava-za-direktora-rem-jedan-odustao-od-trke/",
+   "id": "v1133"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Danas",
+   "kategorija": "institucije",
+   "naslov": "SNS bez većine u Kuli, podneta krivična prijava protiv predsednika Skupštine opštine",
+   "red": 53,
+   "sazetak": "Posle ostavki dva odbornika sednica ponovo nije održana zbog nedostatka kvoruma, a SVM je saopštio da njegovi odbornici ubuduće nastupaju samostalno. Glas mladih opštine Kula prijavio je Velibora Milojičića, tvrdeći da je sam konstatovao ostavku odbornika da bi zaobišao izbornu komisiju; reč je o navodima podnosioca. Nastavak sednice zakazan je za 26. decembar.",
+   "url": "https://www.danas.rs/vesti/politika/sns-vlast-kula-ostavke-sednica/",
+   "id": "v1134"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1 / Beta",
+   "kategorija": "institucije",
+   "naslov": "SNS ostao bez većine u Ivanjici posle ostavki još dvoje odbornika",
+   "red": 51,
+   "sazetak": "Prema opozicionom odborniku Ivanu Jovićeviću, vladajuća koalicija ima 17 od 37 odbornika, a za većinu je potrebno 19. Opština nije usvojila budžet za 2027. u roku, a opozicija očekuje privremeni organ i vanredne lokalne izbore.",
+   "url": "https://n1info.rs/vesti/dva-odbornika-sns-podnela-ostavke-lokalna-vlast-ostala-bez-vecine-u-ivanjici/",
+   "id": "v1135"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Insajder / Tanjug",
+   "kategorija": "korupcija",
+   "naslov": "NBS o Alta banci: podnete krivične prijave, dostavljeni i tonski zapisi sastanaka",
+   "red": 50,
+   "sazetak": "Kabinet guvernerke saopštio je da je NBS odmah posle odluke o oduzimanju dozvole podnela prijave i predala svu dokumentaciju. Navodi i da su viceguverneri bili dužni da prate rizike u svojim oblastima i prijave nepravilnosti, a da odgovornost utvrđuju nadležni organi.",
+   "url": "https://insajder.net/vesti/nbs-o-slucaju-alta-banke-cinjenice-su-jedino-merilo-odgovornosti",
+   "id": "v1136"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1 / RTS",
+   "kategorija": "bezbednost",
+   "naslov": "Pirotehničko sredstvo bačeno pored ograde vojnog skladišta kod Valjeva",
+   "red": 44,
+   "sazetak": "Ministarstvo odbrane saopštilo je da je nepoznato lice u utorak u 18.15 bacilo neidentifikovano pirotehničko sredstvo pored ograde jednog od skladišta Vojske Srbije. Istog dana objavljeno je i da je Ministarstvo rudarstva i energetike naložilo pojačan nadzor nad energetskim objektima.",
+   "url": "https://n1info.rs/vesti/ministarstvo-odbrane-baceno-pirotehnicko-sredstvo-pored-ograde-skladista-vojske-srbije-kod-valjeva/",
+   "id": "v1137"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Insajder / RTS",
+   "kategorija": "bezbednost",
+   "naslov": "Evrodžast: ne učestvujemo u istrazi u Bariču, možemo da pomognemo u saradnji sa drugim zemljama",
+   "red": 42,
+   "sazetak": "Portparolka Jakobin Brojkink rekla je da agencija ne vodi istrage i ne ispituje dokaze, već koordinira pravosudnu saradnju. Srpskom tužilaštvu može da pomogne u pripremi zahteva za međunarodnu pravnu pomoć.",
+   "url": "https://insajder.net/vesti/portparolka-evrodzasta-mi-nismo-deo-istrage-iskljucivo-koordiniramo-saradnju-izmedu-zemalja",
+   "id": "v1138"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Insajder / FoNet",
+   "kategorija": "izbori",
+   "naslov": "Odbor za prava deteta: 637 slučajeva političke zloupotrebe dece na mrežama u kampanji",
+   "red": 41,
+   "sazetak": "Organizacija Prijatelji dece Srbije navodi da je tokom 47 dana kampanje za parlamentarne izbore prednjačila lista SNS. Poslanik Mario Reljanović založio se da se zakonom isključi mogućnost da roditelji daju saglasnost za učešće dece u političkoj promociji.",
+   "url": "https://insajder.net/vesti/prijatelji-dece-srbije-kampanja-za-parlamentarne-izbore-obilovala-politickom-zloupotrebom-dece-prednjacio-sns",
+   "id": "v1139"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Imovinska karta Dejana Šoškića",
+   "red": 39,
+   "sazetak": "Kandidat za mandatara prijavio je mesečna primanja od 332.300 dinara (280.000 na Ekonomskom fakultetu i 52.300 kao poslanik), nasleđenu vikendicu od 75 m² i nezavršenu od 180 m², tri automobila, motocikl, čamac i depozit u banci. Podaci su na sajtu Agencije za sprečavanje korupcije objavljeni 16. decembra.",
+   "url": "https://n1info.rs/biznis/imovinska-karta-dejana-soskica-sta-sve-poseduje-buduci-premijer/",
+   "id": "v1140"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Apoteka Beograd zaustavlja postupak koncesije i čeka stav nove Vlade",
+   "red": 34,
+   "sazetak": "Menadžment je saopštio da se aktivnosti oko koncesije ne nastavljaju pošto je u budžetu Beograda za tu ustanovu opredeljeno 100 miliona dinara. Odluke o budućnosti ustanove čekaju formiranje nove Vlade i njen stav o državnom apotekarstvu.",
+   "url": "https://nova.rs/vesti/biznis/menadzment-apoteka-beograd-zaustavlja-se-postupak-koncesije-nakon-sto-je-grad-opredelio-100-miliona-dinara/",
+   "id": "v1141"
   },
   {
    "datum": "2026-12-22",
@@ -11361,6 +11541,34 @@
    "id": "h126"
   },
   {
+   "datum": "2026-12-23",
+   "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/predstavnici-studentske-liste-stigli-na-konsultacije-kod-cupica_1768705.html",
+    "https://insajder.net/vesti/pocele-konsultacije-u-predsednistvu-srbije-ispred-studentske-liste-dosli-jovo-bakic-i-aleksandra-stimac"
+   ],
+   "naslov": "Konsultacije o kandidatu za predsednika Vlade kod Aleksandra Čupića",
+   "opis": "Predsednik Narodne skupštine i v.d. predsednika Republike Aleksandar Čupić počeo je u 16 časova konsultacije sa predstavnicima izbornih lista o predlogu kandidata za predsednika Vlade. Prvi su došli Jovo Bakić i Aleksandra Štimac iz Studentske liste, čiji je kandidat Dejan Šoškić, a zatim su predviđeni razgovori sa ostalim listama. Po Ustavu, predsednik Republike posle toga predlaže kandidata Skupštini, a za izbor vlade potrebno je 126 glasova. Ishod konsultacija u trenutku unosa nije bio poznat.",
+   "osobe": "Aleksandar Čupić · Jovo Bakić · Aleksandra Štimac · Dejan Šoškić · Studentska lista",
+   "red": 88,
+   "status": "zvanicno",
+   "tip": "korak",
+   "id": "h153"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvori": [
+    "https://n1info.rs/vesti/tuzilastvo-podnelo-optuzni-predlog-protiv-gradonacelnika-nisa/",
+    "https://insajder.net/vesti/tuzilastvo-podiglo-optuzni-predlog-protiv-gradonacelnika-nisa-dragoslava-pavlovica-zbog-sumnje-na-privredni-prestup"
+   ],
+   "naslov": "Optužni predlog protiv gradonačelnika Niša Dragoslava Pavlovića zbog radova na vodovodu",
+   "opis": "Osnovno javno tužilaštvo u Nišu podnelo je Privrednom sudu optužni predlog protiv Pavlovića i Grada Niša zbog privrednog prestupa. Terete se da su u novembru i decembru 2025. kod Donjeg Međurova kao investitori gradili vodovodnu mrežu bez rešenja o ispunjenosti uslova koje izdaju „Putevi Srbije”. Prijavu je podnelo Ministarstvo građevinarstva, saobraćaja i infrastrukture posle vanrednog inspekcijskog nadzora. Tužilaštvo traži novčanu kaznu od 100.000 dinara za Pavlovića i 500.000 dinara za Grad. Odgovornost nije utvrđena; odlučuje sud.",
+   "osobe": "Dragoslav Pavlović · Grad Niš · OJT u Nišu · Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+   "red": 62,
+   "status": "zvanicno",
+   "tip": "prijava",
+   "id": "h152"
+  },
+  {
    "datum": "2026-12-22",
    "iznos": "820.000 € (cena nepokretnosti u Trstu)",
    "izvori": [
@@ -11417,10 +11625,11 @@
     "https://razglas-news.com/2026/12/21/vucevicev-advokat-saslusanje-u-utorak-nema-osnova-za-odredivanje-pritvora/",
     "https://www.tanjug.rs/srbija/hronika/308603/tuzilastvo-predlozilo-odredivanje-pritvora-milosu-vucevicu/vest",
     "https://razglas-news.com/2026/12/22/advokat-saslusan-milos-vucevic-ovo-je-politicki-proces-video/",
-    "https://nova.rs/vesti/biznis/sa-milosem-vucevicem-uhapsen-i-predsednik-no-kontrole-letenja/"
+    "https://nova.rs/vesti/biznis/sa-milosem-vucevicem-uhapsen-i-predsednik-no-kontrole-letenja/",
+    "https://n1info.rs/vesti/visi-sud-u-novom-sadu-vucevicu-i-osmorici-osumnjicenih-odredio-pritvor-do-30-dana/"
    ],
-   "naslov": "Pritvor Milošu Vučeviću, bivšem premijeru i gradonačelniku Novog Sada, uhapšenom sa još osam osoba",
-   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu 21. decembra uhapšeno je devet osumnjičenih (M.V., S.M., S.M., G.V., D.M., P.D., L.J.L., B.M. i R.R.) zbog trgovine uticajem, zloupotrebe službenog položaja, pranja novca i poreske utaje. Tužilaštvo sumnja da je M.V. kao tadašnji gradonačelnik podstrekao odbornika S.M. da utiče na službenike JP „Zavod za izgradnju grada” i gradskog pravobranioca da se parcele firme „Kapitel lajt tim” eksproprišu mimo procedure i po uvećanim cenama za saobraćajnicu koja nije izgrađena (korist preko 38 miliona dinara), a da je preko milijardu dinara potom preneto na „NS skver gradnju” za izgradnju stambeno-poslovnog kompleksa; jednoj osumnjičenoj stavlja se na teret i utaja 52,5 miliona dinara poreza. Prema N1, M.V. je Miloš Vučević, potpredsednik SNS, a parcele su u Kaću. Osumnjičenima je određeno zadržavanje do 48 sati; odbrana tvrdi da je reč o političkom progonu i da nema osnova za pritvor, a saslušanje je najavljeno za utorak. Hapšenje ne znači da je krivica utvrđena. 22. dec: Vučević je saslušan; prema braniocu Draganu Palibrku, izneo je odbranu, ali nije odgovarao na pitanja tužioca. Tužilaštvo je predložilo pritvor do 30 dana zbog mogućeg uticaja na svedoke, ponavljanja dela i uznemirenja javnosti. Istog dana Viši sud u Novom Sadu odredio je Vučeviću pritvor do 30 dana, samo zbog mogućeg uticaja na svedoke. Prema VJT, doneta je naredba o sprovođenju istrage protiv svih devet osumnjičenih, a pritvor je zasad određen za šestoro (G.V., P.D., L.J.L., R.R., S.M. i M.V.). I tužilaštvo i odbrana najavili su žalbe. Prema Nova.rs, među uhapšenima je i Dejan Mandić, predsednik Nadzornog odbora Kontrole letenja (SMATSA).",
+   "naslov": "Pritvor Milošu Vučeviću, bivšem premijeru i gradonačelniku Novog Sada, i još osam osoba",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu 21. decembra uhapšeno je devet osumnjičenih (M.V., S.M., S.M., G.V., D.M., P.D., L.J.L., B.M. i R.R.) zbog trgovine uticajem, zloupotrebe službenog položaja, pranja novca i poreske utaje. Tužilaštvo sumnja da je M.V. kao tadašnji gradonačelnik podstrekao odbornika S.M. da utiče na službenike JP „Zavod za izgradnju grada” i gradskog pravobranioca da se parcele firme „Kapitel lajt tim” eksproprišu mimo procedure i po uvećanim cenama za saobraćajnicu koja nije izgrađena (korist preko 38 miliona dinara), a da je preko milijardu dinara potom preneto na „NS skver gradnju” za izgradnju stambeno-poslovnog kompleksa; jednoj osumnjičenoj stavlja se na teret i utaja 52,5 miliona dinara poreza. Prema N1, M.V. je Miloš Vučević, potpredsednik SNS, a parcele su u Kaću. Osumnjičenima je određeno zadržavanje do 48 sati; odbrana tvrdi da je reč o političkom progonu i da nema osnova za pritvor, a saslušanje je najavljeno za utorak. Hapšenje ne znači da je krivica utvrđena. 22. dec: Vučević je saslušan; prema braniocu Draganu Palibrku, izneo je odbranu, ali nije odgovarao na pitanja tužioca. Tužilaštvo je predložilo pritvor do 30 dana zbog mogućeg uticaja na svedoke, ponavljanja dela i uznemirenja javnosti. Istog dana Viši sud u Novom Sadu odredio je Vučeviću pritvor do 30 dana, samo zbog mogućeg uticaja na svedoke. Prema VJT, doneta je naredba o sprovođenju istrage protiv svih devet osumnjičenih, a pritvor je tada bio određen za šestoro (G.V., P.D., L.J.L., R.R., S.M. i M.V.). I tužilaštvo i odbrana najavili su žalbe. Prema Nova.rs, među uhapšenima je i Dejan Mandić, predsednik Nadzornog odbora Kontrole letenja (SMATSA). 23. dec: Viši sud u Novom Sadu saopštio je da je pritvor do 30 dana određen za svih devetoro zbog mogućeg uticaja na svedoke, a za S.M, S.M, B.M. i R.R. i zbog mogućeg ponavljanja dela; dozvoljena je žalba.",
    "osobe": "Miloš Vučević · Slobodan Milić · „Kapitel lajt tim” · JP „Zavod za izgradnju grada” · VJT u Novom Sadu",
    "red": 97,
    "status": "zvanicno",
@@ -12056,10 +12265,11 @@
     "https://studenti.org.rs/vesti/generalstab_6/",
     "https://n1info.rs/vesti/ft-o-generalstabu-vucic-vrsio-pritisak-na-zvanicnike-da-uklone-prepreke-za-izgradnju-tramp-hotela/",
     "https://n1info.rs/vesti/selakovic-na-rocistu-za-generastab-na-teret-mi-se-stavljaju-reci-koje-nikada-nisam-izgovorio/",
-    "https://www.krik.rs/sudjenje-za-generalstab-odlozeno-zbog-hapsenja-milosa-vucevica/"
+    "https://www.krik.rs/sudjenje-za-generalstab-odlozeno-zbog-hapsenja-milosa-vucevica/",
+    "https://vreme.com/vesti/goran-vasic-optuzen-generalstab-ostavka-zavodu-za-zastitu-spomenika/"
    ],
    "naslov": "Nastavak suđenja u slučaju Generalštab",
-   "opis": "Ročište zakazano za 4. novembar odloženo je jer se nije pojavio okrivljeni Goran Vasić, čiji je advokat dostavio potvrdu o hospitalizaciji. TOK je 4. novembra za N1 potvrdio da su skidanju zaštite prethodili sastanci i da je saslušano nekoliko svedoka, ne imenujući Vučića. Financial Times je 22. novembra objavio navode (nepotvrđene sudski) da su Vučić i Siniša Mali vršili pritisak na službe zaštite nasleđa da ukinu zaštitu lokacije. Šesto ročište održano je 23. novembra u Specijalnom sudu: izvođeni su materijalni dokazi, TOK je dostavio potvrdu da je v.d. pomoćnice ministra Danijela Vanušić bila na poslu u vreme spornih odluka, a optuženi Nikola Selaković rekao je da mu se stavljaju na teret reči koje nije izgovorio. 21. dec: ročište je odloženo na molbu advokata Dragana Palibrka, koji je zbog hapšenja Miloša Vučevića, svog drugog klijenta, morao u Novi Sad.",
+   "opis": "Ročište zakazano za 4. novembar odloženo je jer se nije pojavio okrivljeni Goran Vasić, čiji je advokat dostavio potvrdu o hospitalizaciji. TOK je 4. novembra za N1 potvrdio da su skidanju zaštite prethodili sastanci i da je saslušano nekoliko svedoka, ne imenujući Vučića. Financial Times je 22. novembra objavio navode (nepotvrđene sudski) da su Vučić i Siniša Mali vršili pritisak na službe zaštite nasleđa da ukinu zaštitu lokacije. Šesto ročište održano je 23. novembra u Specijalnom sudu: izvođeni su materijalni dokazi, TOK je dostavio potvrdu da je v.d. pomoćnice ministra Danijela Vanušić bila na poslu u vreme spornih odluka, a optuženi Nikola Selaković rekao je da mu se stavljaju na teret reči koje nije izgovorio. 21. dec: ročište je odloženo na molbu advokata Dragana Palibrka, koji je zbog hapšenja Miloša Vučevića, svog drugog klijenta, morao u Novi Sad. 23. dec: Goran Vasić podneo je ostavku na mesto v.d. direktora Republičkog zavoda za zaštitu spomenika kulture.",
    "osobe": "Nikola Selaković · Goran Vasić · Aleksandra Ivanović · Slavica Jelača · TOK",
    "red": 50,
    "status": "zvanicno",
@@ -12431,10 +12641,11 @@
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1493/",
     "https://n1info.rs/vesti/mup-uhapseno-osam-osoba-medju-njima-i-bivsi-direktor-jkp-beogradske-elektrane-zbog-zloupotrebe-sluzbenog-polozaja/",
     "https://n1info.rs/vesti/uhapsen-bivsi-ministar-rade-basta/",
-    "https://razglas-news.com/2026/11/11/vjt-sumnja-se-da-je-basta-neosnovano-dodelio-donacije-vredne-skoro-15-miliona-dinara/"
+    "https://razglas-news.com/2026/11/11/vjt-sumnja-se-da-je-basta-neosnovano-dodelio-donacije-vredne-skoro-15-miliona-dinara/",
+    "https://n1info.rs/vesti/bivsem-ministru-radetu-basti-ukinut-pritvor/"
    ],
    "naslov": "Uhapšen bivši ministar privrede Rade Basta zbog donacija „Beogradskih elektrana”",
-   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Beogradu Služba za borbu protiv korupcije uhapsila je R.B. (prema medijima Rade Basta), direktora JKP „Beogradske elektrane” od novembra 2020. do juna 2022, zbog sumnje na zloupotrebu službenog položaja: deset odluka o donacijama ukupno 14,1 miliona dinara. Uhapšeni su i izvršni direktor za finansije D.I. (pomaganje) i šestoro zastupnika klubova i udruženja osumnjičenih za pranje novca – oko 90% od 6 miliona dinara donacija navodno je podignuto u gotovini. Svima je određeno zadržavanje do 48 sati.",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Beogradu Služba za borbu protiv korupcije uhapsila je R.B. (prema medijima Rade Basta), direktora JKP „Beogradske elektrane” od novembra 2020. do juna 2022, zbog sumnje na zloupotrebu službenog položaja: deset odluka o donacijama ukupno 14,1 miliona dinara. Uhapšeni su i izvršni direktor za finansije D.I. (pomaganje) i šestoro zastupnika klubova i udruženja osumnjičenih za pranje novca – oko 90% od 6 miliona dinara donacija navodno je podignuto u gotovini. Svima je određeno zadržavanje do 48 sati. 23. dec: Viši sud u Beogradu potvrdio je da je Basti rešenjem od 18. decembra ukinut pritvor, pošto je položeno jemstvo; zabranjeno mu je da napušta Srbiju i mora da se javlja policiji.",
    "osobe": "Rade Basta (R.B.) · D.I. · JKP „Beogradske elektrane” · VJT u Beogradu",
    "red": 92,
    "status": "zvanicno",
@@ -14454,13 +14665,25 @@
   {
    "datum": "2026-12-23",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html"
+    "https://www.parlament.gov.rs/sednica.54548.941.html",
+    "https://insajder.net/vesti/prijatelji-dece-srbije-kampanja-za-parlamentarne-izbore-obilovala-politickom-zloupotrebom-dece-prednjacio-sns"
    ],
-   "naslov": "Sednica Odbora za prava deteta",
-   "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "naslov": "Druga sednica",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "napomena": "Ima sedam članova, a predsedava Maja Crnogorac Đurić.",
+     "naslov": "Obrazovana Radna grupa za inicijative, peticije, predstavke i predloge"
+    },
+    {
+     "ishod": "u_raspravi",
+     "napomena": "Odbor je informisan o rezultatima; odluka nije navedena.",
+     "naslov": "Rezultati monitoringa političke zloupotrebe dece tokom izbora 2026."
+    }
+   ],
+   "opis": "Odbor je obrazovao radnu grupu za predstavke i razmatrao rezultate monitoringa političke zloupotrebe dece tokom izbora 2026, koji je sprovela organizacija Prijatelji dece Srbije.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za prava deteta",
    "id": "s41"
   },
