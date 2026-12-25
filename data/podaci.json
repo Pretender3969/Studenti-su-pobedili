@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-25T06:50+00:00",
+ "generisano": "2026-12-25T15:15+00:00",
  "stanje": {
   "azurirano": "2026-12-25",
   "izbori": "2026-10-25",
@@ -63,6 +63,36 @@
  "vesti": [
   {
    "datum": "2026-12-25",
+   "izvor": "Treće OJT",
+   "kategorija": "hapsenje",
+   "naslov": "Tužilaštvo se žalilo na odluku da Šapić ne ide u pritvor",
+   "red": 94,
+   "sazetak": "Treće osnovno javno tužilaštvo smatra da sud nije dovoljno cenio iskaze predloženih svedoka i mogućnost uticaja na njih i da blaža mera ne otklanja opasnost po dokaze. O žalbi odlučuje vanpretresno veće Trećeg osnovnog suda. Šapić je istog dana rekao da neće podneti ostavku i da je cilj hapšenja njegova diskreditacija.",
+   "url": "https://trece.ojt.rs/aktuelnosti/28054/",
+   "id": "v1201"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Treće OJT",
+   "kategorija": "hapsenje",
+   "naslov": "Hotel „Jugoslavija”: tužilaštvo traži pritvor za Vujka, Bošnjaka i Đulića",
+   "red": 93,
+   "sazetak": "Trojica su saslušana i negirala su da su gradila bez građevinske dozvole. Tužilaštvo je predložilo pritvor zbog mogućeg uništavanja dokaza i ponavljanja dela. Odluka suda u trenutku objavljivanja nije bila poznata.",
+   "url": "https://trece.ojt.rs/aktuelnosti/28063/",
+   "id": "v1202"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "VJT u Novom Sadu",
+   "kategorija": "hapsenje",
+   "naslov": "Novi Sad: uhapšen zastupnik udruženja „Vinodrom” zbog 3,67 miliona dinara gradskog novca",
+   "red": 91,
+   "sazetak": "Tužilaštvo sumnja da je J.D. podnosio lažne izveštaje o sedam projekata koje je finansirao Grad, a koji nisu sprovedeni, i da je novac prebacivao na 23 privredna subjekta. Šteta po budžet Novog Sada procenjena je na 3.666.369 dinara. Određeno mu je zadržavanje do 48 sati.",
+   "url": "https://novisad.vjt.rs/aktuelnosti/25-12-2026-%d1%81%d0%b0%d0%be%d0%bf%d1%88%d1%82%d0%b5%d1%9a%d0%b5-%d0%b7%d0%b0-%d1%98%d0%b0%d0%b2%d0%bd%d0%be%d1%81%d1%82/",
+   "id": "v1203"
+  },
+  {
+   "datum": "2026-12-25",
    "izvor": "N1",
    "kategorija": "izbori",
    "naslov": "Počela izborna tišina: predsednički izbori u nedelju, 27. decembra",
@@ -70,6 +100,56 @@
    "sazetak": "Tišina traje do zatvaranja birališta u nedelju u 20 časova. Pravo glasa ima 6.448.062 birača, a glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu, u 39 država. Kandidati su Bogoljub Karić, Ivica Dačić i Radomir Saičić.",
    "url": "https://n1info.rs/vesti/pocela-izborna-tisina-za-predsednicke-izbore-2026/",
    "id": "v1183"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: dva predloga za izbor ministara, Vlada moguća 13. januara",
+   "red": 88,
+   "sazetak": "Portal je imao uvid u oba modela o kojima odlučuju Studentski pokret i Studentska lista. Po kraćem bi Vlada mogla da bude izglasana 13. januara, a duži ima sedam faza i konačnu odluku do 17. januara. Po kraćem predlogu Vlada bi imala dva potpredsednika i oko 20 ministarstava; model još nije izabran.",
+   "url": "https://nova.rs/vesti/politika/otkrivamo-dva-predloga-za-izbor-ministara-ovo-su-datumi-kada-bismo-mogli-da-dobijemo-novu-vladu/",
+   "id": "v1208"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Insajder",
+   "kategorija": "hapsenje",
+   "naslov": "Slučaj „Senjak”: produžen pritvor Kričku, Sekuloviću i Otović Pjanović",
+   "red": 84,
+   "sazetak": "Viši sud u Beogradu produžio je pritvor dan posle podnošenja optužnog predloga, zbog okolnosti koje ukazuju da bi mogli da ponove krivično delo.",
+   "url": "https://insajder.net/vesti/sud-produzio-pritvor-marku-kricku-bosku-sekulovicu-i-bojani-otovic-pjanovic",
+   "id": "v1204"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1 / FoNet",
+   "kategorija": "hapsenje",
+   "naslov": "Draganu J. Vučićeviću produžen pritvor do 30 dana",
+   "red": 82,
+   "sazetak": "Drugi osnovni sud u Beogradu odluku obrazlaže opasnošću od ponavljanja krivičnih dela. Odbrana tvrdi da pisano rešenje nije postojalo u 10 časova, kada je prethodni pritvor istekao. Dozvoljena je žalba Višem sudu.",
+   "url": "https://n1info.rs/vesti/produzen-pritvor-draganu-j-vucicevicu/",
+   "id": "v1205"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Komisija Vlade: zaposlenima na određeno u pravosuđu produžava se radni odnos",
+   "red": 80,
+   "sazetak": "Ministarstvo pravde saopštilo je da odluka važi za sve zaposlene u pravosuđu koji sada imaju ugovor na određeno, a koji bi istekao 31. decembra. Istog dana Visoki savet sudstva tražio je hitno pojašnjenje. Prema RTV-u, odluka za ostale sektore tek se očekuje.",
+   "url": "https://n1info.rs/vesti/ministarstvo-pravde-zaposljavanje-na-odredjeno-u-pravosudju/",
+   "id": "v1206"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1 / Treće OJT",
+   "kategorija": "institucije",
+   "naslov": "Glavna tužiteljka Trećeg OJT podnela krivičnu prijavu protiv ministra pravde Nenada Vujića",
+   "red": 78,
+   "sazetak": "Prijava je podneta Tužilaštvu za organizovani kriminal jer ministar u tehničkom mandatu više od godinu dana nije odlučio o pravilniku o radnim mestima, uprkos 27 pisanih urgencija. Tužilaštvo zato, kako navodi, ne može da popuni radna mesta. U izvoru nema odgovora ministarstva.",
+   "url": "https://n1info.rs/vesti/glavna-tuziteljka-treceg-osnovnog-tuzilastva-podnela-krivicnu-prijavu-tok-u-protiv-ministra-pravde/",
+   "id": "v1207"
   },
   {
    "datum": "2026-12-25",
@@ -83,6 +163,66 @@
   },
   {
    "datum": "2026-12-25",
+   "izvor": "Vreme",
+   "kategorija": "izbori",
+   "naslov": "Vreme: deo predsednika biračkih odbora iz kvote SNS ne preuzima izborni materijal",
+   "red": 72,
+   "sazetak": "Prema članovima biračkih odbora, reč je o pojedinim mestima na Novom Beogradu, Voždovcu i u Kragujevcu. Materijal umesto njih preuzimaju zamenici. SNS je ranije odlučio da ne učestvuje na predsedničkim izborima.",
+   "url": "https://vreme.com/izbori-2026/naprednjaci-opstrukcija-predsednicki-izbori-biracki-odbori/",
+   "id": "v1217"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1 / Beta",
+   "kategorija": "korupcija",
+   "naslov": "Čačak: krivična prijava protiv gradonačelnika zbog privatnog osiguranja od 22 miliona dinara",
+   "red": 70,
+   "sazetak": "Opozicioni odbornik Pavle Jelesijević prijavio je VJT-u u Kraljevu Miluna Todorovića (SNS) i nepoznata službena lica. Tvrdi da je dobrovoljno zdravstveno osiguranje zaposlenih u Gradskoj upravi nezakonito plaćano iz budžeta. Reč je o navodima podnosioca.",
+   "url": "https://n1info.rs/vesti/i-u-cacku-krivicna-prijava-opozicionog-odbornika-protiv-gradonacelnika-zbog-privatnog-osiguranja/",
+   "id": "v1209"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "RTV / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Tanjug: tužilac Nenad Stefanović podneo novu krivičnu prijavu protiv Zagorke Dolovac",
+   "red": 68,
+   "sazetak": "Glavni tužilac VJT u Beogradu predao je, prema saznanju Tanjuga, prijavu Tužilaštvu za organizovani kriminal. Na šta se odnosi nije poznato. Prvu prijavu protiv vrhovne javne tužiteljke podneo je ranije.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/tuzilac-stefanovic-u-jtok-predao-novu-krivicnu-prijavu-protiv-dolovac_1769450.html",
+   "id": "v1211"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "RTS / Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Dragan Milić: sud poništio moju smenu sa čela niške Kardiohirurgije",
+   "red": 66,
+   "sazetak": "Milić je objavio da ga je Osnovni sud u Nišu presudom vratio na mesto direktora Klinike, sa kojeg je smenjen 13. marta 2026. Kaže da se odriče naknade štete. Saopštenje suda ili Kliničkog centra nije navedeno u izvorima.",
+   "url": "https://nova.rs/vesti/politika/dragan-milic-sud-ponistio-odluku-o-mom-razresenju-s-mesta-direktora-kardiohirurgije-kc-nis/",
+   "id": "v1212"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Vučić najavio demonstracije i blokade SNS protiv nove vlasti kroz 40 dana",
+   "red": 65,
+   "sazetak": "Predsednik SNS rekao je na TV Informer da će prvi skupovi biti manji i da očekuje da postanu masovniji. Hapšenja funkcionera stranke nazvao je političkim.",
+   "url": "https://nova.rs/vesti/politika/vucic-najavio-demonstracije-sns-protiv-vlasti-kroz-40-dana-porucio-da-ce-objaviti-i-akt-o-gibanici/",
+   "id": "v1213"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1",
+   "kategorija": "hapsenje",
+   "naslov": "Belivuk i Miljković osuđeni za pranje novca",
+   "red": 64,
+   "sazetak": "Viši sud u Beogradu osudio je Veljka Belivuka na pet godina, a Marka Miljkovića na pet i po godina zatvora, uz po 800.000 dinara kazne. Troje članova porodica dobilo je kućni zatvor. Oduzeti su novac, satovi, sedam vozila i više nepokretnosti u Beogradu.",
+   "url": "https://n1info.rs/vesti/veljko-belivuk-marko-miljkovic-presuda-pranje-novca/",
+   "id": "v1219"
+  },
+  {
+   "datum": "2026-12-25",
    "izvor": "Radar",
    "kategorija": "bezbednost",
    "naslov": "Radar: fabriku u Bariču u noći eksplozije čuvala dvojica radnika obezbeđenja",
@@ -93,6 +233,36 @@
   },
   {
    "datum": "2026-12-25",
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "Zaštitnik građana: moguće ozbiljne povrede prava indonežanskih radnika u Bariču",
+   "red": 58,
+   "sazetak": "Kao nacionalni izvestilac za trgovinu ljudima navodi da su radnici živeli i radili u izuzetno teškim uslovima. Pozvao je nadležne da utvrde da li je bilo radne eksploatacije.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/ispituju-se-moguce-povrede-prava-indonezanskih-radnika-u-baricu_1769419.html",
+   "id": "v1214"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: 583 objekta potpuno neupotrebljiva, 859 privremeno",
+   "red": 57,
+   "sazetak": "Prema gradonačelniku Šapiću, 984 objekta su bezbedna, a popis bi trebalo da bude završen oko Božića. Oko 1.000 domaćinstava još je bez struje, kaže predsednik opštine Obrenovac. Institut Batut upozorio je građane da sami ne uklanjaju materijal koji može da sadrži azbest.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/sapic-u-baricu-984-objekta-procenjeni-kao-bezbedni-potpuno-neupotrebljiva-583-objekta_1769330.html",
+   "id": "v1215"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Nova.rs / Beta",
+   "kategorija": "izbori",
+   "naslov": "Knić: tužilaštvo formiralo predmet zbog paketa u kampanji, predsednik opštine dao izjavu",
+   "red": 56,
+   "sazetak": "Posebno odeljenje za suzbijanje korupcije VJT u Kraljevu traži od policije obaveštenja o šest prijavljenih osoba zbog sumnje na davanje i primanje mita u vezi sa glasanjem. Srećko Ilić kaže da nije ni priveden ni uhapšen, već da je u opštini odgovarao na pitanja inspektora.",
+   "url": "https://nova.rs/vesti/politika/predsednik-opstine-knic-srecko-ilic-dao-je-izjavu-povodom-krivicne-prijave-koja-je-podneta-tuzilastvu-u-vezi-sa-podelom-paketa-u-vreme-predizborne-kampanje-srpske-napredne-stranke-sns/",
+   "id": "v1216"
+  },
+  {
+   "datum": "2026-12-25",
    "izvor": "Vreme / RTS",
    "kategorija": "bezbednost",
    "naslov": "Barič: vodosnabdevanje još nije moguće, provera gasne mreže u završnoj fazi",
@@ -100,6 +270,36 @@
    "sazetak": "Postrojenje za preradu vode nalazi se u crvenoj zoni, u koju pristup još nije bezbedan. Komisije za procenu štete obišle su 506 kuća, a šest osoba hospitalizovano je na VMA zbog padova sa krovova tokom popravki.",
    "url": "https://vreme.com/drustvo/baric-vodosnabdevanje-gas-procena-stete-obnova/",
    "id": "v1186"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "RTV / AP",
+   "kategorija": "bezbednost",
+   "naslov": "Tramp o Bariču: „Zašto bi to bila Rusija?”, SAD najavljuju zaključak",
+   "red": 48,
+   "sazetak": "Predsednik SAD rekao je da se uzrok ne zna i da će SAD uskoro doneti zaključak. Izvori AP-a navode da zapadne službe, prema preliminarnim nalazima, sumnjaju na rusku sabotažu, što Moskva odbacuje. Srpski organi uzrok nisu utvrdili.",
+   "url": "https://www.rtv.rs/sr_lat/politika/tramp-o-eksploziji-u-baricu-zasto-bi-to-bila-rusija-verovatno-ce-se-sve-znati-u-naredna-24-sata-(video)_1769308.html",
+   "id": "v1218"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Uhapšen zbog sumnje da je pretio smrću tužiocu u Kraljevu",
+   "red": 46,
+   "sazetak": "Policija sumnja da je S.M. (59) iz Aranđelovca pretnje uputio telefonom Višem javnom tužilaštvu u Kraljevu. Određeno mu je zadržavanje do 48 sati.",
+   "url": "https://n1info.rs/vesti/uhapsen-muskarac-iz-arandjelovca-zbog-sumnje-da-je-pretio-tuziocu-u-kraljevu/",
+   "id": "v1221"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Danas",
+   "kategorija": "mediji",
+   "naslov": "Yettel isključio Niš TV jer nije dokazala da ima dozvolu",
+   "red": 45,
+   "sazetak": "Operater je raskinuo ugovor sa osnivačem „Ini media”, koji je dostavio samo dokaz da je tražio dozvolu REM-a. Prijave su krajem novembra podneli grupa građana „Dr Dragan Milić” i PODES.",
+   "url": "https://www.danas.rs/vesti/drustvo/yettel-ukinuo-emitovanje-neregistrovane-nis-tv/",
+   "id": "v1220"
   },
   {
    "datum": "2026-12-24",
@@ -310,6 +510,16 @@
    "sazetak": "U objavi na mreži Iks navode da ih posebno zabrinjavaju pritisci na njihov način odlučivanja i pokušaji da se stvori slika o podelama između studenata i poslanika. Konkretni slučajevi pretnji nisu navedeni.",
    "url": "https://www.danas.rs/vesti/drustvo/studenti-u-blokadi-studentska-lista-pritisci-podele/",
    "id": "v1174"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Danas",
+   "kategorija": "hapsenje",
+   "naslov": "Pavlu Bihaliju produžen pritvor do 30 dana",
+   "red": 59,
+   "sazetak": "Viši sud u Beogradu naveo je opasnost od bekstva i uticaja na svedoke. Lider „Levijatana” sumnjiči se da je prisvojio više od 22,5 miliona dinara budžetskog novca za kampanju 2022. Na rešenje je dozvoljena žalba.",
+   "url": "https://www.danas.rs/vesti/drustvo/pavle-bihali-produzen-pritvor/",
+   "id": "v1210"
   },
   {
    "datum": "2026-12-24",
@@ -12114,6 +12324,49 @@
    "id": "h119"
   },
   {
+   "datum": "2026-12-25",
+   "iznos": "≈ 3,67 mil. RSD",
+   "izvori": [
+    "https://novisad.vjt.rs/aktuelnosti/25-12-2026-%d1%81%d0%b0%d0%be%d0%bf%d1%88%d1%82%d0%b5%d1%9a%d0%b5-%d0%b7%d0%b0-%d1%98%d0%b0%d0%b2%d0%bd%d0%be%d1%81%d1%82/"
+   ],
+   "naslov": "Novi Sad: uhapšen zastupnik udruženja „Vinodrom” zbog novca iz gradskog budžeta",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu uhapšen je J.D. zbog sumnje na produženu zloupotrebu položaja odgovornog lica. Udruženje je od Grada dobilo oko 3,67 miliona dinara za sedam projekata. Tužilaštvo sumnja da aktivnosti nisu sprovedene, da su izveštaji bili lažni i da je novac prebacivan na 23 privredna subjekta, čime su drugi stekli korist od 2.763.600 dinara. Određeno mu je zadržavanje do 48 sati. Hapšenje ne znači da je krivica utvrđena.",
+   "osobe": "J.D. · Udruženje građana „Vinodrom” · Grad Novi Sad · VJT u Novom Sadu",
+   "red": 84,
+   "status": "zvanicno",
+   "tip": "hapsenje",
+   "id": "h159"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvori": [
+    "https://n1info.rs/vesti/glavna-tuziteljka-treceg-osnovnog-tuzilastva-podnela-krivicnu-prijavu-tok-u-protiv-ministra-pravde/",
+    "https://trece.ojt.rs/aktuelnosti/28065/"
+   ],
+   "naslov": "Krivična prijava glavne tužiteljke Trećeg OJT protiv ministra pravde Nenada Vujića",
+   "opis": "Prijava za zloupotrebu službenog položaja podneta je Tužilaštvu za organizovani kriminal. Povod je to što ministar u tehničkom mandatu nije odlučio o pravilniku o radnim mestima, dostavljenom 12. novembra 2025, ni posle 27 pisanih urgencija. Prema tužilaštvu, zato ne mogu da se popune radna mesta pomoćnika i ostalog osoblja. Reč je o navodima podnosioca; u izvorima nema odgovora ministarstva.",
+   "osobe": "Nenad Vujić · Treće OJT u Beogradu · Ministarstvo pravde · JTOK",
+   "red": 68,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h161"
+  },
+  {
+   "datum": "2026-12-25",
+   "iznos": "≈ 22 mil. RSD",
+   "izvori": [
+    "https://n1info.rs/vesti/i-u-cacku-krivicna-prijava-opozicionog-odbornika-protiv-gradonacelnika-zbog-privatnog-osiguranja/",
+    "https://nova.rs/vesti/politika/opozicioni-odbornik-podneo-krivicnu-prijavu-protiv-gradonacelnika-cacka-zbog-privatnog-osiguranja/"
+   ],
+   "naslov": "Čačak: krivična prijava protiv gradonačelnika Miluna Todorovića zbog privatnog osiguranja",
+   "opis": "Opozicioni odbornik Pavle Jelesijević podneo je prijavu VJT-u u Kraljevu protiv Todorovića (SNS) i nepoznatih službenih lica. Tvrdi da je Grad od 2023. tri puta ugovorio dobrovoljno zdravstveno osiguranje zaposlenih u Gradskoj upravi na teret budžeta, iako zakon to ne dozvoljava. Reč je o navodima podnosioca; tužilaštvo se u izvoru nije oglasilo.",
+   "osobe": "Milun Todorović · Pavle Jelesijević · Grad Čačak · VJT u Kraljevu",
+   "red": 60,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h160"
+  },
+  {
    "datum": "2026-12-24",
    "iznos": "≈ 11,36 mil. RSD",
    "izvori": [
@@ -12161,6 +12414,7 @@
    "datum": "2026-12-23",
    "iznos": "820.000 € (cena nepokretnosti u Trstu)",
    "izvori": [
+    "https://trece.ojt.rs/aktuelnosti/28054/",
     "https://trece.ojt.rs/aktuelnosti/27969/",
     "https://n1info.rs/vesti/tuzilastvo-objavilo-zbog-cega-je-sve-uhapsen-aleksandar-sapic/",
     "https://www.rts.rs/lat/vesti/politika/6112338/reagovanja-na-hapsenja-gradonacelnika-beograda--opozicioni-odbornici-traze-smenu-i-izbore-sta-predvidja-zakon.html",
@@ -12168,10 +12422,11 @@
     "https://n1info.rs/vesti/sapiceva-imovina-pod-lupom-tuzilastva-proveravaju-nekretninu-u-trstu-bankovne-racune-i-ugovore-u-beogradu/",
     "https://n1info.rs/vesti/saslusan-aleksandar-sapic-tuzilastvo-zatrazilo-pritvor/",
     "https://razglas-news.com/2026/12/23/aleksandar-sapic-pusten-da-se-brani-sa-slobode-sud-odbio-predlog-za-pritvor-izrecena-mera-zabrane-komunikacije-sa-svedocima/",
-    "https://birn.rs/sapic-krivicna-prijava-agencija/"
+    "https://birn.rs/sapic-krivicna-prijava-agencija/",
+    "https://www.rtv.rs/sr_lat/politika/sapic-cilj-mog-hapsenja-je-diskreditacija-koja-je-pocela-jos-2018.-godine-ostavku-necu-dati_1769345.html"
    ],
    "naslov": "Aleksandar Šapić uhapšen zbog sumnje da nije prijavio svu imovinu, pa pušten da se brani sa slobode",
-   "opis": "Treće osnovno javno tužilaštvo u Beogradu saopštilo je 23. novembra da u predistražnom postupku po krivičnoj prijavi ASK od 14. avgusta 2025 (dopuna 29. avgusta 2025) protiv gradonačelnika Aleksandra Šapića zbog neprijavljivanja imovine i prihoda ili davanja lažnih podataka sprovodi dokazne radnje: provera nekretnine u Trstu, bankovnih računa i ugovora u Beogradu, uključujući zamolnicu za međunarodnu pravnu pomoć. Predmet je od VJT u Beogradu primljen 31. decembra 2025, a prema tužilaštvu u spisima nema podataka o radnjama preduzetim pre toga. 22. dec: po nalogu tužilaštva policija je A.Š. odredila zadržavanje do 48 sati. Sumnja se da u izveštaju od 19. jula 2022. nije naveo vilu u Trstu od 399 m² i garažu od 134 m², već samo stan od 150 m², i da nije prijavio novac u gotovini i na računima; na dinarskom računu prijavio je nula dinara, a raspolagao je milionskim iznosima. Proveravaju se i kupovina nepokretnosti na Novom Beogradu za 200.000 evra, kupovina parcela u državnoj svojini, dogradnja i ovlašćenja za sefove u dve banke. SNS hapšenje naziva političkim progonom. Hapšenje ne znači da je krivica utvrđena, a mandat gradonačelnika time ne prestaje. 23. dec: Šapić je saslušan i negirao je krivično delo. Tužilaštvo je predložilo pritvor zbog mogućeg uništavanja dokaza i uticaja na svedoke, ali je sud predlog odbio, pa se brani sa slobode; prema medijima, izrečena mu je zabrana komunikacije sa svedocima.",
+   "opis": "Treće osnovno javno tužilaštvo u Beogradu saopštilo je 23. novembra da u predistražnom postupku po krivičnoj prijavi ASK od 14. avgusta 2025 (dopuna 29. avgusta 2025) protiv gradonačelnika Aleksandra Šapića zbog neprijavljivanja imovine i prihoda ili davanja lažnih podataka sprovodi dokazne radnje: provera nekretnine u Trstu, bankovnih računa i ugovora u Beogradu, uključujući zamolnicu za međunarodnu pravnu pomoć. Predmet je od VJT u Beogradu primljen 31. decembra 2025, a prema tužilaštvu u spisima nema podataka o radnjama preduzetim pre toga. 22. dec: po nalogu tužilaštva policija je A.Š. odredila zadržavanje do 48 sati. Sumnja se da u izveštaju od 19. jula 2022. nije naveo vilu u Trstu od 399 m² i garažu od 134 m², već samo stan od 150 m², i da nije prijavio novac u gotovini i na računima; na dinarskom računu prijavio je nula dinara, a raspolagao je milionskim iznosima. Proveravaju se i kupovina nepokretnosti na Novom Beogradu za 200.000 evra, kupovina parcela u državnoj svojini, dogradnja i ovlašćenja za sefove u dve banke. SNS hapšenje naziva političkim progonom. Hapšenje ne znači da je krivica utvrđena, a mandat gradonačelnika time ne prestaje. 23. dec: Šapić je saslušan i negirao je krivično delo. Tužilaštvo je predložilo pritvor zbog mogućeg uništavanja dokaza i uticaja na svedoke, ali je sud predlog odbio, pa se brani sa slobode; prema medijima, izrečena mu je zabrana komunikacije sa svedocima. 25. dec: Treće OJT žalilo se na odbijanje pritvora, a o žalbi odlučuje vanpretresno veće Trećeg osnovnog suda. Šapić je rekao da neće podneti ostavku i da je cilj hapšenja njegova diskreditacija.",
    "osobe": "Aleksandar Šapić · Agencija za sprečavanje korupcije · Treće OJT u Beogradu",
    "red": 98,
    "status": "zvanicno",
@@ -12234,6 +12489,7 @@
   {
    "datum": "2026-12-23",
    "izvori": [
+    "https://trece.ojt.rs/aktuelnosti/28063/",
     "https://vreme.com/vesti/milenijum-tim-novo-saopstenje-saslusanje/",
     "https://insajder.net/prenosimo/trece-ojt-odredeno-zadrzavanje-i-ivanu-bosnjaku",
     "https://trece.ojt.rs/aktuelnosti/27995/",
@@ -12250,7 +12506,7 @@
     "https://trece.ojt.rs/aktuelnosti/27240/"
    ],
    "naslov": "Hotel „Jugoslavija”: zadržana trojica iz „Milenijum tima” i „Denjub Riversajda” zbog gradnje bez dozvole",
-   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Prema kompaniji, sva trojica treba da budu izvedena pred tužioca 25. decembra. O prigovoru VJT na vraćanje predmeta Trećem OJT, prema „Vremenu”, odlučuje Vrhovno javno tužilaštvo. Zadržavanje ne znači da je krivica utvrđena.",
+   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Prema kompaniji, sva trojica treba da budu izvedena pred tužioca 25. decembra. O prigovoru VJT na vraćanje predmeta Trećem OJT, prema „Vremenu”, odlučuje Vrhovno javno tužilaštvo. 25. dec: trojica su saslušana i negirala su krivično delo; Treće OJT predložilo je pritvor zbog mogućeg uništavanja dokaza i ponavljanja dela. Zadržavanje ne znači da je krivica utvrđena.",
    "osobe": "Stojan Vujko · Ivan Bošnjak · Andreja Đulić · „Milenijum tim” · „Denjub Riversajd” · Treće OJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
@@ -12830,10 +13086,11 @@
     "https://n1info.rs/vesti/vucicevicu-odredjen-pritvor-do-30-dana-njegov-advokat-na-putu-je-ka-cz-u/",
     "https://n1info.rs/vesti/odbijene-zalbe-advokata-vucicevic-ostaje-u-pritvoru/",
     "https://razglas-news.com/2026/12/11/dragan-j-vucicevic-osumnjicen-za-rasnu-diskriminaciju-i-izazivanje-nacionalne-i-verske-mrznje/",
-    "https://www.rtv.rs/sr_lat/hronika/vucicevic-saslusan-u-centralnom-zatvoru-zbog-sumnje-na-izazivanje-verske-i-nacionalne-mrznje_1768583.html"
+    "https://www.rtv.rs/sr_lat/hronika/vucicevic-saslusan-u-centralnom-zatvoru-zbog-sumnje-na-izazivanje-verske-i-nacionalne-mrznje_1768583.html",
+    "https://n1info.rs/vesti/produzen-pritvor-draganu-j-vucicevicu/"
    ],
    "naslov": "Uhapšen vlasnik TV Informer Dragan J. Vučićević",
-   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu).",
+   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu). 25. dec: Drugi osnovni sud produžio mu je pritvor do 30 dana zbog opasnosti od ponavljanja dela; odbrana tvrdi da pisano rešenje nije postojalo kada je prethodni pritvor istekao.",
    "osobe": "Dragan J. Vučićević · TV Informer · Drugo OJT Beograd",
    "red": 90,
    "status": "zvanicno",
@@ -12910,10 +13167,11 @@
     "https://razglas-news.com/2026/11/24/uhapsen-voda-levijatana-pavle-bihali-sumnja-se-da-je-zloupotrebio-vise-od-22-miliona-dinara/",
     "https://www.rts.rs/lat/vesti/hronika/6092423/tuzilastvo-trazi-pritvor-za-bihalija-tereti-se-da-je-ostetio-budzet-za-vise-od-22-miliona-dinara.html",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1510/",
-    "https://n1info.rs/vesti/visi-sud-u-beogradu-odredio-pritvor-do-30-dana-pavlu-bihaliju/"
+    "https://n1info.rs/vesti/visi-sud-u-beogradu-odredio-pritvor-do-30-dana-pavlu-bihaliju/",
+    "https://www.danas.rs/vesti/drustvo/pavle-bihali-produzen-pritvor/"
    ],
    "naslov": "Uhapšen Pavle Bihali zbog sumnje na prisvajanje 22,5 miliona dinara budžetskog novca za kampanju",
-   "opis": "VJT u Beogradu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da je uhapšen P.B.G. (44) zbog sumnje da je kao ovlašćeno lice koalicije „Ruski manjinski savez” novac uplaćen iz budžeta Republike (20.500.667 din.) i Beograda (2.007.387 din.) za kampanju na izborima 3. aprila 2022. preneo na svoj tekući račun i podigao, umesto da neutrošena sredstva vrati u budžet. Tereti se za zloupotrebu položaja odgovornog lica i falsifikovanje isprave; zadržavanje do 48 sati. Mediji (Nova, N1) navode da je reč o Pavlu Bihaliju, lideru pokreta „Levijatan”. 25. nov: posle saslušanja, na kojem je izneo odbranu, tužilaštvo je predložilo pritvor zbog opasnosti od bekstva i uticaja na svedoke; doneta je naredba o sprovođenju istrage. Istog dana Viši sud u Beogradu odredio mu je pritvor do 30 dana.",
+   "opis": "VJT u Beogradu (Posebno odeljenje za suzbijanje korupcije) saopštilo je da je uhapšen P.B.G. (44) zbog sumnje da je kao ovlašćeno lice koalicije „Ruski manjinski savez” novac uplaćen iz budžeta Republike (20.500.667 din.) i Beograda (2.007.387 din.) za kampanju na izborima 3. aprila 2022. preneo na svoj tekući račun i podigao, umesto da neutrošena sredstva vrati u budžet. Tereti se za zloupotrebu položaja odgovornog lica i falsifikovanje isprave; zadržavanje do 48 sati. Mediji (Nova, N1) navode da je reč o Pavlu Bihaliju, lideru pokreta „Levijatan”. 25. nov: posle saslušanja, na kojem je izneo odbranu, tužilaštvo je predložilo pritvor zbog opasnosti od bekstva i uticaja na svedoke; doneta je naredba o sprovođenju istrage. Istog dana Viši sud u Beogradu odredio mu je pritvor do 30 dana. 24. dec: Viši sud produžio je pritvor za najduže još 30 dana, iz istih razloga; dozvoljena je žalba.",
    "osobe": "Pavle Bihali (prema medijima) · „Ruski manjinski savez” / Srpsko-ruski pokret · VJT Beograd",
    "red": 70,
    "status": "zvanicno",
@@ -14067,6 +14325,7 @@
    "datum": "2026-11-01",
    "izvori": [
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1541/",
+    "https://insajder.net/vesti/sud-produzio-pritvor-marku-kricku-bosku-sekulovicu-i-bojani-otovic-pjanovic",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1476/",
     "https://www.rtv.rs/sr_lat/hronika/uhapseni-nacelnici-policije-marko-kricak-i-bosko-sekulovic-zbog-slucaja-senjak_1755568.html",
     "https://n1info.rs/vesti/kricak-sekulovic-vjt-krivicna-prijava/",
@@ -14081,7 +14340,7 @@
     "https://n1info.rs/vesti/odredjen-pritvor-zamenici-nacelnika-sluzbe-za-suzbijanje-kriminala/"
    ],
    "naslov": "VJT: uhapšeni načelnik UKP Marko Kričak i Boško Sekulović zbog slučaja „Senjak”",
-   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela. 30. nov: Viši sud produžio pritvor obojici za još do 30 dana. 9. dec: po nalogu VJT uhapšena je i B.O.P., zamenica načelnika Službe za suzbijanje kriminala UKP, zbog sumnje da je u saizvršilaštvu sa B.S. i M.K. učestvovala u dostavljanju nepotpune krivične prijave protiv V.M., iz koje su izostavljeni podaci o kretanju njegovog vozila; posle saslušanja, na kojem je iznela odbranu, VJT je predložilo pritvor zbog opasnosti od ponavljanja dela, a Viši sud u Beogradu joj je istog dana odredio pritvor do 30 dana (rešenje nije pravnosnažno). 24. dec: VJT je saopštilo da je Višem sudu podnelo optužni predlog protiv sve troje zbog zloupotrebe službenog položaja, a protiv M.K. i zbog dva dela zlostavljanja i mučenja. Za M.K. traži jedinstvenu kaznu od tri godine i šest meseci zatvora, a za B.S. i B.O.P. po dve godine i šest meseci. Krivica nije utvrđena; odlučuje sud.",
+   "opis": "Više javno tužilaštvo u Beogradu potvrdilo je da su po nalogu njegovog Posebnog odeljenja za suzbijanje korupcije pripadnici Službe za borbu protiv korupcije MUP-a uhapsili načelnika UKP M.K. i načelnika Službe za suzbijanje kriminala B.S. i odredili im zadržavanje do 48 sati. Sumnjiče se da su od 12. maja do 3. juna 2026. zloupotrebom službenog položaja teže povredili prava bivšeg načelnika PU za Beograd V.M. u slučaju ubistva u restoranu „27”, a Kričak i za zlostavljanje i mučenje oštećenog N.L. 16. maja u prostorijama UKP. Glavni javni tužilac Nenad Stefanović naveo je da hapšenje nema veze sa izborima. U noći 2/3. novembra Viši sud u Beogradu odredio je obojici pritvor do 30 dana zbog opasnosti od uticaja na svedoke. 3. nov: VJT najavilo žalbu, tražeći pritvor i zbog opasnosti od ponavljanja dela; MUP doneo rešenja o njihovom privremenom udaljenju s rada. 6. nov: vanpretresno veće Višeg suda usvojilo žalbu VJT, pa je pritvor određen i zbog opasnosti od ponavljanja dela. 30. nov: Viši sud produžio pritvor obojici za još do 30 dana. 9. dec: po nalogu VJT uhapšena je i B.O.P., zamenica načelnika Službe za suzbijanje kriminala UKP, zbog sumnje da je u saizvršilaštvu sa B.S. i M.K. učestvovala u dostavljanju nepotpune krivične prijave protiv V.M., iz koje su izostavljeni podaci o kretanju njegovog vozila; posle saslušanja, na kojem je iznela odbranu, VJT je predložilo pritvor zbog opasnosti od ponavljanja dela, a Viši sud u Beogradu joj je istog dana odredio pritvor do 30 dana (rešenje nije pravnosnažno). 24. dec: VJT je saopštilo da je Višem sudu podnelo optužni predlog protiv sve troje zbog zloupotrebe službenog položaja, a protiv M.K. i zbog dva dela zlostavljanja i mučenja. Za M.K. traži jedinstvenu kaznu od tri godine i šest meseci zatvora, a za B.S. i B.O.P. po dve godine i šest meseci. Krivica nije utvrđena; odlučuje sud. 25. dec: Viši sud produžio je pritvor svim okrivljenima zbog opasnosti od ponavljanja dela.",
    "osobe": "Marko Kričak (načelnik UKP) · Boško Sekulović (načelnik Službe za suzbijanje kriminala) · B.O.P. (zamenica načelnika Službe) · Nenad Stefanović · VJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
@@ -14420,10 +14679,11 @@
     "https://www.krik.rs/zagorka-dolovac-nalozila-kontrolu-svih-tuzilastava-prve-provere-u-visem-tuzilastvu-u-beogradu/",
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1470/",
     "https://vreme.com/vesti/komisija-preuzela-34-predmeta-vise-javno-tuzilastvo-u-beogradu/",
-    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1519/"
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1519/",
+    "https://www.rtv.rs/sr_lat/drustvo/tuzilac-stefanovic-u-jtok-predao-novu-krivicnu-prijavu-protiv-dolovac_1769450.html"
    ],
    "naslov": "Komisija Vrhovnog javnog tužilaštva kontroliše rad svih tužilaštava",
-   "opis": "Zagorka Dolovac formirala je 27. oktobra komisiju i obaveznim uputstvom naložila svim tužilaštvima da joj omoguće uvid u predmete. Prve provere počele su u Višem tužilaštvu u Beogradu, koje je nadzor nazvalo napadom na tužilaštvo. 6. nov: prema izvoru Danasa, Komisija je od VJT u Beogradu preuzela 34 predmeta, među njima „Rektorat”, „Zvučni top”, „Pomilovanja”, „Vista Rica” i „FDU napad na studente”, a izveštaj o prvoj grupi mogao bi da bude predstavljen 9. novembra. Taj podatak nije zvanično potvrđen. 1. dec: glavni tužilac VJT u Beogradu Nenad Stefanović podneo je TOK-u krivičnu prijavu protiv Dolovac zbog sumnje na zloupotrebu službenog položaja (izdavanje opšteg obaveznog uputstva i formiranje nadzorne komisije), posle disciplinske prijave od 30. novembra.",
+   "opis": "Zagorka Dolovac formirala je 27. oktobra komisiju i obaveznim uputstvom naložila svim tužilaštvima da joj omoguće uvid u predmete. Prve provere počele su u Višem tužilaštvu u Beogradu, koje je nadzor nazvalo napadom na tužilaštvo. 6. nov: prema izvoru Danasa, Komisija je od VJT u Beogradu preuzela 34 predmeta, među njima „Rektorat”, „Zvučni top”, „Pomilovanja”, „Vista Rica” i „FDU napad na studente”, a izveštaj o prvoj grupi mogao bi da bude predstavljen 9. novembra. Taj podatak nije zvanično potvrđen. 1. dec: glavni tužilac VJT u Beogradu Nenad Stefanović podneo je TOK-u krivičnu prijavu protiv Dolovac zbog sumnje na zloupotrebu službenog položaja (izdavanje opšteg obaveznog uputstva i formiranje nadzorne komisije), posle disciplinske prijave od 30. novembra. 25. dec: prema Tanjugu, Stefanović je TOK-u predao novu prijavu protiv Dolovac; njen sadržaj nije poznat.",
    "osobe": "Zagorka Dolovac · Nenad Stefanović · VJT · VJT u Beogradu",
    "red": 70,
    "status": "zvanicno",
@@ -14792,7 +15052,7 @@
   {
    "azurirano": "2026-12-25",
    "datum": "2026-11-19",
-   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: prema RTS-u, Komisija zaseda prvi put posle duže pauze.",
+   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: Komisija je zasedala prvi put posle duže pauze i, prema Ministarstvu pravde, produžila rad zaposlenima na određeno u pravosuđu; odluka za ostale sektore se čeka.",
    "naslov": "Obustava partijskog zapošljavanja i zapošljavanje u javnom sektoru samo putem javnih konkursa",
    "opis": "Studentska lista traži hitnu obustavu svih novih zapošljavanja u javnim preduzećima i ustanovama do nezavisne provere kadrovskog stanja i sistematizacije, a potom zapošljavanje isključivo kroz javne i transparentne konkurse na osnovu stručnosti; najavljuje i odgovornost rukovodilaca koji su sprovodili partijska zapošljavanja.",
    "status": "najavljeno",
@@ -14802,7 +15062,7 @@
   {
    "azurirano": "2026-12-25",
    "datum": "2026-11-22",
-   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku.",
+   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku. 25. dec: Nemanja Karović rekao je da konačan broj ministarstava još nije utvrđen i da se razmatra da li će Kosovo i evropske integracije biti ministarstva ili kancelarije.",
    "naslov": "Manje ministarstava: izmena Zakona o ministarstvima",
    "opis": "Predsednik Skupštine Aleksandar Čupić najavio je izmene Zakona o ministarstvima i smanjenje broja resora u novoj vladi; Aleksandra Štimac je 20. novembra rekla da se razmatra smanjenje broja ministarstava.",
    "status": "najavljeno",
@@ -15396,9 +15656,9 @@
   {
    "datum": "2026-12-24",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54592.941.html",
     "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-nije-prihvatio-izvestaj-uprave-za-saradnju-sa-dijasporom_1769200.html",
-    "https://insajder.net/prenosimo/kokanovic-uprava-za-dijasporu-potrosila-224-miliona-dinara-odbor-nije-usvojio-izvestaj-gasic-iz-izvestaja-se-ne-vidi-sta-ste-uradili",
-    "https://www.parlament.gov.rs/info-tabla.3041.html"
+    "https://insajder.net/prenosimo/kokanovic-uprava-za-dijasporu-potrosila-224-miliona-dinara-odbor-nije-usvojio-izvestaj-gasic-iz-izvestaja-se-ne-vidi-sta-ste-uradili"
    ],
    "naslov": "Treća sednica",
    "odluke": [
