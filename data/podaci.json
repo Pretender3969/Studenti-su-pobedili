@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-24T15:15+00:00",
+ "generisano": "2026-12-25T06:50+00:00",
  "stanje": {
-  "azurirano": "2026-12-24",
+  "azurirano": "2026-12-25",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -23,7 +23,7 @@
      "studenti": true
     }
    ],
-   "napomena": "RIK je utvrdio listu od tri kandidata; redosled na listiću određen žrebom 11. decembra.",
+   "napomena": "Izborna tišina traje do zatvaranja birališta u nedelju, 27. decembra, u 20 časova.",
    "status": "kampanja"
   },
   "procenat": "53,01%",
@@ -61,6 +61,46 @@
   "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2026-12-25",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Počela izborna tišina: predsednički izbori u nedelju, 27. decembra",
+   "red": 90,
+   "sazetak": "Tišina traje do zatvaranja birališta u nedelju u 20 časova. Pravo glasa ima 6.448.062 birača, a glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu, u 39 država. Kandidati su Bogoljub Karić, Ivica Dačić i Radomir Saičić.",
+   "url": "https://n1info.rs/vesti/pocela-izborna-tisina-za-predsednicke-izbore-2026/",
+   "id": "v1183"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "RTV / RTS",
+   "kategorija": "institucije",
+   "naslov": "RTS: Komisija Vlade danas odlučuje o ugovorima zaposlenih na određeno u javnom sektoru",
+   "red": 74,
+   "sazetak": "Prema saznanju RTS-a, Komisija Vlade u tehničkom mandatu zaseda posle duže pauze. Produženje ugovora pre Nove godine tražili su Odbor za rad i Vrhovni sud. Ishod sednice u trenutku objavljivanja nije bio poznat.",
+   "url": "https://www.rtv.rs/sr_lat/ekonomija/hiljade-radnika-u-javnom-sektoru-strepe-za-posao-komisija-posle-duze-pauze-zaseda-danas_1769284.html",
+   "id": "v1184"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Radar",
+   "kategorija": "bezbednost",
+   "naslov": "Radar: fabriku u Bariču u noći eksplozije čuvala dvojica radnika obezbeđenja",
+   "red": 62,
+   "sazetak": "Nedeljnik navodi da je u krugu bila nagomilana količina eksploziva ravna gotovo četvrtini godišnje proizvodnje, posle obustave izvoza naoružanja u junu 2025. Od sedam adresa kojima je poslao pitanja o odgovornosti, odgovorile su dve i pozvale se na interes istrage. Reč je o nalazima redakcije.",
+   "url": "https://radar.nova.rs/drustvo/eksplozija-u-baricu-ko-je-znao-za-opasnost/",
+   "id": "v1185"
+  },
+  {
+   "datum": "2026-12-25",
+   "izvor": "Vreme / RTS",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: vodosnabdevanje još nije moguće, provera gasne mreže u završnoj fazi",
+   "red": 50,
+   "sazetak": "Postrojenje za preradu vode nalazi se u crvenoj zoni, u koju pristup još nije bezbedan. Komisije za procenu štete obišle su 506 kuća, a šest osoba hospitalizovano je na VMA zbog padova sa krovova tokom popravki.",
+   "url": "https://vreme.com/drustvo/baric-vodosnabdevanje-gas-procena-stete-obnova/",
+   "id": "v1186"
+  },
   {
    "datum": "2026-12-24",
    "izvor": "VJT u Nišu",
@@ -103,6 +143,16 @@
   },
   {
    "datum": "2026-12-24",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Studentska lista i Studentski pokret razgovarali o broju ministarstava i izboru ministara",
+   "red": 87,
+   "sazetak": "Na sastanku u Sava centru raspravljalo se o izmenama Zakona o ministarstvima i strukturi nove Vlade. Aleksandar Baucal rekao je da su učesnici zadovoljni ishodom, a Petar Mitov da nisu doneti zaključci, već su razmenjena mišljenja.",
+   "url": "https://www.rts.rs/vesti/politika/6113922/studentska-lista-studentski-pokret-modaliteti-vlada-srbije-mandatar-dejan-soskic-baucal.html",
+   "id": "v1187"
+  },
+  {
+   "datum": "2026-12-24",
    "izvor": "RTV / FoNet",
    "kategorija": "institucije",
    "naslov": "Studentska lista i Studentski pokret večeras o načinu formiranja Vlade",
@@ -123,6 +173,16 @@
   },
   {
    "datum": "2026-12-24",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: guvernerka Jorgovanka Tabaković pravosnažno izgubila spor za mobing",
+   "red": 78,
+   "sazetak": "Prema portalu, Apelacioni sud potvrdio je presudu po tužbi zaposlenog u NBS Srđana Milovanovića. On kaže da mu pripada odšteta od 150.000 dinara sa kamatom i da presuda mora biti objavljena u „Politici”. U tekstu nema odgovora NBS.",
+   "url": "https://nova.rs/vesti/biznis/saznajemo-jorgovanka-tabakovic-pravosnazno-osudjena-za-mobing/",
+   "id": "v1188"
+  },
+  {
+   "datum": "2026-12-24",
    "izvor": "RTV",
    "kategorija": "izbori",
    "naslov": "Skupštinski odbor usvojio izveštaj o reviziji biračkog spiska",
@@ -134,12 +194,42 @@
   {
    "datum": "2026-12-24",
    "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Čupić obustavio izbor Poverenika za informacije, sledi novi javni poziv",
+   "red": 74,
+   "sazetak": "Kao razlog je navedeno da Odbor za pravosuđe iz prethodnog saziva, suprotno zakonu, nije objavio spisak prijavljenih koji ispunjavaju uslove. Ranije prijavljeni kandidati ne moraju da podnose novu prijavu, dovoljna je pismena izjava da ostaju pri staroj.",
+   "url": "https://n1info.rs/vesti/cupic-obustavio-postupak-izbora-poverenika-za-informacije-od-javnog-znacaja/",
+   "id": "v1189"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Baucal: posebna ministarstva za prosvetu i za nauku, Vlada realna do sredine januara",
+   "red": 73,
+   "sazetak": "Poslanik Studentske liste rekao je da se za evropske integracije, Kosovo i ljudska i manjinska prava još razmatraju različite opcije. U Vladu će, kaže, ući i ljudi van liste, pre svega iz njenih programskih grupa. Zakon o ministarstvima mora da bude usvojen pre izbora Vlade.",
+   "url": "https://vreme.com/izbori-2026/baucal-nova-vlada-januar/",
+   "id": "v1190"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "N1",
    "kategorija": "mediji",
    "naslov": "REM poništio konkurs za direktora i raspisuje novi",
    "red": 72,
    "sazetak": "Predsednik Saveta REM-a Stevica Smederevac rekao je da pojedini dodatni stručni uslovi u konkursu nisu izričito predviđeni Zakonom o elektronskim medijima. Naveo je da odluka ne prejudicira ocenu prijavljenih kandidata.",
    "url": "https://n1info.rs/vesti/ponisten-konkurs-za-direktora-rem/",
    "id": "v1168"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Vreme",
+   "kategorija": "hapsenje",
+   "naslov": "Hotel „Jugoslavija”: saslušanje trojice najavljeno za 25. decembar, tužilaštva se spore oko nadležnosti",
+   "red": 71,
+   "sazetak": "Više javno tužilaštvo izuzelo je 4. decembra sve tužioce Trećeg OJT, Apelaciono tužilaštvo naložilo je da se predmet vrati Trećem, a o prigovoru na to odlučuje Vrhovno javno tužilaštvo. „Milenijum tim” zadržavanje naziva „pravnim nasiljem” i tvrdi da su radovi bili u okviru odobrenih pripremnih radova.",
+   "url": "https://vreme.com/vesti/milenijum-tim-novo-saopstenje-saslusanje/",
+   "id": "v1191"
   },
   {
    "datum": "2026-12-24",
@@ -183,6 +273,26 @@
   },
   {
    "datum": "2026-12-24",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Skupštinski odbor nije prihvatio izveštaj Uprave za saradnju s dijasporom",
+   "red": 64,
+   "sazetak": "Odbor traži dodatne informacije, pre svega o ocenjivanju i kontroli projekata koje Uprava sufinansira. V.d. direktora Vladimir Kokanović rekao je da je do decembra potrošeno 224 miliona dinara i da nije bilo većih pritužbi na konkurse.",
+   "url": "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-nije-prihvatio-izvestaj-uprave-za-saradnju-sa-dijasporom_1769200.html",
+   "id": "v1192"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "EXPO 2027: prve primopredaje paviljona u januaru, rok je bio 1. decembar",
+   "red": 63,
+   "sazetak": "Kompanija „Ekspo 2027 Beograd” obavestila je zemlje učesnice da mogu da počnu uređenje paviljona. Vlada u tehničkom mandatu kašnjenje je pripisala zastoju posle izbora, ali se, prema „Vremenu”, iz njenog izveštaja vidi da je dozvola za Zonu A kasnila i ranije. Otvaranje je planirano za 15. maj 2027.",
+   "url": "https://vreme.com/vesti/ekspo-paviljoni-januar-primopredaja/",
+   "id": "v1193"
+  },
+  {
+   "datum": "2026-12-24",
    "izvor": "Insajder",
    "kategorija": "izbori",
    "naslov": "Transparentnost Srbija: predsednički kandidati prijavili 178 miliona dinara troškova, većina budžetskog novca biće vraćena",
@@ -200,6 +310,26 @@
    "sazetak": "U objavi na mreži Iks navode da ih posebno zabrinjavaju pritisci na njihov način odlučivanja i pokušaji da se stvori slika o podelama između studenata i poslanika. Konkretni slučajevi pretnji nisu navedeni.",
    "url": "https://www.danas.rs/vesti/drustvo/studenti-u-blokadi-studentska-lista-pritisci-podele/",
    "id": "v1174"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Razglas",
+   "kategorija": "institucije",
+   "naslov": "Dušan Bajatović prijavio 98 nepokretnosti i 39 hektara zemlje",
+   "red": 58,
+   "sazetak": "Prema imovinskom kartonu od 27. novembra, poslanik SPS i dugogodišnji direktor „Srbijagasa” prijavio je i 11 vozila i plovila. Najveći mesečni prihod je 1,7 miliona dinara od funkcije direktora „Gastransa”, a ukupna primanja su, prema Razglasu, veća od četiri miliona dinara mesečno.",
+   "url": "https://razglas-news.com/2026/12/24/agenciji-bajatovic-prijavio-98-nekretnina-i-skoro-40-hektara-zemlje-a-mesecna-primanja-preko-4-000-000/",
+   "id": "v1194"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "021 / RSE",
+   "kategorija": "bezbednost",
+   "naslov": "RSE: Zvonko Veselinović posle izbora boravio u Kirgistanu",
+   "red": 57,
+   "sazetak": "Prema izvorima RSE, biznismen sa severa Kosova, pod sankcijama SAD i Velike Britanije, stigao je u Biškek 12. novembra iz Dubaija, a 23. novembra otišao u Kazahstan. Gde je sada nije poznato, kao ni da li se protiv njega u Srbiji vodi krivični postupak.",
+   "url": "https://www.021.rs/info/srbija/465798/putanja-do-zemlje-bez-sporazuma-o-izrucenju-kako-je-zvonko-veselinovic-stigao-do-kirgistana",
+   "id": "v1195"
   },
   {
    "datum": "2026-12-24",
@@ -223,6 +353,16 @@
   },
   {
    "datum": "2026-12-24",
+   "izvor": "Insajder / FoNet",
+   "kategorija": "institucije",
+   "naslov": "DRI: Ministarstvo privrede od 2014. nije utvrđivalo stepen razvijenosti opština",
+   "red": 53,
+   "sazetak": "Taj podatak je jedan od kriterijuma za dodelu podsticaja, a utvrđuje se jednom godišnje. Ministarstvo nije izradilo ni nacionalni plan regionalnog razvoja, a svih sedam nesprovedenih preporuka revizora odnosi se na njega.",
+   "url": "https://insajder.net/prenosimo/dri-ministarstvo-privrede-od-2014-nije-utvrdivalo-stepen-razvijenosti-regiona-i-opstina",
+   "id": "v1196"
+  },
+  {
+   "datum": "2026-12-24",
    "izvor": "N1",
    "kategorija": "hapsenje",
    "naslov": "Suđenje Dragani Sotirovski: svedočili gradonačelnik Niša i radnici izvođačkih firmi",
@@ -243,6 +383,16 @@
   },
   {
    "datum": "2026-12-24",
+   "izvor": "Razglas",
+   "kategorija": "institucije",
+   "naslov": "Zaštitnik građana: zbog propusta Ministarstva za rad roditelji negovatelji ostali bez primanja",
+   "red": 48,
+   "sazetak": "Kontrola je utvrdila da je Ministarstvo prekoračilo rokove za odlučivanje i uvelo provere koje propisi ne predviđaju. Zaštitnik građana preporučio je da se sporna odredba odmah ukine i zaostali predmeti hitno reše.",
+   "url": "https://razglas-news.com/2026/12/24/zastitnik-gradana-zbog-greske-ministarstva-roditelji-negovatelji-ostali-bez-primanja/",
+   "id": "v1197"
+  },
+  {
+   "datum": "2026-12-24",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "Radnici „Zastava oružja” najavili protest na ulicama Kragujevca 28. decembra",
@@ -250,6 +400,16 @@
    "sazetak": "Odluka je doneta na Skupštini sindikalne organizacije zbog neisplaćenih novembarskih zarada i drugih neispunjenih zahteva. Jednočasovni štrajk upozorenja nastavlja se u petak.",
    "url": "https://n1info.rs/vesti/radnici-zastava-oruzja-u-ponedeljak-izlaze-na-ulice-kragujevca-zbog-neisplacenih-zarada-i-neispunjenih-zahteva/",
    "id": "v1179"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvor": "Insajder / Beta",
+   "kategorija": "institucije",
+   "naslov": "„Zastava oružje”: isplaćen ostatak novembarske plate, sindikat ostaje pri protestu",
+   "red": 43,
+   "sazetak": "Radnici traže i odgovornost Izvršnog odbora, povezivanje staža za više od pet godina i garanciju da će akontacija za decembar biti isplaćena do 5. januara.",
+   "url": "https://insajder.net/prenosimo/radnici-zastava-oruzje-primili-drugi-deo-zarade-za-novembar-sindikat-ne-odustaje-od-protesta",
+   "id": "v1198"
   },
   {
    "datum": "2026-12-24",
@@ -443,6 +603,16 @@
   },
   {
    "datum": "2026-12-23",
+   "izvor": "021 / Nova ekonomija",
+   "kategorija": "korupcija",
+   "naslov": "Vlada u tehničkom mandatu 5,76 milijardi dinara preusmerila za troškove struje EMS-a i EDS-a",
+   "red": 64,
+   "sazetak": "Novac je bio namenjen opremanju Vojske, poslovnoj infrastrukturi i brzoj saobraćajnici Iverak–Lajkovac, a prebačen je preko budžetske rezerve. Ministar finansija Siniša Mali kaže da država tako plaća dug EPS-a da bi se izbeglo poskupljenje struje.",
+   "url": "https://www.021.rs/info/biznis-i-ekonomija/465628/novac-za-opremanje-vojske-i-izgradnju-brze-saobracajnice-preusmeren-za-pokrivanje-dugova-eps-a",
+   "id": "v1199"
+  },
+  {
+   "datum": "2026-12-23",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "Evropska komisija traži da Srbija prestane da izdaje pasoše ruskim državljanima po članu 19",
@@ -580,6 +750,16 @@
    "sazetak": "Kabinet guvernerke saopštio je da je NBS odmah posle odluke o oduzimanju dozvole podnela prijave i predala svu dokumentaciju. Navodi i da su viceguverneri bili dužni da prate rizike u svojim oblastima i prijave nepravilnosti, a da odgovornost utvrđuju nadležni organi.",
    "url": "https://insajder.net/vesti/nbs-o-slucaju-alta-banke-cinjenice-su-jedino-merilo-odgovornosti",
    "id": "v1136"
+  },
+  {
+   "datum": "2026-12-23",
+   "izvor": "021 / SOinfo",
+   "kategorija": "korupcija",
+   "naslov": "Sombor: pet nabavki za video-promociju u kampanji, ukupno 14,99 miliona dinara",
+   "red": 49,
+   "sazetak": "Gradska uprava sprovela ih je u septembru kao nabavke izuzete od Zakona o javnim nabavkama, za 10.000 dinara ispod granice za redovan postupak. Prema SOinfo, tri od pet izvođača povezuje isto odgovorno lice. Reč je o navodima medija, a ne o utvrđenoj nezakonitosti.",
+   "url": "https://www.021.rs/info/vojvodina/465633/skoro-15-miliona-dinara-za-video-promociju-sombora-usred-kampanje",
+   "id": "v1200"
   },
   {
    "datum": "2026-12-23",
@@ -11926,7 +12106,7 @@
     "https://n1info.rs/vesti/rik-usvojio-uputstvo-o-glasanju-van-birackog-mesta/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
    "status": "najavljeno",
@@ -11962,6 +12142,20 @@
    "status": "zvanicno",
    "tip": "hapsenje",
    "id": "h155"
+  },
+  {
+   "datum": "2026-12-24",
+   "izvori": [
+    "https://nova.rs/vesti/biznis/saznajemo-jorgovanka-tabakovic-pravosnazno-osudjena-za-mobing/",
+    "https://vreme.com/vesti/jorgovanka-tabakovic-mobing-nbs/"
+   ],
+   "naslov": "Nova.rs: pravosnažna presuda za mobing po tužbi protiv guvernerke Jorgovanke Tabaković",
+   "opis": "Prema portalu Nova.rs, Apelacioni sud potvrdio je presudu iz 2023. po tužbi zaposlenog u NBS Srđana Milovanovića, kojom je utvrđeno zlostavljanje na radu. Prva presuda, iz 2022, bila je poništena. Milovanović navodi da mu pripada odšteta od 150.000 dinara sa kamatom i da ga je Uprava kriminalističke policije pozvala na razgovor o nadzoru nad osiguranjem. Reč je o građanskom sporu; sud i NBS se u izvoru nisu oglasili.",
+   "osobe": "Jorgovanka Tabaković · Srđan Milovanović · Narodna banka Srbije · Apelacioni sud",
+   "red": 64,
+   "status": "navod",
+   "tip": "korak",
+   "id": "h158"
   },
   {
    "datum": "2026-12-23",
@@ -12040,6 +12234,7 @@
   {
    "datum": "2026-12-23",
    "izvori": [
+    "https://vreme.com/vesti/milenijum-tim-novo-saopstenje-saslusanje/",
     "https://insajder.net/prenosimo/trece-ojt-odredeno-zadrzavanje-i-ivanu-bosnjaku",
     "https://trece.ojt.rs/aktuelnosti/27995/",
     "https://n1info.rs/vesti/odredjeno-zadrzavanje-stojanu-vujku-i-odgovornom-licu-danube-riverside-ivan-bosnjak-trenutno-nije-dostupan-organima-gonjenja/",
@@ -12055,7 +12250,7 @@
     "https://trece.ojt.rs/aktuelnosti/27240/"
    ],
    "naslov": "Hotel „Jugoslavija”: zadržana trojica iz „Milenijum tima” i „Denjub Riversajda” zbog gradnje bez dozvole",
-   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Zadržavanje ne znači da je krivica utvrđena.",
+   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Prema kompaniji, sva trojica treba da budu izvedena pred tužioca 25. decembra. O prigovoru VJT na vraćanje predmeta Trećem OJT, prema „Vremenu”, odlučuje Vrhovno javno tužilaštvo. Zadržavanje ne znači da je krivica utvrđena.",
    "osobe": "Stojan Vujko · Ivan Bošnjak · Andreja Đulić · „Milenijum tim” · „Denjub Riversajd” · Treće OJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
@@ -12336,7 +12531,7 @@
     "https://www.srbija.gov.rs/vest/1015035/osnovana-radna-grupa-za-utvrdjivanje-kriterijuma-za-procenu-stete-u-opstinama-obrenovac-i-cukarica.php"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos. 16. dec: Ministarstvo odbrane odbacilo je Biočaninove tvrdnje i navelo da je fabrika koristila 59 odsto obezbeđenih skladišta i da nije prijavila prekoračenje dozvoljene količine. VBA je saopštila da nije nadležna za bezbednost fabrike. U bolnicama je još 212 povređenih, od kojih 23 na intenzivnoj nezi. Stigli su prvi timovi EU iz Slovenije, Rumunije i Italije, koji će ispitati vodu i zemljište i proceniti da li je povratak stanovnika bezbedan. Požar u fabrici je u potpunosti ugašen. Istog dana je, na zahtev tužioca TOK-a, u Službi za borbu protiv terorizma saslušan ministar odbrane u tehničkom mandatu Bratislav Gašić, a telefon mu je oduzet radi pretresa i veštačenja; Gašić je za Tanjug rekao da je saslušan u svojstvu građanina. 17. dec: javni tužilac JTOK-a sa pripadnicima Vojske i MUP-a započeo je uviđaj: pregledana je Upravna zgrada i izuzeti su serveri i računari sa snimcima sigurnosnih kamera fabrike, radi veštačenja; u delu kruga pronađena je opasna materija, koja je obezbeđena i evakuisana, a uviđaj se nastavlja posle izrade sigurnosnih koridora. Prema državnoj sekretarki Ministarstva zdravlja, poslednja brojka poginulih koju je objavio MUP je 15. Ursula fon der Lajen i Marta Kos posetile su Srbiju; EU je najavila 60 miliona evra za obnovu i pogođene porodice. Ambasada SAD ponudila je stručnu pomoć u istrazi, a poslanik SNS Uglješa Mrdić dao je iskaz u JTOK-u povodom zahteva za zajedničku istragu sa EU. 18. dec: MUP je saopštio da je broj poginulih porastao na 16 (jedan vatrogasac-spasilac i 15 građana) i da je identitet utvrđen za 14 osoba; iz ruševina je spaseno 48 ljudi. Koordinaciju sanacije preuzimaju Grad Beograd i GO Obrenovac, a leva strana Bariča ostaje crvena bezbednosna zona. V.d. predsednika Republike Čupić sazvao je za 19. decembar sednicu Saveta za nacionalnu bezbednost. 19. dec: posle sednice Saveta za nacionalnu bezbednost Čupić je saopštio zaključak da se istraga internacionalizuje i da se, na zahtev tužilaštva, zatraži međunarodna stručna pomoć; prema njegovim rečima, obavljeno je više od 2.000 uviđajnih radnji i saslušani su i pojedini nosioci vlasti. Njujork tajms je, pozivajući se na neimenovane američke zvaničnike, objavio da američke službe procenjuju da iza eksplozija stoji ruska vojna obaveštajna služba GRU; Moskva to odbacuje kao insinuaciju, a srpski organi uzrok nisu utvrdili. 20. dec: Dačić je rekao da se za još četiri preminule osobe obdukcijom utvrđuje da li su žrtve eksplozije. Tužilac Vrhovnog javnog tužilaštva Branko Stamenković rekao je da je radna pretpostavka JTOK-a teško delo protiv opšte sigurnosti, da su sve opcije otvorene i da 21. decembra u Beograd stiže misija Evrodžasta (tri tužioca i dva eksperta). 21. dec: direktor KBC Zemun saopštio je da je dan ranije preminuo pacijent povređen u eksploziji. Počela je procena štete na objektima i objavljen je javni poziv za prijavu štete (rok 60 dana); timovi Mehanizma civilne zaštite EU završili su rad na terenu. Portparol Evropske komisije izrazio je zabrinutost zbog obaveštajnih izveštaja o mogućoj umešanosti Rusije, a ruski ministar Maksim Rešetnjikov odbacio je takve navode u Beogradu. 22. dec: Dačić je saopštio da je broj potvrđenih žrtava porastao na 20 i da istragu vode isključivo domaći organi, uz ekspertsku pomoć stranih stručnjaka. Vlada u tehničkom mandatu osnovala je radnu grupu koja u roku od 30 dana predlaže kriterijume za procenu štete i iznos državne pomoći. Njujork tajms je, pozivajući se na neimenovane zapadne zvaničnike i preliminarne dokaze, objavio da su najverovatnije korišćeni naoružani dronovi po nalogu Rusije; Kremlj to odbacuje, a srpski organi uzrok nisu utvrdili. 23. dec: prema nedeljniku Vreme, za dva dana pregledano je 950 objekata, od kojih je oko četvrtine neupotrebljivo. Prema izveštaju predstavljenom na sednici Štaba u Obrenovcu, od 914 pregledanih objekata van crvene zone 82 su potpuno upotrebljiva, 299 uz preporuke, 368 je privremeno neupotrebljivo, a 165 neupotrebljivo. Danas je, pozivajući se na izvore iz vojske, objavio da je u TOK-u obavljen informativni razgovor sa generalom Nikolom Matovićem, šefom kabineta ministra odbrane i predsednikom Nadzornog odbora fabrike.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos. 16. dec: Ministarstvo odbrane odbacilo je Biočaninove tvrdnje i navelo da je fabrika koristila 59 odsto obezbeđenih skladišta i da nije prijavila prekoračenje dozvoljene količine. VBA je saopštila da nije nadležna za bezbednost fabrike. U bolnicama je još 212 povređenih, od kojih 23 na intenzivnoj nezi. Stigli su prvi timovi EU iz Slovenije, Rumunije i Italije, koji će ispitati vodu i zemljište i proceniti da li je povratak stanovnika bezbedan. Požar u fabrici je u potpunosti ugašen. Istog dana je, na zahtev tužioca TOK-a, u Službi za borbu protiv terorizma saslušan ministar odbrane u tehničkom mandatu Bratislav Gašić, a telefon mu je oduzet radi pretresa i veštačenja; Gašić je za Tanjug rekao da je saslušan u svojstvu građanina. 17. dec: javni tužilac JTOK-a sa pripadnicima Vojske i MUP-a započeo je uviđaj: pregledana je Upravna zgrada i izuzeti su serveri i računari sa snimcima sigurnosnih kamera fabrike, radi veštačenja; u delu kruga pronađena je opasna materija, koja je obezbeđena i evakuisana, a uviđaj se nastavlja posle izrade sigurnosnih koridora. Prema državnoj sekretarki Ministarstva zdravlja, poslednja brojka poginulih koju je objavio MUP je 15. Ursula fon der Lajen i Marta Kos posetile su Srbiju; EU je najavila 60 miliona evra za obnovu i pogođene porodice. Ambasada SAD ponudila je stručnu pomoć u istrazi, a poslanik SNS Uglješa Mrdić dao je iskaz u JTOK-u povodom zahteva za zajedničku istragu sa EU. 18. dec: MUP je saopštio da je broj poginulih porastao na 16 (jedan vatrogasac-spasilac i 15 građana) i da je identitet utvrđen za 14 osoba; iz ruševina je spaseno 48 ljudi. Koordinaciju sanacije preuzimaju Grad Beograd i GO Obrenovac, a leva strana Bariča ostaje crvena bezbednosna zona. V.d. predsednika Republike Čupić sazvao je za 19. decembar sednicu Saveta za nacionalnu bezbednost. 19. dec: posle sednice Saveta za nacionalnu bezbednost Čupić je saopštio zaključak da se istraga internacionalizuje i da se, na zahtev tužilaštva, zatraži međunarodna stručna pomoć; prema njegovim rečima, obavljeno je više od 2.000 uviđajnih radnji i saslušani su i pojedini nosioci vlasti. Njujork tajms je, pozivajući se na neimenovane američke zvaničnike, objavio da američke službe procenjuju da iza eksplozija stoji ruska vojna obaveštajna služba GRU; Moskva to odbacuje kao insinuaciju, a srpski organi uzrok nisu utvrdili. 20. dec: Dačić je rekao da se za još četiri preminule osobe obdukcijom utvrđuje da li su žrtve eksplozije. Tužilac Vrhovnog javnog tužilaštva Branko Stamenković rekao je da je radna pretpostavka JTOK-a teško delo protiv opšte sigurnosti, da su sve opcije otvorene i da 21. decembra u Beograd stiže misija Evrodžasta (tri tužioca i dva eksperta). 21. dec: direktor KBC Zemun saopštio je da je dan ranije preminuo pacijent povređen u eksploziji. Počela je procena štete na objektima i objavljen je javni poziv za prijavu štete (rok 60 dana); timovi Mehanizma civilne zaštite EU završili su rad na terenu. Portparol Evropske komisije izrazio je zabrinutost zbog obaveštajnih izveštaja o mogućoj umešanosti Rusije, a ruski ministar Maksim Rešetnjikov odbacio je takve navode u Beogradu. 22. dec: Dačić je saopštio da je broj potvrđenih žrtava porastao na 20 i da istragu vode isključivo domaći organi, uz ekspertsku pomoć stranih stručnjaka. Vlada u tehničkom mandatu osnovala je radnu grupu koja u roku od 30 dana predlaže kriterijume za procenu štete i iznos državne pomoći. Njujork tajms je, pozivajući se na neimenovane zapadne zvaničnike i preliminarne dokaze, objavio da su najverovatnije korišćeni naoružani dronovi po nalogu Rusije; Kremlj to odbacuje, a srpski organi uzrok nisu utvrdili. 23. dec: prema nedeljniku Vreme, za dva dana pregledano je 950 objekata, od kojih je oko četvrtine neupotrebljivo. Prema izveštaju predstavljenom na sednici Štaba u Obrenovcu, od 914 pregledanih objekata van crvene zone 82 su potpuno upotrebljiva, 299 uz preporuke, 368 je privremeno neupotrebljivo, a 165 neupotrebljivo. Danas je, pozivajući se na izvore iz vojske, objavio da je u TOK-u obavljen informativni razgovor sa generalom Nikolom Matovićem, šefom kabineta ministra odbrane i predsednikom Nadzornog odbora fabrike. 24. dec: prema Gradu Beogradu, pregledan je 1.701 objekat, a oko polovine je teško ili potpuno oštećeno; štetu je prijavilo 1.200 građana. 25. dec: vodosnabdevanje još nije moguće jer je postrojenje u crvenoj zoni, a provera gasne mreže je u završnoj fazi.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
@@ -14595,9 +14790,9 @@
    "id": "o22"
   },
   {
-   "azurirano": "2026-12-24",
+   "azurirano": "2026-12-25",
    "datum": "2026-11-19",
-   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih.",
+   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: prema RTS-u, Komisija zaseda prvi put posle duže pauze.",
    "naslov": "Obustava partijskog zapošljavanja i zapošljavanje u javnom sektoru samo putem javnih konkursa",
    "opis": "Studentska lista traži hitnu obustavu svih novih zapošljavanja u javnim preduzećima i ustanovama do nezavisne provere kadrovskog stanja i sistematizacije, a potom zapošljavanje isključivo kroz javne i transparentne konkurse na osnovu stručnosti; najavljuje i odgovornost rukovodilaca koji su sprovodili partijska zapošljavanja.",
    "status": "najavljeno",
@@ -14605,9 +14800,9 @@
    "id": "o23"
   },
   {
-   "azurirano": "2026-12-24",
+   "azurirano": "2026-12-25",
    "datum": "2026-11-22",
-   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava.",
+   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku.",
    "naslov": "Manje ministarstava: izmena Zakona o ministarstvima",
    "opis": "Predsednik Skupštine Aleksandar Čupić najavio je izmene Zakona o ministarstvima i smanjenje broja resora u novoj vladi; Aleksandra Štimac je 20. novembra rekla da se razmatra smanjenje broja ministarstava.",
    "status": "najavljeno",
@@ -15121,11 +15316,64 @@
    "id": "s44"
   },
   {
+   "datum": "2026-12-29",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+   ],
+   "naslov": "Peta sednica",
+   "odluke": [],
+   "opis": "Zakazana za 11 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za privredu, regionalni razvoj, trgovinu, turizam i energetiku",
+   "id": "s48"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+   ],
+   "naslov": "Treća sednica",
+   "odluke": [],
+   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za prava deteta",
+   "id": "s49"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
+   ],
+   "naslov": "Četvrta sednica",
+   "odluke": [],
+   "opis": "Zakazana za 11 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
+   "id": "s46"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
+   ],
+   "naslov": "Četvrta sednica",
+   "odluke": [],
+   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+   "id": "s47"
+  },
+  {
    "datum": "2026-12-24",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54579.941.html",
     "https://www.rtv.rs/sr_lat/politika/odbor-usvojio-izvestaj-o-reviziji-birackog-spiska-880.000-biraca-vise-od-procene-rzs-tacnost-podataka-i-dalje-upitna_1769180.html",
-    "https://nova.rs/vesti/politika/na-sednici-odbora-za-pravosudje-predstavljen-izvestaj-o-reviziji-birackog-spiska/",
-    "https://www.parlament.gov.rs/info-tabla.3041.html"
+    "https://www.rtv.rs/sr_lat/politika/odbor-za-drzavnu-upravu-zatrazio-dodatne-informacije-od-mduls-o-radu-ministarstva_1769219.html",
+    "https://nova.rs/vesti/politika/na-sednici-odbora-za-pravosudje-predstavljen-izvestaj-o-reviziji-birackog-spiska/"
    ],
    "naslov": "Treća sednica",
    "odluke": [
@@ -15133,9 +15381,13 @@
      "ishod": "usvojeno",
      "napomena": "U spisku je oko 880.000 birača više od procene broja punoletnih stanovnika; uzrok razlike nije utvrđen.",
      "naslov": "Izveštaj o reviziji biračkog spiska"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Zaključak da se od Ministarstva državne uprave zatraže dodatne informacije o radu"
     }
    ],
-   "opis": "Odbor je razmatrao izveštaj Komisije za reviziju, verifikaciju i kontrolu tačnosti i ažuriranja biračkog spiska, uz ministarku u tehničkom mandatu Snežanu Paunović.",
+   "opis": "Odbor je razmatrao izveštaj Komisije za reviziju biračkog spiska i informacije o radu Ministarstva državne uprave i lokalne samouprave, uz ministarku u tehničkom mandatu Snežanu Paunović.",
    "organ": "skupstina",
    "status": "odrzana",
    "telo": "Odbor za pravosuđe, državnu upravu i lokalnu samoupravu",
@@ -15144,13 +15396,29 @@
   {
    "datum": "2026-12-24",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-nije-prihvatio-izvestaj-uprave-za-saradnju-sa-dijasporom_1769200.html",
+    "https://insajder.net/prenosimo/kokanovic-uprava-za-dijasporu-potrosila-224-miliona-dinara-odbor-nije-usvojio-izvestaj-gasic-iz-izvestaja-se-ne-vidi-sta-ste-uradili",
     "https://www.parlament.gov.rs/info-tabla.3041.html"
    ],
    "naslov": "Treća sednica",
-   "odluke": [],
-   "opis": "Zakazana za 13 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "odluke": [
+    {
+     "ishod": "odbijeno",
+     "naslov": "Izveštaj o radu Uprave za saradnju s dijasporom i Srbima u regionu"
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "O pitanjima poslanika na koja nije u potpunosti odgovoreno.",
+     "naslov": "Zaključak da se od Uprave zatraže dodatne informacije"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Zaključak da i Ministarstvo spoljnih poslova dostavlja izveštaj o radu Uprave"
+    }
+   ],
+   "opis": "Odbor je razmatrao rad Uprave za saradnju s dijasporom i Srbima u regionu od avgusta 2025. do decembra 2026, uz v.d. direktora Vladimira Kokanovića.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za dijasporu i Srbe u regionu",
    "id": "s43"
   },
