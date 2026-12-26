@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-26T10:39+00:00",
+ "generisano": "2026-12-26T15:15+00:00",
  "stanje": {
   "azurirano": "2026-12-26",
   "izbori": "2026-10-25",
@@ -73,6 +73,16 @@
   },
   {
    "datum": "2026-12-26",
+   "izvor": "Studenti / Vreme",
+   "kategorija": "bezbednost",
+   "naslov": "Rektor Đokić i sedam studenata podneli krivične prijave zbog špijunskog softvera na telefonima",
+   "red": 88,
+   "sazetak": "Prijave su podnete VJT-u u Beogradu protiv nepoznatih lica iz BIA, MUP-a, UKP-a i VBA i odgovornih u kompaniji NSO Group. Sedam se odnosi na Pegasus, a jedna na softver NOVI2. Nalaze su, prema podnosiocima, forenzički potvrdili SHARE Fondacija, Citizen Lab i Amnesty International.",
+   "url": "https://studenti.org.rs/vesti/pegasus-krivicne/",
+   "id": "v1242"
+  },
+  {
+   "datum": "2026-12-26",
    "izvor": "Danas",
    "kategorija": "mediji",
    "naslov": "REM raspisao konkurs za upravne odbore RTS-a i RTV-a",
@@ -80,6 +90,36 @@
    "sazetak": "Bira se šest članova Upravnog odbora RTS-a i pet članova Upravnog odbora RTV-a. Rok za prijave je 15 dana od objavljivanja u „Službenom glasniku”. Nosioci javnih i stranačkih funkcija ne mogu da budu imenovani.",
    "url": "https://www.danas.rs/vesti/drustvo/savet-rem-a-raspisao-konkurs-za-clanove-upravnih-odbora-rts-i-rtv/",
    "id": "v1223"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "Nova.rs",
+   "kategorija": "izbori",
+   "naslov": "Izlaznost u inostranstvu do podneva: Velika Britanija 39,03, Irska 26,6, Portugalija 21,3 odsto",
+   "red": 80,
+   "sazetak": "Podatke o glasanju na predsedničkim izborima objavio je Studentski pokret; RIK se u izvoru ne navodi. Glasa se i u Brazilu, Kanadi i SAD, a u preostale 33 države u nedelju.",
+   "url": "https://nova.rs/vesti/politika/studentski-pokret-objavio-kolika-je-izlaznost-u-velikoj-britaniji-irskoj-i-portugalu/",
+   "id": "v1243"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "RTV / Transparentnost Srbija",
+   "kategorija": "institucije",
+   "naslov": "Ustavni sud pokrenuo postupak o pravu Skupštine da autentično tumači zakone",
+   "red": 76,
+   "sazetak": "Prema Transparentnosti Srbija, sud je prihvatio njenu inicijativu posle više od četiri godine i dao Skupštini 60 dana da odgovori. Organizacija navodi da je autentično tumačenje od 2013. korišćeno 25 puta i da je zbog jednog od njih nekoliko hiljada funkcionera bilo oslobođeno prijave imovine.",
+   "url": "https://www.rtv.rs/sr_lat/politika/da-li-skupstina-moze-da-tumaci-zakone-bez-ogranicenja-ustavni-sud-pokrenuo-postupak_1769660.html",
+   "id": "v1244"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "RTS",
+   "kategorija": "bezbednost",
+   "naslov": "RTS nezvanično: cela Vojska bila u pripravnosti na dan parlamentarnih izbora",
+   "red": 64,
+   "sazetak": "Novica Antić, bivši predsednik Vojnog sindikata, kaže da je reč o vrsti kućne pripravnosti. MUP je potvrdio da je tražio pomoć Vojske u obezbeđivanju objekata. Ministarstvo odbrane nije odgovorilo na pitanja RTS-a.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6115220/vojska-srbije-na-dan-parlamentarnih-izbora--sta-otkrivaju-poverljiva-dokumenta-a-na-koja-pitanja-nema-odgovora.html",
+   "id": "v1245"
   },
   {
    "datum": "2026-12-26",
@@ -100,6 +140,46 @@
    "sazetak": "Prema gradskom sekretaru Darku Glavašu, pregledano je više od 3.000 objekata, od kojih je 26 odsto potpuno devastirano. Komisiji za popis štete treba još 12 radnih dana. Struju je dobilo 1.699 od 2.464 potrošača koji su ostali bez nje.",
    "url": "https://www.rtv.rs/sr_lat/drustvo/glavas-na-lecenju-oko-170-osoba-povredjenih-u-eksploziji-u-baricu-uskoro-voda-za-deo-naselja-obnova-i-dalje-traje_1769589.html",
    "id": "v1225"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "Nova.rs",
+   "kategorija": "hapsenje",
+   "naslov": "Tužilaštvo u Kraljevu traži pritvor za Dragana J. Vučićevića i u drugom postupku",
+   "red": 57,
+   "sazetak": "Prema advokatu Borisu Bogdanoviću, ročište je zakazano za 29. decembar. On tvrdi i da je Vučićević 25. decembra nekoliko sati bio u pritvoru bez pisanog rešenja. Tužilaštvo i sud se u izvoru nisu izjasnili o tim navodima.",
+   "url": "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/",
+   "id": "v1246"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "N1 / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Šćepanović: umesto Ministarstva prosvete moguća dva ministarstva",
+   "red": 55,
+   "sazetak": "Predsednica skupštinskog Odbora za obrazovanje kaže da bi jedno vodilo školstvo, a drugo visoko obrazovanje i nauku, ali da konačnog dogovora još nema. Vladu očekuje sredinom januara, a imena ministara posle usvajanja zakona o ministarstvima.",
+   "url": "https://n1info.rs/vesti/scepanovic-umesto-sadasnjeg-ministarstva-prosvete-moguca-dva-ministarstva-jedno-za-skolstvo-drugo-za-visoko-obrazovanje-i-nauku/",
+   "id": "v1247"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "N1: esDnevnik do sada koštao oko 7,6 miliona evra, polugodište se završava bez zaključenih ocena",
+   "red": 54,
+   "sazetak": "Zagrebačka firma „Tesla” zadržala je autorska prava na izvorni kod, pa Ministarstvo prosvete svake godine obnavlja ugovor. Sistem je isključen početkom decembra zbog bezbednosnih incidenata, a nastavnicima bi trebalo da bude dostupan do kraja januara.",
+   "url": "https://n1info.rs/vesti/esdnevnik-kostao-gradjane-76-miliona-evra-polugodiste-se-zavrsava-bez-zakljucenih-ocena-ko-je-odgovoran/",
+   "id": "v1248"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "CRTA: više od 1.000 posmatrača na 500 biračkih mesta u nedelju",
+   "red": 52,
+   "sazetak": "Posmatrači će pratiti predsedničke izbore od pripreme biračkih mesta do objave rezultata na njima. Konferencije su najavljene za 11, 16.30 i 21.30 časova.",
+   "url": "https://n1info.rs/vesti/crta-vise-od-hiljadu-nasih-posmatraca-na-predsednickim-izborima-u-nedelju/",
+   "id": "v1249"
   },
   {
    "datum": "2026-12-25",
@@ -333,6 +413,16 @@
   },
   {
    "datum": "2026-12-25",
+   "izvor": "RTV",
+   "kategorija": "hapsenje",
+   "naslov": "Tužilaštvo BiH: postoje uslovi za izručenje Vladimira Mandića Srbiji",
+   "red": 63,
+   "sazetak": "Na ročištu 25. decembra tužilaštvo je ocenilo da delo nema politički karakter. Odbrana to osporava, a Mandić, član SNS, tvrdi da je politički progonjen. Sud BiH tek treba da odluči o ekstradicionom pritvoru, koji sada traje najduže do 28. decembra.",
+   "url": "https://www.rtv.rs/sr_lat/hronika/tuzilastvo-bih-smatra-da-postoje-uslovi-za-izrucenje-vladimira-mandica-srbiji_1769435.html",
+   "id": "v1250"
+  },
+  {
+   "datum": "2026-12-25",
    "izvor": "Radar",
    "kategorija": "bezbednost",
    "naslov": "Radar: fabriku u Bariču u noći eksplozije čuvala dvojica radnika obezbeđenja",
@@ -413,6 +503,16 @@
   },
   {
    "datum": "2026-12-25",
+   "izvor": "Južne vesti",
+   "kategorija": "korupcija",
+   "naslov": "DRI: Institut „Niška Banja” potrošio najmanje 3,45 miliona dinara mimo propisa",
+   "red": 51,
+   "sazetak": "Revizori su utvrdili i da je pet kliničkih ispitivanja lekova obavljeno bez saglasnosti Etičkog odbora. Revizija obuhvata period kada je institut vodio Milan Lazarević, sada v.d. direktora niškog Kliničkog centra. Redakcija čeka odgovore Instituta i Lazarevića.",
+   "url": "https://www.juznevesti.com/drustvo/ispitivanja-lekova-bez-saglasnosti-i-milioni-potroseni-mimo-propisa-dri-nasla-niz-propusta-u-radonu-u-vreme-lazarevica/",
+   "id": "v1251"
+  },
+  {
+   "datum": "2026-12-25",
    "izvor": "Vreme / RTS",
    "kategorija": "bezbednost",
    "naslov": "Barič: vodosnabdevanje još nije moguće, provera gasne mreže u završnoj fazi",
@@ -445,9 +545,9 @@
    "datum": "2026-12-25",
    "izvor": "Razglas / Tanjug",
    "kategorija": "mediji",
-   "naslov": "Tanjug: Studentski pokret odbio akreditaciju za izveštavanje iz izbornog štaba",
+   "naslov": "Studentski pokret bez akreditacije za Tanjug i Euronews u izbornom štabu",
    "red": 47,
-   "sazetak": "Agencija navodi da razlog nije saopšten i traži da kriterijumi budu javno obrazloženi. U izvoru nema odgovora Studentskog pokreta.",
+   "sazetak": "Tanjug je tražio da kriterijumi budu javno obrazloženi. Medijski tim pokreta je 26. decembra za UNS naveo tehnička i prostorna ograničenja i više od 100 prijavljenih redakcija, i rekao da naknadno odobrenje nije u planu.",
    "url": "https://razglas-news.com/2026/12/25/studentski-pokret-nije-akreditovao-tanjug-za-izvestavavanje-iz-njihovog-izbornog-staba/",
    "id": "v1238"
   },
@@ -12526,6 +12626,22 @@
    "id": "h119"
   },
   {
+   "datum": "2026-12-26",
+   "izvori": [
+    "https://studenti.org.rs/vesti/pegasus-krivicne/",
+    "https://vreme.com/vesti/pegasus-spijunski-softver-rektor-djokic-studenti-bia-vba-prijava/",
+    "https://insajder.net/vesti/share-fondacija-sedam-pripadnika-studentskog-pokreta-i-rektor-dokic-podneli-krivicne-prijave-zbog-spijuniranja-telefona",
+    "https://n1info.rs/vesti/zbog-spijunskog-softvera-pripadnici-studentskog-pokreta-podneli-krivicne-prijave-protiv-nn-lica-iz-bia-mup-ukp-i-vba-i-odgovornih-u-nso-group/"
+   ],
+   "naslov": "Krivične prijave rektora Đokića i sedam studenata zbog špijunskog softvera na telefonima",
+   "opis": "Prijave su podnete Posebnom odeljenju za visokotehnološki kriminal VJT u Beogradu protiv nepoznatih lica iz BIA, MUP-a, UKP-a i VBA i odgovornih lica u izraelskoj kompaniji NSO Group. Sedam prijava odnosi se na Pegasus, kojim se telefon kompromituje na daljinu, a jedna na NOVI2, koji je, prema podnosiocima, instaliran dok je telefon bio u posedu policije. Obuhvaćeno je pet krivičnih dela, među njima neovlašćeno prisluškivanje i zloupotreba službenog položaja. Nalaze su potvrdili SHARE Fondacija, Citizen Lab i, za NOVI2, Amnesty International. Odgovornost nije utvrđena; u izvorima nema odgovora institucija ni kompanije.",
+   "osobe": "Vladan Đokić · Studentski pokret · SHARE Fondacija · BIA · MUP · VBA · NSO Group · VJT u Beogradu",
+   "red": 78,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h164"
+  },
+  {
    "datum": "2026-12-25",
    "iznos": "≈ 3,67 mil. RSD",
    "izvori": [
@@ -12845,10 +12961,11 @@
    "izvori": [
     "https://birn.rs/vojna-policija-u-skupstini-na-izborni-dan/",
     "https://razglas-news.com/2026/12/21/birn-kako-je-skupstina-na-izborni-dan-napunjena-naoruzanim-vojnicima/",
-    "https://n1info.rs/vesti/novars-mup-potvrdio-da-je-od-ministarstva-odbrane-trazio-pomoc-u-angazovanju-vojske-srbije/"
+    "https://n1info.rs/vesti/novars-mup-potvrdio-da-je-od-ministarstva-odbrane-trazio-pomoc-u-angazovanju-vojske-srbije/",
+    "https://www.rts.rs/lat/vesti/politika/6115220/vojska-srbije-na-dan-parlamentarnih-izbora--sta-otkrivaju-poverljiva-dokumenta-a-na-koja-pitanja-nema-odgovora.html"
    ],
    "naslov": "BIRN: 108 naoružanih pripadnika Vojne policije u Skupštini na dan izbora",
-   "opis": "BIRN je objavio podatke iz „strogo poverljivih” dokumenata o angažovanju Vojske Srbije 25. oktobra: angažovano je 525 vojnika, od toga 315 u Beogradu, a 108 u zgradi Narodne skupštine. U naredbi, koju je dan ranije potpisao načelnik Uprave vojne policije Milan Lazić, navode se zaštita lica i objekata i oprema za suzbijanje nereda i demonstracija. Profesor Tanasije Marinković ocenjuje da postoje osnovi sumnje za pripremanje oružane pobune; to je njegova ocena, a ne nalaz tužilaštva. Ministarstvo odbrane nije odgovorilo na pitanja BIRN-a, a 4. decembra je negiralo optužbe o „prekrajanju izborne volje”. MUP je ranije potvrdio da je tražio angažovanje Vojne policije i nazvao ga uobičajenom praksom.",
+   "opis": "BIRN je objavio podatke iz „strogo poverljivih” dokumenata o angažovanju Vojske Srbije 25. oktobra: angažovano je 525 vojnika, od toga 315 u Beogradu, a 108 u zgradi Narodne skupštine. U naredbi, koju je dan ranije potpisao načelnik Uprave vojne policije Milan Lazić, navode se zaštita lica i objekata i oprema za suzbijanje nereda i demonstracija. Profesor Tanasije Marinković ocenjuje da postoje osnovi sumnje za pripremanje oružane pobune; to je njegova ocena, a ne nalaz tužilaštva. Ministarstvo odbrane nije odgovorilo na pitanja BIRN-a, a 4. decembra je negiralo optužbe o „prekrajanju izborne volje”. MUP je ranije potvrdio da je tražio angažovanje Vojne policije i nazvao ga uobičajenom praksom. 26. dec: RTS je nezvanično objavio da je tog dana cela Vojska bila u pripravnosti; Ministarstvo odbrane nije odgovorilo ni na pitanja RTS-a.",
    "osobe": "Milan Lazić · Uprava vojne policije · Ministarstvo odbrane · MUP · Bratislav Gašić · Ivica Dačić",
    "red": 74,
    "status": "navod",
@@ -13323,10 +13440,11 @@
     "https://n1info.rs/vesti/odbijene-zalbe-advokata-vucicevic-ostaje-u-pritvoru/",
     "https://razglas-news.com/2026/12/11/dragan-j-vucicevic-osumnjicen-za-rasnu-diskriminaciju-i-izazivanje-nacionalne-i-verske-mrznje/",
     "https://www.rtv.rs/sr_lat/hronika/vucicevic-saslusan-u-centralnom-zatvoru-zbog-sumnje-na-izazivanje-verske-i-nacionalne-mrznje_1768583.html",
-    "https://n1info.rs/vesti/produzen-pritvor-draganu-j-vucicevicu/"
+    "https://n1info.rs/vesti/produzen-pritvor-draganu-j-vucicevicu/",
+    "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/"
    ],
    "naslov": "Uhapšen vlasnik TV Informer Dragan J. Vučićević",
-   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu). 25. dec: Drugi osnovni sud produžio mu je pritvor do 30 dana zbog opasnosti od ponavljanja dela; odbrana tvrdi da pisano rešenje nije postojalo kada je prethodni pritvor istekao.",
+   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu). 25. dec: Drugi osnovni sud produžio mu je pritvor do 30 dana zbog opasnosti od ponavljanja dela; odbrana tvrdi da pisano rešenje nije postojalo kada je prethodni pritvor istekao. 26. dec: prema njegovom advokatu, i VJT u Kraljevu zatražilo je pritvor u svom predmetu, a ročište je zakazano za 29. decembar.",
    "osobe": "Dragan J. Vučićević · TV Informer · Drugo OJT Beograd",
    "red": 90,
    "status": "zvanicno",
@@ -13424,10 +13542,11 @@
     "https://n1info.rs/vesti/tuzilac-vladimir-mandic-vise-nije-u-srbiji-presao-je-na-teritoriju-bih-dve-nedelje-pre-pokretanja-istrage/",
     "https://n1info.rs/vesti/uhapsen-vladimir-mandic/",
     "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
-    "https://www.rts.rs/lat/vesti/region/6104263/vladimir-mandic-uhapsen-u-istocnom-sarajevu.html"
+    "https://www.rts.rs/lat/vesti/region/6104263/vladimir-mandic-uhapsen-u-istocnom-sarajevu.html",
+    "https://www.rtv.rs/sr_lat/hronika/tuzilastvo-bih-smatra-da-postoje-uslovi-za-izrucenje-vladimira-mandica-srbiji_1769435.html"
    ],
    "naslov": "Niš: poternica za vlasnikom firme „Manco plus” Vladimirom Mandićem zbog EU projekta",
-   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak.",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak. 25. dec: na ročištu je Tužilaštvo BiH ocenilo da postoje uslovi za izručenje Srbiji, što odbrana osporava; Sud BiH tek treba da odluči o ekstradicionom pritvoru, a o izručenju se odlučuje zasebno.",
    "osobe": "Vladimir Mandić · „Manco plus” · VJT Niš",
    "red": 60,
    "status": "zvanicno",
@@ -15297,9 +15416,9 @@
    "id": "o23"
   },
   {
-   "azurirano": "2026-12-25",
+   "azurirano": "2026-12-26",
    "datum": "2026-11-22",
-   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku. 25. dec: Nemanja Karović rekao je da konačan broj ministarstava još nije utvrđen i da se razmatra da li će Kosovo i evropske integracije biti ministarstva ili kancelarije.",
+   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku. 25. dec: Nemanja Karović rekao je da konačan broj ministarstava još nije utvrđen i da se razmatra da li će Kosovo i evropske integracije biti ministarstva ili kancelarije. 26. dec: Katarina Šćepanović rekla je da bi školstvo trebalo odvojiti od visokog obrazovanja i nauke, ali da konačnog dogovora još nema.",
    "naslov": "Manje ministarstava: izmena Zakona o ministarstvima",
    "opis": "Predsednik Skupštine Aleksandar Čupić najavio je izmene Zakona o ministarstvima i smanjenje broja resora u novoj vladi; Aleksandra Štimac je 20. novembra rekla da se razmatra smanjenje broja ministarstava.",
    "status": "najavljeno",
