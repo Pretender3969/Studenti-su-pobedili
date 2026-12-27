@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-27T17:09+00:00",
+ "generisano": "2026-12-27T17:12+00:00",
  "stanje": {
   "azurirano": "2026-12-27",
   "izbori": "2026-10-25",
@@ -133,6 +133,16 @@
   },
   {
    "datum": "2026-12-27",
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "Poreska uprava se vratila u Udarnu grupu JTOK-a za prugu Novi Sad – granica sa Mađarskom",
+   "red": 64,
+   "sazetak": "Direktorka Dragana Marković kaže za Radar da predstavnici uprave ponovo rade u grupi sa punim radnim vremenom i da su tokom rada podnete i krivične prijave. Uprava je svoje inspektore povukla u septembru 2025; Marković tvrdi da je tada istekao rok iz rešenja i da nije bilo pritisaka.",
+   "url": "https://radar.nova.rs/drustvo/dragana-markovic-intervju-radar/",
+   "id": "v1267"
+  },
+  {
+   "datum": "2026-12-27",
    "izvor": "Insajder",
    "kategorija": "institucije",
    "naslov": "Alta banka u stečaju: isplaćeno 318,79 miliona evra osiguranih depozita",
@@ -150,6 +160,16 @@
    "sazetak": "Gradski sekretar Darko Glavaš očekuje da tužilac 28. decembra dozvoli početak sanacije u crvenoj zoni, gde je uništeno devet trafostanica. Let za Indiju najavljen je za 27. decembar uveče.",
    "url": "https://insajder.net/prenosimo/glavas-strani-drzavljani-veceras-sa-sajma-organizovanim-letom-odlaze-u-indiju",
    "id": "v1260"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "RTV / GO Obrenovac",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: 904 objekta neupotrebljiva, vodovod će moći da snabdeva najviše 30 odsto naselja",
+   "red": 54,
+   "sazetak": "Do 26. decembra pregledana su 3.774 objekta, od kojih je još 1.180 privremeno neupotrebljivo. Građani su podneli 1.761 prijavu štete. Prema štabu za vanredne situacije, oko 70 odsto Bariča i 40 odsto Male Moštanice i dalje će vodu dobijati iz cisterni.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/go-obrenovac-strucni-timovi-pregledali-vise-od-3.700-ostecenih-objekata-u-baricu_1769876.html",
+   "id": "v1268"
   },
   {
    "datum": "2026-12-27",
@@ -210,6 +230,16 @@
    "sazetak": "Podatke o glasanju na predsedničkim izborima objavio je Studentski pokret; RIK se u izvoru ne navodi. Glasa se i u Brazilu, Kanadi i SAD, a u preostale 33 države u nedelju.",
    "url": "https://nova.rs/vesti/politika/studentski-pokret-objavio-kolika-je-izlaznost-u-velikoj-britaniji-irskoj-i-portugalu/",
    "id": "v1243"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "Nova.rs / Nova ekonomija",
+   "kategorija": "korupcija",
+   "naslov": "Vlada u tehničkom mandatu preusmerila dve milijarde dinara sa puteva na pozajmicu Srbijagasu",
+   "red": 78,
+   "sazetak": "Rešenjem od 24. decembra novac je skinut sa auto-puta Preljina–Požega (850 miliona), obilaznica i tunela (650 miliona) i auto-puta Beograd–Sarajevo (500 miliona). Pozajmica je kratkoročna i beskamatna. U rešenju, prema Novoj ekonomiji, nisu navedeni namena ni rok vraćanja.",
+   "url": "https://nova.rs/vesti/biznis/nova-finansijska-injekcija-odlazece-vlade-srbijagasu-dve-milijarde-sa-gradnje-puteva-i-tunela-preusmereno-ovom-javnom-preduzecu/",
+   "id": "v1266"
   },
   {
    "datum": "2026-12-26",
