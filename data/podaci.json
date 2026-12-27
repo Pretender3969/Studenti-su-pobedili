@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-26T15:15+00:00",
+ "generisano": "2026-12-27T17:09+00:00",
  "stanje": {
-  "azurirano": "2026-12-26",
+  "azurirano": "2026-12-27",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -23,8 +23,8 @@
      "studenti": true
     }
    ],
-   "napomena": "Glasanje u inostranstvu počelo je 26. decembra, a u Srbiji se glasa u nedelju, 27. decembra, od 7 do 20 časova.",
-   "status": "kampanja"
+   "napomena": "Glasanje je u toku do 20 časova; do 16 časova glasalo je 24,98% birača (RIK, bez Kosova).",
+   "status": "raspisani"
   },
   "procenat": "53,01%",
   "sastav": [
@@ -62,6 +62,106 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-27",
+   "izvor": "N1 / RIK",
+   "kategorija": "izbori",
+   "naslov": "Predsednički izbori: do 16 časova glasalo 24,98 odsto birača",
+   "red": 95,
+   "sazetak": "Podatak RIK-a odnosi se na Srbiju bez Kosova. Izlaznost je najveća u Beogradu (29,25 odsto), a najmanja u Južnoj i Istočnoj Srbiji (21,39). Na parlamentarnim izborima u oktobru do 16 časova glasalo je 56,38 odsto, a na predsedničkim 2022. godine 41,56. Birališta su otvorena do 20 časova.",
+   "url": "https://n1info.rs/vesti/rik-objavio-izlaznost-do-16-casova-kolika-je-razlika-u-odnosu-na-prethodne-izbore/",
+   "id": "v1252"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "N1 / Tanjug",
+   "kategorija": "hapsenje",
+   "naslov": "Hotel „Jugoslavija”: sud odbio pritvor za Vujka, Bošnjaka i Đulića",
+   "red": 88,
+   "sazetak": "Treći osnovni sud u Beogradu pustio je trojicu osumnjičenih da se brane sa slobode i zabranio im prilaženje svedocima i komunikaciju sa njima. Sumnjiče se za građenje bez građevinske dozvole, što su na saslušanju negirali. Tužilaštvo je tražilo pritvor zbog mogućeg uništavanja dokaza i ponavljanja dela.",
+   "url": "https://n1info.rs/vesti/vlasnici-milenijum-tima-pusteni-da-se-brane-sa-slobode/",
+   "id": "v1253"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "N1 / Sto plus",
+   "kategorija": "izbori",
+   "naslov": "Novi Pazar: na pet biračkih mesta glasanje nije počelo jer članovi odbora nisu došli",
+   "red": 84,
+   "sazetak": "Reč je o selima Vidovo, Doljani, Vitoš, Žunjeviće i Krće, kaže predsednik Gradske izborne komisije Ahmedin Binjoš. O tim mestima odlučiće RIK. Do 14 časova u Novom Pazaru glasalo je 7,3 odsto birača.",
+   "url": "https://n1info.rs/vesti/na-pet-birackih-mesta-u-novom-pazaru-glasanje-nije-ni-pocelo-predsednik-i-clanovi-odbora-nisu-dosli/",
+   "id": "v1254"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Razglas / CRTA",
+   "kategorija": "izbori",
+   "naslov": "CRTA: bez pritisaka na birače i bez većih incidenata do 16 časova",
+   "red": 82,
+   "sazetak": "Fotografisanje listića zabeleženo je u pojedinačnim slučajevima, na deset puta manje biračkih mesta nego 25. oktobra. UV lampa nije dosledno korišćena na devet odsto mesta. Pritisci su u oktobru do istog časa zabeleženi na 29 odsto biračkih mesta.",
+   "url": "https://razglas-news.com/2026/12/27/crta-do-16h-izaslo-249-odsto-biraca-fotografisanje-listica-u-pojedinim-slucajevima/",
+   "id": "v1255"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Vreme",
+   "kategorija": "izbori",
+   "naslov": "Izostanak članova biračkih odbora otežava glasanje van biračkog mesta",
+   "red": 74,
+   "sazetak": "Za takvo glasanje potrebno je najmanje pet članova odbora. U Kragujevcu ga na nekim mestima neće biti, a problem je prijavljen i u Novom Sadu. Misija Kreni-promeni navodi da izostaju pre svega članovi iz redova SNS-a, koji na ovim izborima ne učestvuje.",
+   "url": "https://vreme.com/izbori-2026/izostanak-clanova-odbora-iz-sns-a-otezava-glasanje-van-birackog-mesta/",
+   "id": "v1256"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu imenovala Dušana Đurkovića za v.d. direktora „Jugoimport – SDPR”",
+   "red": 70,
+   "sazetak": "Dužnost preuzima 31. decembra. Zamenjuje Jugoslava Petkovića, koji je na čelo državnog preduzeća za trgovinu oružjem prvi put imenovan 2012. i kome 30. decembra ističe mandat. Đurković je do sada u istom preduzeću vodio pravne poslove i ljudske resurse.",
+   "url": "https://vreme.com/vesti/ko-je-dusan-djurkovic-novi-v-d-direktora-jugoimport-sdpr-a/",
+   "id": "v1257"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Studenti",
+   "kategorija": "izbori",
+   "naslov": "Podaci Studentskog pokreta: u većini gradova u inostranstvu do 16 časova glasalo više od 60 odsto birača",
+   "red": 66,
+   "sazetak": "Prema uzorku Grupe građana „Studenti ponovo pobeđuju”, do 16 časova u Abu Dabiju je glasalo 83,9 odsto, u Briselu 78,1, u Berlinu 68,8, a u Parizu 64,7 odsto. Podaci nisu zvanični; objavio ih je štab jednog od kandidata.",
+   "url": "https://studenti.org.rs/vesti/dijaspora-predsednicki/",
+   "id": "v1258"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Alta banka u stečaju: isplaćeno 318,79 miliona evra osiguranih depozita",
+   "red": 60,
+   "sazetak": "Banka Poštanska štedionica objavila je da je do 26. decembra u 15 časova novac dobilo 26.887 deponenata, odnosno da je isplaćeno 93,79 odsto raspoloživih osiguranih depozita. Sredstva je obezbedila Agencija za osiguranje depozita.",
+   "url": "https://insajder.net/prenosimo/postanska-stedionica-isplatila-klijentima-alta-banke-31879-miliona-evra-9379-osiguranih-depozita",
+   "id": "v1259"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Insajder",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: struju dobilo 1.811 od 2.464 objekta, oko 270 stranih radnika odlazi u Indiju",
+   "red": 55,
+   "sazetak": "Gradski sekretar Darko Glavaš očekuje da tužilac 28. decembra dozvoli početak sanacije u crvenoj zoni, gde je uništeno devet trafostanica. Let za Indiju najavljen je za 27. decembar uveče.",
+   "url": "https://insajder.net/prenosimo/glavas-strani-drzavljani-veceras-sa-sajma-organizovanim-letom-odlaze-u-indiju",
+   "id": "v1260"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Insajder",
+   "kategorija": "izbori",
+   "naslov": "ODIHR: preliminarna ocena predsedničkih izbora 28. decembra",
+   "red": 50,
+   "sazetak": "Šef misije Oven Marfi rekao je da izborni dan prati 200 kratkoročnih posmatrača, uz 28 dugoročnih i 14 analitičara. Pridružuju im se delegacije Parlamentarne skupštine Saveta Evrope i Evropskog parlamenta.",
+   "url": "https://insajder.net/prenosimo/sef-misije-odihr-a-izbore-u-srbiji-posmatra-200-kratkorocnih-posmatraca-preliminarne-ocene-sutra",
+   "id": "v1261"
+  },
+  {
    "datum": "2026-12-26",
    "izvor": "N1",
    "kategorija": "izbori",
@@ -70,6 +170,16 @@
    "sazetak": "U subotu se glasa u Brazilu, Irskoj, Kanadi, Portugaliji, SAD i Velikoj Britaniji, a u preostale 33 države u nedelju. Biračka mesta otvorena su od 7 do 20 časova po lokalnom vremenu.",
    "url": "https://n1info.rs/vesti/vec-pocelo-glasanje-gradjani-srbije-u-sest-drzava-biraju-predsednika/",
    "id": "v1222"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "Danas / VJT u Kraljevu",
+   "kategorija": "hapsenje",
+   "naslov": "Vrnjačka Banja: zadržani direktor Sportskog centra i pomoćnik zbog 62 fiktivna ugovora",
+   "red": 89,
+   "sazetak": "Tužilaštvo sumnja da su D.R. i A.B. od 2022. do 2024. ugovarali usluge koje nisu obavljene i sebi i drugima pribavili oko 39,5 miliona dinara. Još pet osoba, među njima zaposleni I.G. i četvoro vlasnika firmi, sumnjiči se za pranje novca.",
+   "url": "https://www.danas.rs/vesti/drustvo/uhapsen-direktor-sc-vrnjacka-banja/",
+   "id": "v1262"
   },
   {
    "datum": "2026-12-26",
@@ -153,6 +263,16 @@
   },
   {
    "datum": "2026-12-26",
+   "izvor": "Danas",
+   "kategorija": "institucije",
+   "naslov": "Vlada razrešila šest članova Saveta Medicinskog fakulteta u Beogradu",
+   "red": 56,
+   "sazetak": "Reč je o predstavnicima osnivača, koji su razrešeni na lični zahtev, prema odluci objavljenoj u „Službenom glasniku”. Marko Lens, ranije razrešen iz istog Saveta, na lični zahtev napustio je i Etički odbor Srbije.",
+   "url": "https://www.danas.rs/vesti/drustvo/vlada-srbije-razresila-sest-clanova-saveta-medicinskog-fakulteta-u-beogradu/",
+   "id": "v1263"
+  },
+  {
+   "datum": "2026-12-26",
    "izvor": "N1 / FoNet",
    "kategorija": "institucije",
    "naslov": "Šćepanović: umesto Ministarstva prosvete moguća dva ministarstva",
@@ -173,6 +293,16 @@
   },
   {
    "datum": "2026-12-26",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Novi Sad: SNP otkazao salu, učenici Jovine gimnazije održali akademiju ispred pozorišta",
+   "red": 53,
+   "sazetak": "Roditelji navode da je direktor Srpskog narodnog pozorišta Željko Andrić odobrio salu pa odustao dan pre programa, uz obrazloženje da organizator nije uprava gimnazije. Otkazivanje smatraju političkim obračunom sa učenicima. U izvoru nema odgovora pozorišta.",
+   "url": "https://vreme.com/drustvo/direktor-snp-otkazao-ucenicima-jovine-gimnazije-ranije-dogovorenu-akademiju/",
+   "id": "v1264"
+  },
+  {
+   "datum": "2026-12-26",
    "izvor": "N1",
    "kategorija": "izbori",
    "naslov": "CRTA: više od 1.000 posmatrača na 500 biračkih mesta u nedelju",
@@ -180,6 +310,16 @@
    "sazetak": "Posmatrači će pratiti predsedničke izbore od pripreme biračkih mesta do objave rezultata na njima. Konferencije su najavljene za 11, 16.30 i 21.30 časova.",
    "url": "https://n1info.rs/vesti/crta-vise-od-hiljadu-nasih-posmatraca-na-predsednickim-izborima-u-nedelju/",
    "id": "v1249"
+  },
+  {
+   "datum": "2026-12-26",
+   "izvor": "Danas",
+   "kategorija": "mediji",
+   "naslov": "Podneta dopuna prijave protiv Dragana J. Vučićevića zbog pisma iz pritvora",
+   "red": 48,
+   "sazetak": "Advokat Ivan S. Petrović, koji zastupa 97 građana, tvrdi da se objavljenim pismom zastrašuju svedoci i traži stroži nadzor komunikacije iz pritvora. Vučićević u pismu navodi da je postupak politički motivisan. Tužilaštvo i sud se u izvoru nisu oglasili.",
+   "url": "https://www.danas.rs/vesti/drustvo/podneta-dopuna-prijave-protiv-vucicevica/",
+   "id": "v1265"
   },
   {
    "datum": "2026-12-25",
@@ -12615,15 +12755,32 @@
     "https://n1info.rs/vesti/pocelo-stampanje-glasackih-listica-za-predsednicke-izbore-evo-kako-izgledaju/",
     "https://n1info.rs/vesti/rik-usvojio-uputstvo-o-glasanju-van-birackog-mesta/",
     "https://nova.rs/vesti/politika/rik-utvrdio-konacan-broj-biraca-za-predsednicke-izbore/",
-    "https://n1info.rs/vesti/vec-pocelo-glasanje-gradjani-srbije-u-sest-drzava-biraju-predsednika/"
+    "https://n1info.rs/vesti/vec-pocelo-glasanje-gradjani-srbije-u-sest-drzava-biraju-predsednika/",
+    "https://n1info.rs/vesti/rik-objavio-izlaznost-do-16-casova-kolika-je-razlika-u-odnosu-na-prethodne-izbore/",
+    "https://n1info.rs/vesti/na-pet-birackih-mesta-u-novom-pazaru-glasanje-nije-ni-pocelo-predsednik-i-clanovi-odbora-nisu-dosli/",
+    "https://razglas-news.com/2026/12/27/crta-do-16h-izaslo-249-odsto-biraca-fotografisanje-listica-u-pojedinim-slucajevima/"
    ],
    "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija).",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo jer članovi odbora nisu došli; o njima odlučuje RIK. CRTA do 16 časova nije zabeležila pritiske na birače ni veće incidente. Birališta se zatvaraju u 20 časova.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 90,
-   "status": "najavljeno",
+   "status": "zvanicno",
    "tip": "izbori",
    "id": "h119"
+  },
+  {
+   "datum": "2026-12-26",
+   "iznos": "≈ 39,5 mil. RSD",
+   "izvori": [
+    "https://www.danas.rs/vesti/drustvo/uhapsen-direktor-sc-vrnjacka-banja/"
+   ],
+   "naslov": "Vrnjačka Banja: zadržani direktor Sportskog centra i još šest osumnjičenih zbog fiktivnih ugovora",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Kraljevu određeno je zadržavanje direktoru Sportskog centra D.R, pomoćniku A.B. i zaposlenom I.G. Uhapšeni su i radi saslušanja dovedeni i vlasnici firmi N.D, N.S, M.V. i N.V. Tužilaštvo sumnja da su direktor i pomoćnik od početka 2022. do kraja 2024. zaključili 62 fiktivna ugovora za sportske manifestacije, a da su vlasnici firmi podizali uplaćeni novac, zadržavali deset odsto i ostatak vraćali I.G. Direktor i pomoćnik sumnjiče se za zloupotrebu službenog položaja, a ostalih pet osoba za pranje novca. Hapšenje ne znači da je krivica utvrđena.",
+   "osobe": "D.R. · A.B. · I.G. · Sportski centar Vrnjačka Banja · VJT u Kraljevu",
+   "red": 86,
+   "status": "zvanicno",
+   "tip": "hapsenje",
+   "id": "h165"
   },
   {
    "datum": "2026-12-26",
@@ -12840,6 +12997,7 @@
   {
    "datum": "2026-12-23",
    "izvori": [
+    "https://n1info.rs/vesti/vlasnici-milenijum-tima-pusteni-da-se-brane-sa-slobode/",
     "https://trece.ojt.rs/aktuelnosti/28063/",
     "https://vreme.com/vesti/milenijum-tim-novo-saopstenje-saslusanje/",
     "https://insajder.net/prenosimo/trece-ojt-odredeno-zadrzavanje-i-ivanu-bosnjaku",
@@ -12856,8 +13014,8 @@
     "https://trece.ojt.rs/aktuelnosti/27156/",
     "https://trece.ojt.rs/aktuelnosti/27240/"
    ],
-   "naslov": "Hotel „Jugoslavija”: zadržana trojica iz „Milenijum tima” i „Denjub Riversajda” zbog gradnje bez dozvole",
-   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Prema kompaniji, sva trojica treba da budu izvedena pred tužioca 25. decembra. O prigovoru VJT na vraćanje predmeta Trećem OJT, prema „Vremenu”, odlučuje Vrhovno javno tužilaštvo. 25. dec: trojica su saslušana i negirala su krivično delo; Treće OJT predložilo je pritvor zbog mogućeg uništavanja dokaza i ponavljanja dela. Zadržavanje ne znači da je krivica utvrđena.",
+   "naslov": "Hotel „Jugoslavija”: trojica iz „Milenijum tima” i „Denjub Riversajda” brane se sa slobode zbog gradnje bez dozvole",
+   "opis": "Treće osnovno javno tužilaštvo u Beogradu vodi istragu zbog sumnje na građenje bez građevinske dozvole (čl. 219a KZ) na lokaciji nekadašnjeg Hotela „Jugoslavija” i naložilo je policiji lišenje slobode trojice odgovornih iz „Milenijum tima” i „Denjub Riversajda”. Osumnjičeni su podneli zahteve za izuzeće tužilaca i veštaka. Ministarstvo građevinarstva je 10. nov odbacilo kao nepotpun zahtev za dozvolu za prvu fazu. Kompanija tvrdi da trojica nisu uhapšena niti zadržana, već su dali izjavu policiji i pušteni. 11. nov: VJT u Beogradu saopštilo je da je zatražilo spise i izjašnjenje glavnog tužioca Trećeg OJT povodom zahteva S.V. za njegovo izuzeće i da će odlučiti u najkraćem roku. 12. nov: odbrana podnela novu dopunu zahteva za izuzeće; Treće OJT ocenjuje da se postupak odugovlači i traži od VJT hitnu odluku. 13. nov: VJT je izuzelo glavnu tužiteljku Ivanu Stojiljković Pomorišku i predmet poverilo Prvom OJT; Treće OJT ocenjuje odluku kao nezakonitu. 26. nov: Apelaciono javno tužilaštvo saopštilo je da Treće OJT ostaje nadležno. 4. dec: prema „Vremenu”, VJT je izuzelo sve tužioce Trećeg OJT i predmet poverilo Prvom OJT. 23. dec: po nalogu Trećeg OJT policija je S.V. i A.Đ. odredila zadržavanje do 48 sati, a I.B. nije dostupan organima gonjenja. Kompanija tvrdi da nema zakonskog osnova za hapšenje, da Treće OJT zbog izuzeća ne može da vodi postupak i da je Bošnjak na službenom putu. 24. dec: Bošnjak se, prema kompaniji, vratio sa puta i javio nadležnima, a Treće OJT saopštilo je da je i I.B. određeno zadržavanje do 48 sati. Prema kompaniji, sva trojica treba da budu izvedena pred tužioca 25. decembra. O prigovoru VJT na vraćanje predmeta Trećem OJT, prema „Vremenu”, odlučuje Vrhovno javno tužilaštvo. 25. dec: trojica su saslušana i negirala su krivično delo; Treće OJT predložilo je pritvor zbog mogućeg uništavanja dokaza i ponavljanja dela. Treći osnovni sud odbio je predlog za pritvor, što je objavljeno 27. decembra; trojica se brane sa slobode, uz zabranu prilaženja svedocima i komunikacije sa njima. Zadržavanje ne znači da je krivica utvrđena.",
    "osobe": "Stojan Vujko · Ivan Bošnjak · Andreja Đulić · „Milenijum tim” · „Denjub Riversajd” · Treće OJT u Beogradu",
    "red": 90,
    "status": "zvanicno",
@@ -16010,6 +16168,20 @@
    "status": "zakazana",
    "telo": "Odbor za kulturu i informisanje",
    "id": "s50"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28",
+    "https://www.parlament.gov.rs/sednica.54573.941.html"
+   ],
+   "naslov": "Javno slušanje o kampu u Pionirskom parku („Ćacilend”)",
+   "odluke": [],
+   "opis": "Zakazano za 15 časova u Domu Narodne skupštine. Tema su primena propisa, bezbednosni i drugi rizici i zaštita javnog interesa.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za odbranu i unutrašnje poslove",
+   "id": "s52"
   },
   {
    "datum": "2026-12-24",
