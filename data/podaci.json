@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-27T17:12+00:00",
+ "generisano": "2026-12-28T07:55+00:00",
  "stanje": {
-  "azurirano": "2026-12-27",
+  "azurirano": "2026-12-28",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -11,20 +11,23 @@
    "kandidati": [
     {
      "ime": "Bogoljub Karić",
-     "lista": "Pokret snaga Srbije"
+     "lista": "Pokret snaga Srbije",
+     "procenat": 4.19
     },
     {
      "ime": "Ivica Dačić",
-     "lista": "Koalicija „Ivica Dačić – Nema predaje, živela Srbija” (SPS, Jedinstvena Srbija, Zeleni Srbije)"
+     "lista": "Koalicija „Ivica Dačić – Nema predaje, živela Srbija” (SPS, Jedinstvena Srbija, Zeleni Srbije)",
+     "procenat": 8.51
     },
     {
      "ime": "Radomir Saičić",
      "lista": "Grupa građana „Studenti ponovo pobeđuju”",
+     "procenat": 84.75,
      "studenti": true
     }
    ],
-   "napomena": "Glasanje je u toku do 20 časova; do 16 časova glasalo je 24,98% birača (RIK, bez Kosova).",
-   "status": "raspisani"
+   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.195 od 8.307 biračkih mesta (28. dec, 8.16).",
+   "status": "zavrseni"
   },
   "procenat": "53,01%",
   "sastav": [
@@ -62,6 +65,66 @@
  },
  "vesti": [
   {
+   "datum": "2026-12-28",
+   "izvor": "RIK",
+   "kategorija": "izbori",
+   "naslov": "Radomir Saičić pobedio u prvom krugu predsedničkih izbora sa 84,75 odsto glasova",
+   "red": 98,
+   "sazetak": "Preliminarni podaci RIK-a od 28. decembra u 8.16 obuhvataju 8.195 od 8.307 biračkih mesta. Saičić ima 1.787.711 glasova, Ivica Dačić 179.426 (8,51 odsto), a Bogoljub Karić 88.344 (4,19 odsto). Glasalo je 2.109.770 birača, oko 33 odsto upisanih na obrađenim mestima.",
+   "url": "https://www.rik.parlament.gov.rs/542645/rezultati/824732/",
+   "id": "v1269"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1 / VJT u Novom Sadu",
+   "kategorija": "hapsenje",
+   "naslov": "Uhapšen direktor JGSP „Novi Sad” Milan Balać zbog sumnje da je vozače slao na mitinge",
+   "red": 93,
+   "sazetak": "Tužilaštvo sumnja da su od aprila 2025. do kraja novembra 2026. vozači po njegovom nalogu izostajali s posla radi političkih skupova, a da im je plata isplaćivana kao da su radili. Šteta po preduzeće procenjena je na 2.878.685 dinara. Određeno mu je zadržavanje do 48 sati.",
+   "url": "https://n1info.rs/vesti/uhapsen-direktor-jgsp-novi-sad-zbog-sumnje-da-je-vozace-slao-na-mitinge-i-angazovao-zamene/",
+   "id": "v1270"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Nova.rs",
+   "kategorija": "korupcija",
+   "naslov": "JTOK formirao predmet o poslovanju Telekoma Srbija od 2018. do 2025.",
+   "red": 84,
+   "sazetak": "Tužilaštvo je portalu potvrdilo da je po dve krivične prijave protiv sadašnjih i bivših rukovodilaca 26. novembra zatražilo provere od SBPOK-a, ali da izveštaj još nije dobilo. Jedan podnosilac tvrdi da je šteta veća od 1,2 milijarde evra. Istraga nije formalno otvorena.",
+   "url": "https://nova.rs/vesti/biznis/saznajemo-tuzilastvo-za-organizovani-kriminal-formiralo-predmet-o-poslovanju-telekoma-sbpok-proverava-navode-o-visemilionskoj-steti/",
+   "id": "v1271"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "JTOK: policija nije postupala po sedam zahteva u istrazi o pruzi Novi Sad – granica sa Mađarskom",
+   "red": 78,
+   "sazetak": "Tužilaštvo navodi da su direktor policije, direktorka Poreske uprave i direktor Uprave za sprečavanje pranja novca u septembru 2025. povukli saglasnost za rad svojih ljudi u Udarnoj grupi, koja je zato prestala sa radom. Time osporava navode direktorke Poreske uprave. Nova grupa formirana je 30. novembra 2026.",
+   "url": "https://radar.nova.rs/drustvo/tok-demantuje-navode-direktorke-poreske-uprave/",
+   "id": "v1272"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1 / Takt",
+   "kategorija": "izbori",
+   "naslov": "Novi Pazar: privedeni članovi biračkih odbora koji se nisu pojavili na pet biračkih mesta",
+   "red": 72,
+   "sazetak": "Prema portalu Takt, tužilaštvo će posle prikupljanja izjava proceniti da li ima elemenata krivičnog dela ili prekršaja. RIK je u nedelju saopštio da su ta mesta naknadno otvorena.",
+   "url": "https://n1info.rs/vesti/takt-privedeni-clanovi-birackih-odbora-koji-se-nisu-pojavili-na-biralistima-u-novom-pazaru/",
+   "id": "v1273"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTS / Transparentnost Srbija",
+   "kategorija": "korupcija",
+   "naslov": "Nenadić: u 87,5 odsto analiziranih nabavki preduzeća „Ekspo” samo jedna prihvatljiva ponuda",
+   "red": 62,
+   "sazetak": "Uoči sednice pet skupštinskih odbora 29. decembra predstavnik Transparentnosti Srbija kaže da nije poznato koliko je izložba do sada koštala, ni koliko bi koštalo njeno otkazivanje. Navodi da su neki od najvrednijih poslova ugovoreni direktno, bez nadmetanja.",
+   "url": "https://www.rts.rs/lat/vesti/drustvo/6116203/nenadic-ne-znamo-koliko-ekspo-kosta-do-sada-ni-koliko-bi-kostalo-njegovo-otkazivanje.html",
+   "id": "v1274"
+  },
+  {
    "datum": "2026-12-27",
    "izvor": "N1 / RIK",
    "kategorija": "izbori",
@@ -70,6 +133,16 @@
    "sazetak": "Podatak RIK-a odnosi se na Srbiju bez Kosova. Izlaznost je najveća u Beogradu (29,25 odsto), a najmanja u Južnoj i Istočnoj Srbiji (21,39). Na parlamentarnim izborima u oktobru do 16 časova glasalo je 56,38 odsto, a na predsedničkim 2022. godine 41,56. Birališta su otvorena do 20 časova.",
    "url": "https://n1info.rs/vesti/rik-objavio-izlaznost-do-16-casova-kolika-je-razlika-u-odnosu-na-prethodne-izbore/",
    "id": "v1252"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Saičić posle pobede: istu pažnju posvetiću i onima čije poverenje tek treba da steknem",
+   "red": 94,
+   "sazetak": "U izbornom štabu rekao je da želi zemlju u kojoj pred zakonom jednako vredi reč svakog čoveka. Susednim državama poručio je da će u Srbiji imati sagovornika i o najtežim pitanjima, a Srbima u regionu da će Srbija dosledno brinuti o njihovim pravima.",
+   "url": "https://n1info.rs/vesti/govor-saicica-nakon-pobede-na-izborima/",
+   "id": "v1275"
   },
   {
    "datum": "2026-12-27",
@@ -103,6 +176,26 @@
   },
   {
    "datum": "2026-12-27",
+   "izvor": "RTS",
+   "kategorija": "izbori",
+   "naslov": "Vučić čestitao Saičiću: „Legalitet imaju”, o legitimitetu neka zaključe građani",
+   "red": 77,
+   "sazetak": "Predsednik SNS, koji nije imao kandidata, procenio je izlaznost na 34,1 odsto i naveo da je Studentski pokret dobio između 480.000 i 500.000 glasova manje nego u oktobru. Rekao je da će SNS poštovati Ustav i zakon.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6116107/aleksandar-vucic-predsednicki-izbori-cestitao-saicicu-legalitet-legitimitet.html",
+   "id": "v1276"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "N1 / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Bakić: Vlada najverovatnije 15. ili 20. januara, a svakako do kraja meseca",
+   "red": 76,
+   "sazetak": "Šef poslaničke grupe Studentske liste rekao je i da će vodeći ljudi bivšeg režima biti pred sudovima. Na pitanje novinara odgovorio je da očekuje hapšenje Aleksandra Vučića; to je njegova izjava, a ne najava tužilaštva.",
+   "url": "https://n1info.rs/vesti/jovo-bakic-nakon-proglasenja-pobede-saicica-ocekujem-hapsenje-vucica/",
+   "id": "v1277"
+  },
+  {
+   "datum": "2026-12-27",
    "izvor": "Vreme",
    "kategorija": "izbori",
    "naslov": "Izostanak članova biračkih odbora otežava glasanje van biračkog mesta",
@@ -113,6 +206,26 @@
   },
   {
    "datum": "2026-12-27",
+   "izvor": "Danas / CRTA",
+   "kategorija": "izbori",
+   "naslov": "Izlaznost od oko 33 odsto najniža na predsedničkim izborima od 1990. godine",
+   "red": 73,
+   "sazetak": "CRTA je izlaznost procenila na 33,2 odsto. Do sada najniža bila je 38,8 odsto, u novembru 2003, kada izbori zbog tadašnjeg cenzusa nisu uspeli. Cenzus je ukinut 2004, pa niska izlaznost ne utiče na važenje izbora.",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/istorijski-niska-izlaznost-na-izbore-predsednicki-izbori/",
+   "id": "v1278"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Razglas",
+   "kategorija": "izbori",
+   "naslov": "Novi Sad: oko 150 korisnika Gerontološkog centra ostalo bez glasanja van biračkog mesta",
+   "red": 71,
+   "sazetak": "Birački odbor ocenio je da nema dovoljno članova da izađe na teren. Studenti ETF-a traže da se ispita odgovornost članova odbora koje su predložili SNS ili načelnici opštinskih uprava, a koji nisu došli.",
+   "url": "https://razglas-news.com/2026/12/27/zbog-nedostatka-clanova-birackog-odbora-i-nove-procedure-150-korisnika-gerontoloskog-centra-u-novom-sadu-nije-moglo-da-glasa/",
+   "id": "v1280"
+  },
+  {
+   "datum": "2026-12-27",
    "izvor": "Vreme",
    "kategorija": "institucije",
    "naslov": "Vlada u tehničkom mandatu imenovala Dušana Đurkovića za v.d. direktora „Jugoimport – SDPR”",
@@ -120,6 +233,16 @@
    "sazetak": "Dužnost preuzima 31. decembra. Zamenjuje Jugoslava Petkovića, koji je na čelo državnog preduzeća za trgovinu oružjem prvi put imenovan 2012. i kome 30. decembra ističe mandat. Đurković je do sada u istom preduzeću vodio pravne poslove i ljudske resurse.",
    "url": "https://vreme.com/vesti/ko-je-dusan-djurkovic-novi-v-d-direktora-jugoimport-sdpr-a/",
    "id": "v1257"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Fon der Lajen, Dodik i Karić među onima koji su čestitali Saičiću",
+   "red": 68,
+   "sazetak": "Predsednica Evropske komisije poručila je da su građani potvrdili snažan mandat Studentske liste. Čestitke su uputili i komesarka za proširenje Marta Kos i ambasada Kanade u Srbiji.",
+   "url": "https://n1info.rs/vesti/ko-je-sve-cestitao-saicicu/",
+   "id": "v1279"
   },
   {
    "datum": "2026-12-27",
@@ -150,6 +273,16 @@
    "sazetak": "Banka Poštanska štedionica objavila je da je do 26. decembra u 15 časova novac dobilo 26.887 deponenata, odnosno da je isplaćeno 93,79 odsto raspoloživih osiguranih depozita. Sredstva je obezbedila Agencija za osiguranje depozita.",
    "url": "https://insajder.net/prenosimo/postanska-stedionica-isplatila-klijentima-alta-banke-31879-miliona-evra-9379-osiguranih-depozita",
    "id": "v1259"
+  },
+  {
+   "datum": "2026-12-27",
+   "izvor": "Razglas / ANEM",
+   "kategorija": "mediji",
+   "naslov": "ANEM: bez prijavljenih napada na novinare na dan predsedničkih izbora",
+   "red": 56,
+   "sazetak": "Podatak se odnosi na period do 19 časova. U oktobru, uoči i na dan parlamentarnih izbora, zabeleženo je 39 napada, pretnji i drugih ugrožavanja novinara i aktivista, a tokom decembra sedam.",
+   "url": "https://razglas-news.com/2026/12/27/anem-ovo-je-melem-bez-napada-na-novinare-i-aktiviste-tokom-glasanja-na-predsednickim-izborima/",
+   "id": "v1281"
   },
   {
    "datum": "2026-12-27",
@@ -12745,6 +12878,35 @@
  "hronika": [
   {
    "datum": "2026-12-28",
+   "iznos": "≈ 2,88 mil. RSD",
+   "izvori": [
+    "https://n1info.rs/vesti/uhapsen-direktor-jgsp-novi-sad-zbog-sumnje-da-je-vozace-slao-na-mitinge-i-angazovao-zamene/",
+    "https://razglas-news.com/2026/12/28/uhapsen-direktor-jgsp-novi-sad-milan-balac-zbog-sumnje-na-zloupotrebu-sluzbenog-polozaja/"
+   ],
+   "naslov": "Uhapšen direktor JGSP „Novi Sad” Milan Balać zbog odlaska vozača na političke skupove",
+   "opis": "Po odobrenju Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu određeno mu je zadržavanje do 48 sati zbog sumnje na produženu zloupotrebu službenog položaja. Tužilaštvo sumnja da je od aprila 2025. do kraja novembra 2026. vozačima nalagao da izostaju s posla radi odlaska na političke skupove i mitinge, dok im je plata isplaćivana kao da su radili. Zamenskim vozačima deo rada plaćen je kao prekovremeni, a evidencije su, prema sumnji, menjane da se to prikrije. Vozači su tako stekli korist od 1.482.638 dinara. Hapšenje ne znači da je krivica utvrđena.",
+   "osobe": "Milan Balać · JGSP „Novi Sad” · VJT u Novom Sadu",
+   "red": 88,
+   "status": "zvanicno",
+   "tip": "hapsenje",
+   "id": "h166"
+  },
+  {
+   "datum": "2026-12-28",
+   "iznos": "> 1,2 mlrd. € (navod podnosioca)",
+   "izvori": [
+    "https://nova.rs/vesti/biznis/saznajemo-tuzilastvo-za-organizovani-kriminal-formiralo-predmet-o-poslovanju-telekoma-sbpok-proverava-navode-o-visemilionskoj-steti/"
+   ],
+   "naslov": "JTOK formirao predmet po dve krivične prijave o poslovanju Telekoma Srbija",
+   "opis": "Tužilaštvo je potvrdilo portalu Nova.rs da je 26. novembra zatražilo od SBPOK-a provere o poslovanju od 2018. do 2025. i da izveštaj još nije dobilo. Penzionisani poreski inspektor Duško Vuksanović prijavio je 25. novembra Aleksandra Vučića, Anu Brnabić, Predraga Ćulibrka i Vladimira Lučića; tvrdi da je šteta veća od 1,2 milijarde evra. Drugu prijavu, protiv Lučića i članova Izvršnog odbora, podneo je Nenad Milanović iz kompanije Cake.com. Zvanično je samo formiranje predmeta; iznos i optužbe su navodi podnosilaca, a istraga nije otvorena.",
+   "osobe": "Telekom Srbija · Vladimir Lučić · Predrag Ćulibrk · Aleksandar Vučić · Ana Brnabić · Duško Vuksanović · Nenad Milanović · JTOK · SBPOK",
+   "red": 76,
+   "status": "zvanicno",
+   "tip": "prijava",
+   "id": "h167"
+  },
+  {
+   "datum": "2026-12-28",
    "izvori": [
     "https://www.parlament.gov.rs/sednica.54573.941.html",
     "https://www.danas.rs/vesti/politika/javno-slusanje-o-cacilendu-zakazano-u-skupstini/"
@@ -12760,6 +12922,10 @@
   {
    "datum": "2026-12-27",
    "izvori": [
+    "https://www.rik.parlament.gov.rs/542645/rezultati/824732/",
+    "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6116047/radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-slavlje-u-stabu-studenti-ponovo-pobedjuju.html",
+    "https://www.danas.rs/vesti/politika/izbori26/istorijski-niska-izlaznost-na-izbore-predsednicki-izbori/",
+    "https://n1info.rs/vesti/takt-privedeni-clanovi-birackih-odbora-koji-se-nisu-pojavili-na-biralistima-u-novom-pazaru/",
     "https://www.rts.rs/lat/vesti/politika/6092765/cupic-skupstina-predsednicki-izbori.html",
     "https://www.rtv.rs/sr_lat/politika/izbori-za-predsednika-republike-predlozi-kandidata-najkasnije-20-dana-pre-glasanja_1761562.html",
     "https://studenti.org.rs/vesti/nas_predsednik/",
@@ -12790,10 +12956,10 @@
     "https://n1info.rs/vesti/na-pet-birackih-mesta-u-novom-pazaru-glasanje-nije-ni-pocelo-predsednik-i-clanovi-odbora-nisu-dosli/",
     "https://razglas-news.com/2026/12/27/crta-do-16h-izaslo-249-odsto-biraca-fotografisanje-listica-u-pojedinim-slucajevima/"
    ],
-   "naslov": "Izbori za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo jer članovi odbora nisu došli; o njima odlučuje RIK. CRTA do 16 časova nije zabeležila pritiske na birače ni veće incidente. Birališta se zatvaraju u 20 časova.",
+   "naslov": "Radomir Saičić pobedio na izborima za predsednika Republike",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo na vreme jer članovi odbora nisu došli; RIK je saopštio da su mesta naknadno otvorena, a prema portalu Takt članovi odbora su privedeni radi izjava. CRTA nije zabeležila pritiske na birače ni veće incidente. Radomir Saičić pobedio je u prvom krugu. Prema preliminarnim podacima RIK-a od 28. decembra u 8.16, sa 8.195 od 8.307 biračkih mesta, osvojio je 84,75 odsto (1.787.711 glasova), Ivica Dačić 8,51, a Bogoljub Karić 4,19 odsto. Glasalo je oko 33 odsto birača, najmanje na predsedničkim izborima od 1990. godine. Karić i Aleksandar Vučić čestitali su Saičiću. Konačne rezultate RIK još nije proglasio.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
-   "red": 90,
+   "red": 99,
    "status": "zvanicno",
    "tip": "izbori",
    "id": "h119"
