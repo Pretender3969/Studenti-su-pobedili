@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-28T07:55+00:00",
+ "generisano": "2026-12-28T15:18+00:00",
  "stanje": {
   "azurirano": "2026-12-28",
   "izbori": "2026-10-25",
@@ -12,21 +12,21 @@
     {
      "ime": "Bogoljub Karić",
      "lista": "Pokret snaga Srbije",
-     "procenat": 4.19
+     "procenat": 4.18
     },
     {
      "ime": "Ivica Dačić",
      "lista": "Koalicija „Ivica Dačić – Nema predaje, živela Srbija” (SPS, Jedinstvena Srbija, Zeleni Srbije)",
-     "procenat": 8.51
+     "procenat": 8.49
     },
     {
      "ime": "Radomir Saičić",
      "lista": "Grupa građana „Studenti ponovo pobeđuju”",
-     "procenat": 84.75,
+     "procenat": 84.79,
      "studenti": true
     }
    ],
-   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.195 od 8.307 biračkih mesta (28. dec, 8.16).",
+   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.218 od 8.307 biračkih mesta (28. dec, 15.23).",
    "status": "zavrseni"
   },
   "procenat": "53,01%",
@@ -86,6 +86,26 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "Danas / ODIHR",
+   "kategorija": "izbori",
+   "naslov": "ODIHR: izborni dan miran i uglavnom u skladu sa procedurama, izborna ponuda ograničena",
+   "red": 90,
+   "sazetak": "U preliminarnoj oceni navodi se da su kandidati vodili kampanju pod ravnopravnim uslovima i da su osnovne slobode poštovane. Kao slabosti izdvojeni su politička polarizacija, problemi sa biračkim spiskom i nedovoljna transparentnost finansiranja kampanje.",
+   "url": "https://www.danas.rs/vesti/politika/odihr-predsednicki-izbori-2026-izvestaj/",
+   "id": "v1282"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Insajder",
+   "kategorija": "bezbednost",
+   "naslov": "Skupština: počelo javno slušanje o kampu u Pionirskom parku",
+   "red": 86,
+   "sazetak": "Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup 6. marta 2025. prijavio Miloš Pavlović i da zakon ne ograničava trajanje skupova. Predsednica Odbora Svetlana Stanarević navela je da su, prema dostupnim podacima, izbila četiri požara, da je jedan čovek ranjen i da je zabeleženo najmanje 35 napada, pretnji i ometanja novinara.",
+   "url": "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
+   "id": "v1283"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "Nova.rs",
    "kategorija": "korupcija",
    "naslov": "JTOK formirao predmet o poslovanju Telekoma Srbija od 2018. do 2025.",
@@ -93,6 +113,36 @@
    "sazetak": "Tužilaštvo je portalu potvrdilo da je po dve krivične prijave protiv sadašnjih i bivših rukovodilaca 26. novembra zatražilo provere od SBPOK-a, ali da izveštaj još nije dobilo. Jedan podnosilac tvrdi da je šteta veća od 1,2 milijarde evra. Istraga nije formalno otvorena.",
    "url": "https://nova.rs/vesti/biznis/saznajemo-tuzilastvo-za-organizovani-kriminal-formiralo-predmet-o-poslovanju-telekoma-sbpok-proverava-navode-o-visemilionskoj-steti/",
    "id": "v1271"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Razglas / Raport",
+   "kategorija": "hapsenje",
+   "naslov": "Mediji u BiH: Sud BiH prihvatio predlog za ekstradicioni pritvor Vladimiru Mandiću",
+   "red": 82,
+   "sazetak": "Prema sarajevskom portalu Raport, time počinje postupak izručenja Srbiji, gde se Mandić sumnjiči za zloupotrebu položaja u projektu finansiranom sredstvima EU. Odbrana tvrdi da je reč o političkom progonu i da BiH ne treba da izručuje svog državljanina.",
+   "url": "https://razglas-news.com/2026/12/28/mediji-u-bih-vladimir-mandic-bice-izrucen-srbiji/",
+   "id": "v1284"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTS / OJT u Novom Pazaru",
+   "kategorija": "izbori",
+   "naslov": "Novi Pazar: tužilaštvo formiralo predmet zbog kasnog otvaranja tri biračka mesta",
+   "red": 80,
+   "sazetak": "Reč je o selima Vidovo, Vitoš i Žunjeviće, gde članovi biračkih odbora nisu došli na vreme. Policija je prikupila obaveštenja od trojice predsednika i jednog člana odbora. Tužilaštvo ističe da niko nije priveden.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6116534/ojt-novi-pazar-predsednicki-izbori-biracka-mesta.html",
+   "id": "v1285"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1 / CRTA",
+   "kategorija": "izbori",
+   "naslov": "CRTA: predsednički izbori bez sistematskih nepravilnosti, šest puta manje prijava nego u oktobru",
+   "red": 79,
+   "sazetak": "Posmatračka misija prvi put na izborni dan nije zabeležila napade na novinare, a ni pritiske na članove biračkih odbora. Njena konačna projekcija je 84,7 odsto za Saičića, uz izlaznost od 33,2 odsto.",
+   "url": "https://n1info.rs/vesti/crta-saicic-osvojio-847-odsto-glasova-izbori-bez-nepravilnosti/",
+   "id": "v1286"
   },
   {
    "datum": "2026-12-28",
@@ -106,13 +156,83 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Odbor za obrazovanje nije prihvatio izveštaje o radu Ministarstva prosvete",
+   "red": 76,
+   "sazetak": "Odbijene su informacije za drugi i treći kvartal 2026, a Ministarstvo ima sedam dana da dostavi dopunjene. Prema Razglasu, protiv je glasalo svih deset prisutnih članova. Odbor je podržao i pomeranje roka za imenovanje direktora Kancelarije za informacionu bezbednost na 1. jul 2027.",
+   "url": "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-za-obrazovanje-nije-prihvatio-izvestaje-o-radu-ministarstva-prosvete_1770151.html",
+   "id": "v1287"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTS",
+   "kategorija": "institucije",
+   "naslov": "Reljanović: preispitati svako zapošljavanje na neodređeno u javnom sektoru posle 25. oktobra",
+   "red": 75,
+   "sazetak": "Predsednik skupštinskog Odbora za rad traži i kontrolu diploma, finansijsku kontrolu i proveru tužilaštva. Kaže da se veliki broj dopisa građana odnosi na fiktivno zapošljavanje i otkaze zbog partijske pripadnosti.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6116472/odbor-za-rad-mario-reljanovic.html",
+   "id": "v1288"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "N1 / Takt",
    "kategorija": "izbori",
-   "naslov": "Novi Pazar: privedeni članovi biračkih odbora koji se nisu pojavili na pet biračkih mesta",
+   "naslov": "Novi Pazar: članovi biračkih odbora sa pet biračkih mesta dali izjave policiji",
    "red": 72,
-   "sazetak": "Prema portalu Takt, tužilaštvo će posle prikupljanja izjava proceniti da li ima elemenata krivičnog dela ili prekršaja. RIK je u nedelju saopštio da su ta mesta naknadno otvorena.",
+   "sazetak": "Portal Takt objavio je da su privedeni, ali je tužilaštvo potom saopštilo da niko nije priveden. RIK je u nedelju saopštio da su ta mesta naknadno otvorena.",
    "url": "https://n1info.rs/vesti/takt-privedeni-clanovi-birackih-odbora-koji-se-nisu-pojavili-na-biralistima-u-novom-pazaru/",
    "id": "v1273"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "Sindikat: od januara 900 od 1.100 zaposlenih u RTV-u na minimalnoj zaradi",
+   "red": 70,
+   "sazetak": "Podatak je na sednici Odbora za kulturu izneo Darko Šper iz „Nezavisnosti”. Za oko 200 ljudi na privremenim i povremenim poslovima ugovori su produženi do 31. marta 2027. Uprava razmatra telo koje bi ispitalo uređivačku odgovornost i poslovanje RTV-a u prethodnom periodu.",
+   "url": "https://n1info.rs/vesti/sper-od-januara-900-od-ukupno-1100-zaposlenih-u-rtv-primace-minimalac/",
+   "id": "v1289"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "DS podneo krivičnu prijavu protiv načelnika beogradske Komunalne milicije zbog autobusa sa mitinga SNS",
+   "red": 68,
+   "sazetak": "Prijavljeni su Darko Dujević, gradska sekretarka Sonja Božović Podunavac i drugi zaposleni. DS tvrdi da nisu kažnjavali nepropisno parkirane autobuse u junu i oktobru i da je gradski budžet oštećen za više od milion dinara. Reč je o navodima podnosioca.",
+   "url": "https://n1info.rs/vesti/ds-prijava-protiv-celnika-komunalne-milicije-i-gradskog-sekretarijata-zbog-nekaznjavanja-prekrsaja-tokom-mitinga-sns/",
+   "id": "v1290"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Razglas",
+   "kategorija": "korupcija",
+   "naslov": "Sindikat „Centar”: GSP Beograd bez novca za akontacije, dobavljači podneli tužbe",
+   "red": 66,
+   "sazetak": "Sindikat tvrdi da Grad duguje preduzeću za prevoz putnika i da se dug premošćava menicama, uz trošak do 150 miliona dinara po menici. Upozorava na moguću blokadu računa. U izvoru nema odgovora Grada ni uprave GSP-a.",
+   "url": "https://razglas-news.com/2026/12/28/sindikat-centar-gsp-beograd-pred-blokadom-podnete-tuzbe-dobavljaca-zbog-dugova/",
+   "id": "v1291"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "mediji",
+   "naslov": "Krivična prijava JTOK-u protiv svih osam članova Saveta REM-a",
+   "red": 65,
+   "sazetak": "Podneo ju je Aleksandar Jerković u ime Odbora za kontrolu i opservaciju. Tvrdi da Savet nije nadzirao N1 i Novu S, već je prijave prosleđivao regulatoru u Luksemburgu. Reč je o navodima podnosioca; u izvoru nema odgovora REM-a.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/jerkovic-predao-jtok-u-krivicnu-prijavu-protiv-svih-osam-clanova-saveta-rem-a_1770145.html",
+   "id": "v1292"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Nova.rs",
+   "kategorija": "izbori",
+   "naslov": "Studenti iz Niša: članu biračkog odbora kod Bojnika izbušene gume",
+   "red": 63,
+   "sazetak": "Navode da je u selu Slavnik članu odbora oštećena sva četiri točka i da na tom mestu nije zabeležen nijedan glas. Traže hitnu istragu. U izvoru nema potvrde policije ili tužilaštva.",
+   "url": "https://nova.rs/vesti/politika/studenti-iz-nisa-upozorili-na-zastrasivanje-clana-birackog-odbora-u-bojniku/",
+   "id": "v1293"
   },
   {
    "datum": "2026-12-28",
@@ -123,6 +243,36 @@
    "sazetak": "Uoči sednice pet skupštinskih odbora 29. decembra predstavnik Transparentnosti Srbija kaže da nije poznato koliko je izložba do sada koštala, ni koliko bi koštalo njeno otkazivanje. Navodi da su neki od najvrednijih poslova ugovoreni direktno, bez nadmetanja.",
    "url": "https://www.rts.rs/lat/vesti/drustvo/6116203/nenadic-ne-znamo-koliko-ekspo-kosta-do-sada-ni-koliko-bi-kostalo-njegovo-otkazivanje.html",
    "id": "v1274"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Nova.rs / KoSSev",
+   "kategorija": "izbori",
+   "naslov": "Izlaznost birača sa Kosova 3,52 odsto, u oktobru bila 35,49",
+   "red": 61,
+   "sazetak": "Prema preliminarnim podacima RIK-a sa svih 55 biračkih mesta, glasao je 3.301 od 93.654 upisana birača. Saičić je dobio oko 78 odsto glasova, a Dačić 17,69.",
+   "url": "https://nova.rs/vesti/politika/na-kosovu-glasao-svega-3301-birac-za-dva-meseca-izlaznost-sa-3549-pala-na-352-odsto-najvise-glasova-dobio-akademik-saicic/",
+   "id": "v1294"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "Odbor za odbranu posle obilaska Bariča: nedostaju koordinacija i razmena informacija",
+   "red": 59,
+   "sazetak": "Članovi Odbora bili su u Bariču, Mislođinu i Maloj Moštanici 26. decembra. Traže jedinstven sistem za procenu štete, bezbednosne provere i raspodelu pomoći i navode da nisu dobili podatke o načinu i rokovima raspodele novčanih donacija.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/skupstinski-odbor-za-odbranu-posle-obilaska-barica-neophodni-brza-reakcija-i-bolja-koordinacija_1770057.html",
+   "id": "v1295"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Sindikat traži ostavke uprave i Upravnog odbora Srpskog narodnog pozorišta",
+   "red": 57,
+   "sazetak": "Navodi da je oko 200 zaposlenih ranije tražilo promene, a da odgovor nisu dobili. Kao noviji povod pominje otkazivanje sale učenicima Jovine gimnazije dan pre akademije. U izvoru nema odgovora pozorišta.",
+   "url": "https://n1info.rs/vesti/sindikat-trazi-ostavke-rukovodstva-i-upravnog-odbora-novosadskog-srpskog-narodnog-pozorista/",
+   "id": "v1296"
   },
   {
    "datum": "2026-12-27",
@@ -12881,10 +13031,11 @@
    "iznos": "≈ 2,88 mil. RSD",
    "izvori": [
     "https://n1info.rs/vesti/uhapsen-direktor-jgsp-novi-sad-zbog-sumnje-da-je-vozace-slao-na-mitinge-i-angazovao-zamene/",
-    "https://razglas-news.com/2026/12/28/uhapsen-direktor-jgsp-novi-sad-milan-balac-zbog-sumnje-na-zloupotrebu-sluzbenog-polozaja/"
+    "https://razglas-news.com/2026/12/28/uhapsen-direktor-jgsp-novi-sad-milan-balac-zbog-sumnje-na-zloupotrebu-sluzbenog-polozaja/",
+    "https://n1info.rs/vesti/micin-hapsenje-milana-balaca-politicki-progon/"
    ],
    "naslov": "Uhapšen direktor JGSP „Novi Sad” Milan Balać zbog odlaska vozača na političke skupove",
-   "opis": "Po odobrenju Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu određeno mu je zadržavanje do 48 sati zbog sumnje na produženu zloupotrebu službenog položaja. Tužilaštvo sumnja da je od aprila 2025. do kraja novembra 2026. vozačima nalagao da izostaju s posla radi odlaska na političke skupove i mitinge, dok im je plata isplaćivana kao da su radili. Zamenskim vozačima deo rada plaćen je kao prekovremeni, a evidencije su, prema sumnji, menjane da se to prikrije. Vozači su tako stekli korist od 1.482.638 dinara. Hapšenje ne znači da je krivica utvrđena.",
+   "opis": "Po odobrenju Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu određeno mu je zadržavanje do 48 sati zbog sumnje na produženu zloupotrebu službenog položaja. Tužilaštvo sumnja da je od aprila 2025. do kraja novembra 2026. vozačima nalagao da izostaju s posla radi odlaska na političke skupove i mitinge, dok im je plata isplaćivana kao da su radili. Zamenskim vozačima deo rada plaćen je kao prekovremeni, a evidencije su, prema sumnji, menjane da se to prikrije. Vozači su tako stekli korist od 1.482.638 dinara. Gradonačelnik Žarko Mićin hapšenje naziva političkim progonom. Hapšenje ne znači da je krivica utvrđena.",
    "osobe": "Milan Balać · JGSP „Novi Sad” · VJT u Novom Sadu",
    "red": 88,
    "status": "zvanicno",
@@ -12908,14 +13059,15 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
     "https://www.parlament.gov.rs/sednica.54573.941.html",
     "https://www.danas.rs/vesti/politika/javno-slusanje-o-cacilendu-zakazano-u-skupstini/"
    ],
    "naslov": "Javno slušanje u Skupštini o kampu u Pionirskom parku („Ćacilend”)",
-   "opis": "Odbor za odbranu i unutrašnje poslove odlučio je 24. decembra da slušanje održi 28. decembra u 15 časova u Domu Narodne skupštine. Tema su primena propisa, bezbednosni i drugi rizici i zaštita javnog interesa u vezi sa kampom od 6. marta 2025. do 25. oktobra 2026. Prema Danasu, biće pozvani ministar policije, novinari, poslanici, nevladine organizacije i uprava Beograda.",
-   "osobe": "Svetlana Stanarević · Odbor za odbranu i unutrašnje poslove",
+   "opis": "Slušanje je počelo 28. decembra posle 15 časova u Domu Narodne skupštine. Predsednica Odbora Svetlana Stanarević rekla je da je kamp postojao od 6. marta 2025. do 25. oktobra 2026. i da treba utvrditi po kom pravnom osnovu je prostor korišćen. Prema podacima koje je iznela, izbila su četiri požara, jedan čovek je ranjen iz vatrenog oružja, a novinarska udruženja evidentirala su najmanje 35 napada, pretnji i ometanja novinara. Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup prijavio Miloš Pavlović, da zakon ne ograničava trajanje skupova i da je reč o političkom, a ne policijskom pitanju. Ivan Dimitrijević sa Fakulteta bezbednosti naveo je da su institucije od prvog dana znale za rizike.",
+   "osobe": "Svetlana Stanarević · Ivica Dačić · Dragan Vasiljević · Ivan Dimitrijević · Odbor za odbranu i unutrašnje poslove",
    "red": 60,
-   "status": "najavljeno",
+   "status": "zvanicno",
    "tip": "korak",
    "id": "h156"
   },
@@ -12957,7 +13109,7 @@
     "https://razglas-news.com/2026/12/27/crta-do-16h-izaslo-249-odsto-biraca-fotografisanje-listica-u-pojedinim-slucajevima/"
    ],
    "naslov": "Radomir Saičić pobedio na izborima za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo na vreme jer članovi odbora nisu došli; RIK je saopštio da su mesta naknadno otvorena, a prema portalu Takt članovi odbora su privedeni radi izjava. CRTA nije zabeležila pritiske na birače ni veće incidente. Radomir Saičić pobedio je u prvom krugu. Prema preliminarnim podacima RIK-a od 28. decembra u 8.16, sa 8.195 od 8.307 biračkih mesta, osvojio je 84,75 odsto (1.787.711 glasova), Ivica Dačić 8,51, a Bogoljub Karić 4,19 odsto. Glasalo je oko 33 odsto birača, najmanje na predsedničkim izborima od 1990. godine. Karić i Aleksandar Vučić čestitali su Saičiću. Konačne rezultate RIK još nije proglasio.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo na vreme jer članovi odbora nisu došli; RIK je saopštio da su mesta naknadno otvorena, a tužilaštvo je 28. decembra formiralo predmet zbog kasnog otvaranja tri mesta i navelo da niko nije priveden. CRTA nije zabeležila pritiske na birače ni veće incidente. Radomir Saičić pobedio je u prvom krugu. Prema preliminarnim podacima RIK-a od 28. decembra u 15.23, sa 8.218 od 8.307 biračkih mesta, osvojio je 84,79 odsto (1.795.027 glasova), Ivica Dačić 8,49, a Bogoljub Karić 4,18 odsto. ODIHR je izborni dan ocenio kao miran i uglavnom u skladu sa procedurama. Glasalo je oko 33 odsto birača, najmanje na predsedničkim izborima od 1990. godine. Karić i Aleksandar Vučić čestitali su Saičiću. Konačne rezultate RIK još nije proglasio.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 99,
    "status": "zvanicno",
@@ -13897,10 +14049,11 @@
     "https://n1info.rs/vesti/uhapsen-vladimir-mandic/",
     "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
     "https://www.rts.rs/lat/vesti/region/6104263/vladimir-mandic-uhapsen-u-istocnom-sarajevu.html",
-    "https://www.rtv.rs/sr_lat/hronika/tuzilastvo-bih-smatra-da-postoje-uslovi-za-izrucenje-vladimira-mandica-srbiji_1769435.html"
+    "https://www.rtv.rs/sr_lat/hronika/tuzilastvo-bih-smatra-da-postoje-uslovi-za-izrucenje-vladimira-mandica-srbiji_1769435.html",
+    "https://razglas-news.com/2026/12/28/mediji-u-bih-vladimir-mandic-bice-izrucen-srbiji/"
    ],
    "naslov": "Niš: poternica za vlasnikom firme „Manco plus” Vladimirom Mandićem zbog EU projekta",
-   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak. 25. dec: na ročištu je Tužilaštvo BiH ocenilo da postoje uslovi za izručenje Srbiji, što odbrana osporava; Sud BiH tek treba da odluči o ekstradicionom pritvoru, a o izručenju se odlučuje zasebno.",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak. 25. dec: na ročištu je Tužilaštvo BiH ocenilo da postoje uslovi za izručenje Srbiji, što odbrana osporava; o izručenju se odlučuje zasebno. 28. dec: prema portalu Raport, Sud BiH prihvatio je predlog Tužilaštva BiH za ekstradicioni pritvor, čime počinje postupak izručenja.",
    "osobe": "Vladimir Mandić · „Manco plus” · VJT Niš",
    "red": 60,
    "status": "zvanicno",
@@ -15760,9 +15913,9 @@
    "id": "o22"
   },
   {
-   "azurirano": "2026-12-26",
+   "azurirano": "2026-12-28",
    "datum": "2026-11-19",
-   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: Komisija je zasedala prvi put posle duže pauze i odobrila produženje svih ugovora u javnom sektoru koji ističu 31. decembra.",
+   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: Komisija je zasedala prvi put posle duže pauze i odobrila produženje svih ugovora u javnom sektoru koji ističu 31. decembra. 28. dec: Reljanović je tražio da se preispita svako zapošljavanje na neodređeno u javnom sektoru posle 25. oktobra, uz kontrolu diploma i proveru tužilaštva.",
    "naslov": "Obustava partijskog zapošljavanja i zapošljavanje u javnom sektoru samo putem javnih konkursa",
    "opis": "Studentska lista traži hitnu obustavu svih novih zapošljavanja u javnim preduzećima i ustanovama do nezavisne provere kadrovskog stanja i sistematizacije, a potom zapošljavanje isključivo kroz javne i transparentne konkurse na osnovu stručnosti; najavljuje i odgovornost rukovodilaca koji su sprovodili partijska zapošljavanja.",
    "status": "najavljeno",
@@ -16273,6 +16426,19 @@
  ],
  "sednice": [
   {
+   "datum": "2026-12-30",
+   "izvori": [
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-30"
+   ],
+   "naslov": "Sednica odbora",
+   "odluke": [],
+   "opis": "Zakazana za 13 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "organ": "skupstina",
+   "status": "zakazana",
+   "telo": "Odbor za dijasporu i Srbe u regionu",
+   "id": "s54"
+  },
+  {
    "datum": "2026-12-29",
    "izvori": [
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29",
@@ -16327,55 +16493,106 @@
    "id": "s51"
   },
   {
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
    ],
-   "naslov": "Četvrta sednica",
+   "naslov": "Sednica odbora",
    "odluke": [],
-   "opis": "Zakazana za 11 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "opis": "Zakazana za 11.30 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
    "organ": "skupstina",
    "status": "zakazana",
+   "telo": "Odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava",
+   "id": "s53"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54616.941.html",
+    "https://www.rts.rs/lat/vesti/politika/6116472/odbor-za-rad-mario-reljanovic.html"
+   ],
+   "naslov": "Četvrta sednica",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Predstavke i predlozi građana upućeni nadležnim institucijama"
+    }
+   ],
+   "opis": "Odbor je razmatrao predstavke i predloge građana. Predsednik Mario Reljanović tražio je preispitivanje zapošljavanja u javnom sektoru posle izbora 25. oktobra.",
+   "organ": "skupstina",
+   "status": "odrzana",
    "telo": "Odbor za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
    "id": "s46"
   },
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-za-obrazovanje-nije-prihvatio-izvestaje-o-radu-ministarstva-prosvete_1770151.html",
+    "https://razglas-news.com/2026/12/28/odbor-za-obrazovanje-nije-prihvatio-izvestaje-o-radu-ministarstva-prosvete/",
+    "https://nova.rs/vesti/politika/skupstinski-odbor-odlozio-izbor-direktora-kancelarije-za-informacionu-bezbednost-do-1-jula/",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
    ],
    "naslov": "Četvrta sednica",
-   "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "odluke": [
+    {
+     "ishod": "odbijeno",
+     "napomena": "Ministarstvo treba da dostavi dopunjene izveštaje u roku od sedam dana.",
+     "naslov": "Informacije o radu Ministarstva prosvete za april–jun i jul–septembar 2026.",
+     "protiv": 10,
+     "za": 0
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Rok za imenovanje direktora Kancelarije za informacionu bezbednost pomera se sa 1. januara na 1. jul 2027.",
+     "naslov": "Predlog izmena Zakona o informacionoj bezbednosti, u načelu"
+    }
+   ],
+   "opis": "Odbor je razmatrao izveštaje o radu Ministarstva prosvete, koje je predstavila državna sekretarka Anđelka Mirković, i izmene Zakona o informacionoj bezbednosti.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
    "id": "s47"
   },
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.rts.rs/lat/vesti/politika/6116455/odbor-za-kulturtu-i-informisanje-informer-rts.html",
+    "https://n1info.rs/vesti/sper-od-januara-900-od-ukupno-1100-zaposlenih-u-rtv-primace-minimalac/",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
    ],
    "naslov": "Sednica odbora",
-   "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "odluke": [
+    {
+     "ishod": "odbijeno",
+     "naslov": "Predlog Nebojše Bakareca da se raspravlja o hapšenju Dragana J. Vučićevića"
+    },
+    {
+     "ishod": "odbijeno",
+     "naslov": "Predlog da se raspravlja o odbijenim akreditacijama medija u štabu „Studenti ponovo pobeđuju”"
+    },
+    {
+     "ishod": "u_raspravi",
+     "naslov": "Stanje u RTS-u i RTV-u"
+    }
+   ],
+   "opis": "Na dnevnom redu bili su stanje u pozorištima van Beograda, zaštita manastira Manasija, RTS i RTV i problemi novinara Nove i Radara. Zaključci u trenutku ažuriranja nisu bili objavljeni.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za kulturu i informisanje",
    "id": "s50"
   },
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28",
     "https://www.parlament.gov.rs/sednica.54573.941.html"
    ],
    "naslov": "Javno slušanje o kampu u Pionirskom parku („Ćacilend”)",
    "odluke": [],
-   "opis": "Zakazano za 15 časova u Domu Narodne skupštine. Tema su primena propisa, bezbednosni i drugi rizici i zaštita javnog interesa.",
+   "opis": "Slušanje je počelo posle 15 časova, uz ministra policije u tehničkom mandatu Ivicu Dačića i direktora policije Dragana Vasiljevića. Zaključci u trenutku ažuriranja nisu bili objavljeni.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za odbranu i unutrašnje poslove",
    "id": "s52"
   },
