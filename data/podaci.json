@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-28T15:18+00:00",
+ "generisano": "2026-12-29T07:24+00:00",
  "stanje": {
-  "azurirano": "2026-12-28",
+  "azurirano": "2026-12-29",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -12,21 +12,21 @@
     {
      "ime": "Bogoljub Karić",
      "lista": "Pokret snaga Srbije",
-     "procenat": 4.18
+     "procenat": 4.17
     },
     {
      "ime": "Ivica Dačić",
      "lista": "Koalicija „Ivica Dačić – Nema predaje, živela Srbija” (SPS, Jedinstvena Srbija, Zeleni Srbije)",
-     "procenat": 8.49
+     "procenat": 8.47
     },
     {
      "ime": "Radomir Saičić",
      "lista": "Grupa građana „Studenti ponovo pobeđuju”",
-     "procenat": 84.79,
+     "procenat": 84.82,
      "studenti": true
     }
    ],
-   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.218 od 8.307 biračkih mesta (28. dec, 15.23).",
+   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.235 od 8.307 biračkih mesta (28. dec uveče).",
    "status": "zavrseni"
   },
   "procenat": "53,01%",
@@ -60,10 +60,30 @@
     "mandati": 1
    }
   ],
-  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
-  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
+  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Svečana sednica na kojoj će Radomir Saičić položiti zakletvu očekuje se posle božićnih praznika. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
+  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku, rekao je Čupić 28. decembra. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "N1: „Prva iskra” nije bila u registru postrojenja sa opasnošću od velikih udesa",
+   "red": 70,
+   "sazetak": "U tom registru je 117 postrojenja, ali nijedna fabrika municije, iako je deo proizvodnje u Bariču bio za civilno tržište. Ministarka Sara Pavkov navela je da je nadležno Ministarstvo odbrane, koje prema N1 nije odgovorilo na pitanja.",
+   "url": "https://n1info.rs/vesti/eksploziv-pored-kuca-zasto-prva-iskra-nije-bila-pod-seveso-pravilima/",
+   "id": "v1309"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "RTV",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: počinje isplata po 242.840 dinara domaćinstvima sa oštećenim kućama",
+   "red": 57,
+   "sazetak": "Novac isplaćuje Crveni krst Srbije u Bariču, Maloj Moštanici i Mislođinu. Stručnjaci su pregledali 4.200 objekata, od kojih je oko četvrtine, prema prvim procenama, neupotrebljivo.",
+   "url": "https://www.rtv.rs/sr_lat/drustvo/pocinje-isplata-pomoci-ziteljima-barica-svaki-cetvrti-pregledani-objekat-neupotrebljiv_1770281.html",
+   "id": "v1313"
+  },
   {
    "datum": "2026-12-28",
    "izvor": "RIK",
@@ -73,6 +93,16 @@
    "sazetak": "Preliminarni podaci RIK-a od 28. decembra u 8.16 obuhvataju 8.195 od 8.307 biračkih mesta. Saičić ima 1.787.711 glasova, Ivica Dačić 179.426 (8,51 odsto), a Bogoljub Karić 88.344 (4,19 odsto). Glasalo je 2.109.770 birača, oko 33 odsto upisanih na obrađenim mestima.",
    "url": "https://www.rik.parlament.gov.rs/542645/rezultati/824732/",
    "id": "v1269"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Danas / RIK",
+   "kategorija": "izbori",
+   "naslov": "RIK utvrdio preliminarne rezultate: Saičić 84,82 odsto, više od 1,8 miliona glasova",
+   "red": 97,
+   "sazetak": "Obrađeno je 8.235 od 8.307 biračkih mesta. Saičić ima 1.800.550 glasova, Ivica Dačić 8,47 odsto, a Bogoljub Karić 4,17 odsto. Osam zapisnika je poništeno, a za još deset čeka se ispravka grešaka.",
+   "url": "https://www.danas.rs/vesti/politika/rik-utvrdio-preliminarne-rezultate-predsednickih-izbora-saicic-osvojio-8482-odsto-glasova/",
+   "id": "v1297"
   },
   {
    "datum": "2026-12-28",
@@ -96,6 +126,26 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "RTS / Tanjug",
+   "kategorija": "hapsenje",
+   "naslov": "Dimitrovgrad: pritvor do 30 dana predsedniku Opštinskog veća",
+   "red": 89,
+   "sazetak": "Viši sud u Nišu odredio je pritvor V.D. da ne bi uticao na svedoke. Sumnjiči se za zloupotrebu službenog položaja u slučaju osiguranja zaposlenih plaćenog iz budžeta, u kojem je uhapšeno 28 osoba, a šteta procenjena na 11,36 miliona dinara.",
+   "url": "https://www.rts.rs/lat/vesti/hronika/6116663/odredjen-pritvor-predsedniku-opstinskog-veca-opstine-dimitrovgrad.html",
+   "id": "v1299"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTS / FoNet",
+   "kategorija": "institucije",
+   "naslov": "Čupić: izbor ministara je u toku, zakletva Saičića posle božićnih praznika",
+   "red": 88,
+   "sazetak": "Predsednik Skupštine kaže da u izboru ministara učestvuje veliki broj ljudi, uključujući mandatara Dejana Šoškića. O Bariču je rekao da je tužilaštvo bliže istini i da samo ono treba da tumači uzrok eksplozije. Datum svečane sednice nije objavljen.",
+   "url": "https://www.rts.rs/lat/vesti/politika/6116785/cupic-skupstina-baric.html",
+   "id": "v1298"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "Insajder",
    "kategorija": "bezbednost",
    "naslov": "Skupština: počelo javno slušanje o kampu u Pionirskom parku",
@@ -103,6 +153,16 @@
    "sazetak": "Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup 6. marta 2025. prijavio Miloš Pavlović i da zakon ne ograničava trajanje skupova. Predsednica Odbora Svetlana Stanarević navela je da su, prema dostupnim podacima, izbila četiri požara, da je jedan čovek ranjen i da je zabeleženo najmanje 35 napada, pretnji i ometanja novinara.",
    "url": "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
    "id": "v1283"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Vreme",
+   "kategorija": "bezbednost",
+   "naslov": "Direktor policije: 24 krivične prijave protiv ljudi iz kampa u Pionirskom parku",
+   "red": 85,
+   "sazetak": "Dragan Vasiljević je na javnom slušanju naveo i 140 prekršajnih prijava zbog sukoba u zoni parka. Urednik KRIK-a Stevan Dojčinović rekao je da je redakcija u kampu utvrdila najmanje 22 pripadnika kriminalnih grupa. Dačić tvrdi da je ogradu postavila gradska uprava, a ne policija.",
+   "url": "https://vreme.com/vesti/cacilend-slusanje-mup-krik-kriminalci/",
+   "id": "v1300"
   },
   {
    "datum": "2026-12-28",
@@ -196,6 +256,16 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "Vreme / DRI",
+   "kategorija": "korupcija",
+   "naslov": "DRI: vrtić „Naša radost” u Subotici imao 42 rukovodioca više od propisanog",
+   "red": 69,
+   "sazetak": "Revizori su utvrdili i 10,5 miliona dinara jednokratne pomoći isplaćene mimo propisa i 1,9 miliona za platu tehničkog direktora. Ocenili su da je ustanova teško prekršila obavezu dobrog poslovanja i od Skupštine grada zatražili mere.",
+   "url": "https://vreme.com/drustvo/predskolska-ustanova-nasa-radost-subotica-rukovodioci-visak/",
+   "id": "v1302"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "N1",
    "kategorija": "korupcija",
    "naslov": "DS podneo krivičnu prijavu protiv načelnika beogradske Komunalne milicije zbog autobusa sa mitinga SNS",
@@ -203,6 +273,26 @@
    "sazetak": "Prijavljeni su Darko Dujević, gradska sekretarka Sonja Božović Podunavac i drugi zaposleni. DS tvrdi da nisu kažnjavali nepropisno parkirane autobuse u junu i oktobru i da je gradski budžet oštećen za više od milion dinara. Reč je o navodima podnosioca.",
    "url": "https://n1info.rs/vesti/ds-prijava-protiv-celnika-komunalne-milicije-i-gradskog-sekretarijata-zbog-nekaznjavanja-prekrsaja-tokom-mitinga-sns/",
    "id": "v1290"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Danas",
+   "kategorija": "mediji",
+   "naslov": "Novinari Nove i Radara pred odborom: sumnjamo da je novi vlasnik povezan sa bivšom vlašću",
+   "red": 68,
+   "sazetak": "Navode da ih novi vlasnik finansijski pritiska i da je pokušao da im nametne urednike. Slobodan Bubnjević pomenuo je mogućnost anketne komisije o preuzimanju medija. Reč je o navodima zaposlenih; u izvoru nema odgovora vlasnika.",
+   "url": "https://www.danas.rs/vesti/drustvo/nova-radar-odbor-skupstina-alpak-sns/",
+   "id": "v1304"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Forum pravnika podneo krivičnu prijavu protiv Zagorke Dolovac i Nemanje Đurića",
+   "red": 67,
+   "sazetak": "Predsednik Foruma Novica Radović tvrdi da su se vrhovna tužiteljka i sudijski saradnik krajem oktobra dogovarali o postupku protiv tužioca Nenada Stefanovića. Prijava je predata JTOK-u. Reč je o navodima podnosioca; u izvoru nema odgovora prijavljenih.",
+   "url": "https://www.rtv.rs/sr_lat/hronika/forum-pravnika-podneo-krivicnu-prijavu-jtok-u-protiv-zagorke-dolovac-i-nemanje-djurica_1770099.html",
+   "id": "v1301"
   },
   {
    "datum": "2026-12-28",
@@ -226,6 +316,16 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "Razglas",
+   "kategorija": "institucije",
+   "naslov": "Srdanović: raspisano 11 konkursa za direktore zdravstvenih ustanova u Vojvodini",
+   "red": 64,
+   "sazetak": "Poslanik Studentske liste tvrdi da se tako ozvaničava status dosadašnjih vršilaca dužnosti. Među ustanovama su Dom zdravlja Novi Sad i instituti za decu i omladinu i za kardiovaskularne bolesti. U izvoru nema odgovora Pokrajinske vlade.",
+   "url": "https://razglas-news.com/2026/12/28/srdanovic-upozorio-da-je-raspisano-11-konkursa-za-direktore-zdravstvenih-ustanova-u-vojvodini/",
+   "id": "v1303"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "Nova.rs",
    "kategorija": "izbori",
    "naslov": "Studenti iz Niša: članu biračkog odbora kod Bojnika izbušene gume",
@@ -233,6 +333,16 @@
    "sazetak": "Navode da je u selu Slavnik članu odbora oštećena sva četiri točka i da na tom mestu nije zabeležen nijedan glas. Traže hitnu istragu. U izvoru nema potvrde policije ili tužilaštva.",
    "url": "https://nova.rs/vesti/politika/studenti-iz-nisa-upozorili-na-zastrasivanje-clana-birackog-odbora-u-bojniku/",
    "id": "v1293"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "hapsenje",
+   "naslov": "Sud: pritvor Draganu J. Vučićeviću produžen u zakonskom roku",
+   "red": 63,
+   "sazetak": "Drugi osnovni sud u Beogradu odgovorio je na navode da rešenje nije postojalo na vreme. Saopštio je da je doneto 25. decembra i da o eventualnim propustima, po žalbi odbrane, odlučuje Viši sud.",
+   "url": "https://www.rtv.rs/sr_lat/hronika/sud-pritvor-draganu-vucicevicu-produzen-zakonski_1770106.html",
+   "id": "v1312"
   },
   {
    "datum": "2026-12-28",
@@ -246,6 +356,16 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "Razglas / Vreme",
+   "kategorija": "mediji",
+   "naslov": "Televizija Informer ugasila „Srpski dnevnik”, trećina zaposlenih bez posla",
+   "red": 62,
+   "sazetak": "Informer kao razlog navodi tešku finansijsku situaciju i tvrdi da sponzori i oglašivači ne plaćaju ugovorene rate zbog straha od nove vlasti. Poslednje izdanje najavljeno je za 28. decembar.",
+   "url": "https://razglas-news.com/2026/12/28/informer-gasi-srpski-dnevnik-razlog-je-teska-finansijska-situacija-usled-progona/",
+   "id": "v1306"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "Nova.rs / KoSSev",
    "kategorija": "izbori",
    "naslov": "Izlaznost birača sa Kosova 3,52 odsto, u oktobru bila 35,49",
@@ -253,6 +373,26 @@
    "sazetak": "Prema preliminarnim podacima RIK-a sa svih 55 biračkih mesta, glasao je 3.301 od 93.654 upisana birača. Saičić je dobio oko 78 odsto glasova, a Dačić 17,69.",
    "url": "https://nova.rs/vesti/politika/na-kosovu-glasao-svega-3301-birac-za-dva-meseca-izlaznost-sa-3549-pala-na-352-odsto-najvise-glasova-dobio-akademik-saicic/",
    "id": "v1294"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "BBC na srpskom / Danas",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: vojska oborila dron iznad fabrike, poreklo nije utvrđeno",
+   "red": 61,
+   "sazetak": "Dron je oboren neposredno pre obilaska skupštinskog odbora 26. decembra. Direktor VBA Nenad Nešović kaže da je moguće da je reč o komercijalnoj letelici sa kamerom, ali da se to može potvrditi tek kad bude pronađena.",
+   "url": "https://www.danas.rs/bbc-news-serbian/vojska-srbije-oborila-dron-iznad-fabrike-prva-iskra-u-baricu-skupstina/",
+   "id": "v1308"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Odbor za kulturu ide u Leskovac i Suboticu zbog stanja u pozorištima",
+   "red": 60,
+   "sazetak": "Povod su dopisi ansambla iz Leskovca i pozorišta iz Subotice. Odbor traži i hitno objašnjenje od Ministarstva kulture i inspekcija o radovima u koritu Resave kod manastira Manasija, koje naziva nelegalnim.",
+   "url": "https://www.rtv.rs/sr_lat/politika/odbor-za-kulturu-fokus-na-ustanove-kulture-i-pozorista_1770204.html",
+   "id": "v1305"
   },
   {
    "datum": "2026-12-28",
@@ -266,6 +406,26 @@
   },
   {
    "datum": "2026-12-28",
+   "izvor": "Danas",
+   "kategorija": "korupcija",
+   "naslov": "Poslanica Ljubomirović: na Fakultetu srpskih studija isplaćene plate iako nema nastave",
+   "red": 59,
+   "sazetak": "Na sednici Odbora za obrazovanje rekla je da fakultet nema studente ni dozvolu za rad, dok zaposleni na Filozofskom fakultetu u Nišu tri meseca nisu primali plate. Predstavnik Ministarstva prosvete tvrdi da je odluka o osnivanju fakulteta i dalje na snazi.",
+   "url": "https://www.danas.rs/vesti/drustvo/odbor-za-obrazovanje-zaposleni-fakultet/",
+   "id": "v1310"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Razglas / Webinfo",
+   "kategorija": "institucije",
+   "naslov": "Bečej: odbornici SNS traže razrešenje predsednika opštine Vuka Radojevića",
+   "red": 58,
+   "sazetak": "Predlog je potpisalo 19 od 36 odbornika, koliko je i potrebno za razrešenje. Sednica je zakazana za 30. decembar u 10 časova. Ako predlog bude usvojen, prestaje i mandat zamenika i Opštinskog veća.",
+   "url": "https://razglas-news.com/2026/12/28/naprednjaci-traze-razresenje-predsednika-opstine-becej-vuka-radojevica/",
+   "id": "v1307"
+  },
+  {
+   "datum": "2026-12-28",
    "izvor": "N1",
    "kategorija": "institucije",
    "naslov": "Sindikat traži ostavke uprave i Upravnog odbora Srpskog narodnog pozorišta",
@@ -273,6 +433,16 @@
    "sazetak": "Navodi da je oko 200 zaposlenih ranije tražilo promene, a da odgovor nisu dobili. Kao noviji povod pominje otkazivanje sale učenicima Jovine gimnazije dan pre akademije. U izvoru nema odgovora pozorišta.",
    "url": "https://n1info.rs/vesti/sindikat-trazi-ostavke-rukovodstva-i-upravnog-odbora-novosadskog-srpskog-narodnog-pozorista/",
    "id": "v1296"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvor": "Danas / Mašina",
+   "kategorija": "institucije",
+   "naslov": "Ana Brnabić potvrdila da se 4. decembra iselila iz Jovankine vile",
+   "red": 56,
+   "sazetak": "Poslanica Studentske liste Ljubica Oparnica očekuje da se time bavi Administrativni odbor. Navodi da je dokument o troškovima rekonstrukcije vile označen kao strogo poverljiv.",
+   "url": "https://www.danas.rs/vesti/politika/brnabic-se-iselila-iz-jovankine-vile/",
+   "id": "v1311"
   },
   {
    "datum": "2026-12-27",
@@ -13059,17 +13229,49 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/hronika/forum-pravnika-podneo-krivicnu-prijavu-jtok-u-protiv-zagorke-dolovac-i-nemanje-djurica_1770099.html",
+    "https://www.rtv.rs/sr_lat/drustvo/stefanovic-ocekujem-jednako-postupanje-jtok-a-prema-dolovac-kao-prema-tuziocima-vjt_1770252.html"
+   ],
+   "naslov": "Krivična prijava Foruma pravnika protiv Zagorke Dolovac i Nemanje Đurića",
+   "opis": "Predsednik Foruma pravnika Srbije Novica Radović predao je JTOK-u prijavu protiv vrhovne javne tužiteljke za trgovinu uticajem i zloupotrebu službenog položaja, a protiv sudijskog saradnika Višeg suda u Beogradu za pomaganje. Tvrdi da su se 28. i 30. oktobra sastajali i dogovarali postupak protiv tužioca Nenada Stefanovića, policajaca i novinara, i da je Dolovac 27. novembra bez zakonskog razloga izdala obavezno uputstvo JTOK-u. Đurić je bio kandidat Studentske liste na 188. mestu. Prema Stefanoviću, sličnu anonimnu prijavu dobilo je i VJT u Beogradu i prosledilo je JTOK-u. Reč je o navodima podnosioca; u izvorima nema odgovora prijavljenih.",
+   "osobe": "Zagorka Dolovac · Nemanja Đurić · Novica Radović · Nenad Stefanović · Forum pravnika Srbije · JTOK",
+   "red": 62,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h168"
+  },
+  {
+   "datum": "2026-12-28",
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54624.941.html",
+    "https://vreme.com/vesti/cacilend-slusanje-mup-krik-kriminalci/",
+    "https://n1info.rs/vesti/vasiljevic-policija-ima-24-prijave-protiv-osoba-u-cacilendu-kao-i-140-prekrsajnih-prijava-zbog-sukoba-u-parku/",
     "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
     "https://www.parlament.gov.rs/sednica.54573.941.html",
     "https://www.danas.rs/vesti/politika/javno-slusanje-o-cacilendu-zakazano-u-skupstini/"
    ],
    "naslov": "Javno slušanje u Skupštini o kampu u Pionirskom parku („Ćacilend”)",
-   "opis": "Slušanje je počelo 28. decembra posle 15 časova u Domu Narodne skupštine. Predsednica Odbora Svetlana Stanarević rekla je da je kamp postojao od 6. marta 2025. do 25. oktobra 2026. i da treba utvrditi po kom pravnom osnovu je prostor korišćen. Prema podacima koje je iznela, izbila su četiri požara, jedan čovek je ranjen iz vatrenog oružja, a novinarska udruženja evidentirala su najmanje 35 napada, pretnji i ometanja novinara. Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup prijavio Miloš Pavlović, da zakon ne ograničava trajanje skupova i da je reč o političkom, a ne policijskom pitanju. Ivan Dimitrijević sa Fakulteta bezbednosti naveo je da su institucije od prvog dana znale za rizike.",
+   "opis": "Slušanje je počelo 28. decembra posle 15 časova u Domu Narodne skupštine. Predsednica Odbora Svetlana Stanarević rekla je da je kamp postojao od 6. marta 2025. do 25. oktobra 2026. i da treba utvrditi po kom pravnom osnovu je prostor korišćen. Prema podacima koje je iznela, izbila su četiri požara, jedan čovek je ranjen iz vatrenog oružja, a novinarska udruženja evidentirala su najmanje 35 napada, pretnji i ometanja novinara. Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup prijavio Miloš Pavlović, da zakon ne ograničava trajanje skupova i da je reč o političkom, a ne policijskom pitanju. Ivan Dimitrijević sa Fakulteta bezbednosti naveo je da su institucije od prvog dana znale za rizike. Direktor policije Dragan Vasiljević saopštio je da su protiv ljudi koji su boravili u kampu podnete 24 krivične prijave, uz 140 prekršajnih zbog sukoba u zoni parka. Urednik KRIK-a Stevan Dojčinović rekao je da je redakcija utvrdila najmanje 22 pripadnika kriminalnih grupa u kampu. Učesnici traže da se utvrdi ko je odlučio o kampu, ko ga je plaćao i da li su korišćeni javni resursi.",
    "osobe": "Svetlana Stanarević · Ivica Dačić · Dragan Vasiljević · Ivan Dimitrijević · Odbor za odbranu i unutrašnje poslove",
    "red": 60,
    "status": "zvanicno",
    "tip": "korak",
    "id": "h156"
+  },
+  {
+   "datum": "2026-12-28",
+   "iznos": "≈ 12,4 mil. RSD",
+   "izvori": [
+    "https://vreme.com/drustvo/predskolska-ustanova-nasa-radost-subotica-rukovodioci-visak/",
+    "https://www.danas.rs/vesti/drustvo/dri-teske-nepravilnosti-u-poslovanju-pu-nasa-radost-subotica-traze-se-mere-protiv-ustanove/"
+   ],
+   "naslov": "DRI: nepravilne isplate i 42 rukovodioca viška u subotičkom vrtiću „Naša radost”",
+   "opis": "Državna revizorska institucija utvrdila je da je Predškolska ustanova „Naša radost” tokom 2024. mimo propisa isplatila 10,5 miliona dinara jednokratne pomoći zaposlenima i 1,9 miliona za platu i doprinose tehničkog direktora. Na rukovodećim mestima bilo je 42 zaposlenih više od propisanog broja, a oprema od 1,4 miliona dinara predložena je za rashod iako popisom nije potvrđeno da postoji. DRI je ocenila da je ustanova teško prekršila obavezu dobrog poslovanja, zatražila mere od Skupštine grada Subotice i obavestila Narodnu skupštinu. Direktoru Nebojši Markezu mandat je istekao pre objavljivanja izveštaja.",
+   "osobe": "Predškolska ustanova „Naša radost” · Nebojša Markez · Državna revizorska institucija · Skupština grada Subotice",
+   "red": 58,
+   "status": "zvanicno",
+   "tip": "otkrice",
+   "id": "h169"
   },
   {
    "datum": "2026-12-27",
@@ -13109,7 +13311,7 @@
     "https://razglas-news.com/2026/12/27/crta-do-16h-izaslo-249-odsto-biraca-fotografisanje-listica-u-pojedinim-slucajevima/"
    ],
    "naslov": "Radomir Saičić pobedio na izborima za predsednika Republike",
-   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo na vreme jer članovi odbora nisu došli; RIK je saopštio da su mesta naknadno otvorena, a tužilaštvo je 28. decembra formiralo predmet zbog kasnog otvaranja tri mesta i navelo da niko nije priveden. CRTA nije zabeležila pritiske na birače ni veće incidente. Radomir Saičić pobedio je u prvom krugu. Prema preliminarnim podacima RIK-a od 28. decembra u 15.23, sa 8.218 od 8.307 biračkih mesta, osvojio je 84,79 odsto (1.795.027 glasova), Ivica Dačić 8,49, a Bogoljub Karić 4,18 odsto. ODIHR je izborni dan ocenio kao miran i uglavnom u skladu sa procedurama. Glasalo je oko 33 odsto birača, najmanje na predsedničkim izborima od 1990. godine. Karić i Aleksandar Vučić čestitali su Saičiću. Konačne rezultate RIK još nije proglasio.",
+   "opis": "Vanredni predsednički izbori raspisani 26. novembra odlukom v.d. predsednika Republike Aleksandra Čupića. Predlozi kandidata podnosili su se RIK-u do 6. decembra u ponoć. RIK je 2. decembra prvu proglasila kandidaturu Radomira Saičića (grupa građana „Studenti ponovo pobeđuju”, 61.855 valjanih potpisa). Nemanja Šarović je odustao. 3. dec: Glavni odbor SNS jednoglasno je odlučio da stranka ne učestvuje na izborima; Aleksandar Vučić pozvao je članove da ne podrže nijednog kandidata i da ne izađu na glasanje, a predlog ide i Skupštini SNS 13. decembra. 5. dec: SPS je predala RIK-u potpise za Dačića; SRS poziva na bojkot; RIK je doneo odluku o glasanju birača sa KiM. 6. dec: RIK je proglasio kandidaturu Ivice Dačića (SPS, Jedinstvena Srbija, Zeleni Srbije; 17.396 potpisa) i odredio biračka mesta u inostranstvu (glasanje po lokalnom vremenu). Poslednjeg dana potpise su predali Bogoljub Karić, Zorana Mihajlović i Branimir Nestorović; Branko Pavlović i Borislav Antonijević nisu prikupili potpise (Antonijević je podržao Saičića). 8. dec: posle dopune potpisa proglašena je kandidatura Zorane Mihajlović; ranije je proglašen i Bogoljub Karić. 9. dec: Vučić je pozvao Mihajlović da se povuče, a ona je najavila odluku narednih dana. 10. dec: Branimir Nestorović je odustao od kandidature; Radomir Saičić podneo je ostavku na mesto narodnog poslanika. 11. dec: Zorana Mihajlović povukla je kandidaturu, a RIK je konačno odbio Nestorovića; u trci ostaju Saičić, Dačić i Karić. Istog dana RIK je žrebom utvrdio redosled na glasačkom listiću: 1. Bogoljub Karić, 2. Ivica Dačić (koalicija „Ivica Dačić – Nema predaje, živela Srbija”), 3. Radomir Saičić. 12. dec: posle eksplozije u Bariču otkazani su svi planirani predizborni obilasci i skupovi Radomira Saičića, a sve predizborne aktivnosti otkazao je i Ivica Dačić. Iste večeri RIK je utvrdio da pravo glasa ima 6.448.062 birača i odlučio da se glasački listići štampaju u 29 jezičkih varijanti. 13. dec: u 18 časova u JP „Službeni glasnik” počelo je štampanje 6.448.062 glasačka listića, u prisustvu predsednika RIK-a Vladimira Dimitrijevića. 23. dec: RIK je usvojio uputstvo o prijavljivanju i glasanju van biračkog mesta. 25. dec: u ponoć je počela izborna tišina, koja traje do zatvaranja birališta 27. decembra u 20 časova; glasa se od 7 časova na 8.226 biračkih mesta u Srbiji i 81 u inostranstvu. Iste večeri RIK je utvrdio konačan broj birača: 6.448.150. 26. dec: počelo je glasanje u inostranstvu, prvog dana u šest država (Brazil, Irska, Kanada, Portugalija, SAD i Velika Britanija). 27. dec: glasanje u Srbiji počelo je u 7 časova. Do 16 časova, prema RIK-u, glasalo je 24,98 odsto birača (bez Kosova). Na pet biračkih mesta u selima kod Novog Pazara glasanje nije počelo na vreme jer članovi odbora nisu došli; RIK je saopštio da su mesta naknadno otvorena, a tužilaštvo je 28. decembra formiralo predmet zbog kasnog otvaranja tri mesta i navelo da niko nije priveden. CRTA nije zabeležila pritiske na birače ni veće incidente. Radomir Saičić pobedio je u prvom krugu. Prema preliminarnim rezultatima koje je RIK utvrdio 28. decembra uveče, sa 8.235 od 8.307 biračkih mesta, osvojio je 84,82 odsto (1.800.550 glasova), Ivica Dačić 8,47, a Bogoljub Karić 4,17 odsto. ODIHR je izborni dan ocenio kao miran i uglavnom u skladu sa procedurama. Glasalo je oko 33 odsto birača, najmanje na predsedničkim izborima od 1990. godine. Karić i Aleksandar Vučić čestitali su Saičiću. Konačne rezultate RIK još nije proglasio.",
    "osobe": "Aleksandar Čupić · RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić · Zorana Mihajlović · SNS",
    "red": 99,
    "status": "zvanicno",
@@ -13227,10 +13429,11 @@
     "https://insajder.net/drustvo/uhapsen-predsednik-opstine-dimitrovgrad-i-jos-27-osoba-sumnja-se-da-je-budzet-ostecen-za-vise-od-11-miliona-dinara",
     "https://www.danas.rs/vesti/politika/oglasila-se-ana-brnabic-o-hapsenju-vladice-dimitrova-i-njegovih-saradnika/",
     "https://www.rtv.rs/sr_lat/politika/nacelnik-opstinske-uprave-dimitrovgrad-podneo-ostavku_1769507.html",
-    "https://n1info.rs/vesti/dimitrovgrad-hapsenje-ostavke/"
+    "https://n1info.rs/vesti/dimitrovgrad-hapsenje-ostavke/",
+    "https://www.rts.rs/lat/vesti/hronika/6116663/odredjen-pritvor-predsedniku-opstinskog-veca-opstine-dimitrovgrad.html"
    ],
    "naslov": "Dimitrovgrad: uhapšen predsednik opštine i još 27 osoba zbog osiguranja plaćenog iz budžeta",
-   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Nišu uhapšeno je 28 osoba: predsednik opštine V.D, članovi Opštinskog veća, dva načelnika Opštinske uprave, direktorka Predškolske ustanove „8. septembar” i članovi njenog upravnog odbora. Većina se sumnjiči za zloupotrebu službenog položaja, a deo članova Veća za nesavestan rad u službi. Tužilaštvo sumnja da su od 15. novembra 2023. do 26. februara 2026. iz opštinskog budžeta finansirali dobrovoljno zdravstveno osiguranje zaposlenih iako za to nisu bili ispunjeni zakonski uslovi. Svima je određeno zadržavanje do 48 sati. Ana Brnabić (SNS) hapšenja naziva terorom i navodi da je raspisana javna nabavka. Posle saslušanja 20 osoba pušteno je da se brani sa slobode, a osmoro najviših funkcionera ostalo je u zadržavanju do saslušanja 25. decembra. Istog dana načelnik Opštinske uprave Željko Voštić podneo je ostavku. Hapšenje ne znači da je krivica utvrđena.",
+   "opis": "Po nalogu Posebnog odeljenja za suzbijanje korupcije VJT u Nišu uhapšeno je 28 osoba: predsednik opštine V.D, članovi Opštinskog veća, dva načelnika Opštinske uprave, direktorka Predškolske ustanove „8. septembar” i članovi njenog upravnog odbora. Većina se sumnjiči za zloupotrebu službenog položaja, a deo članova Veća za nesavestan rad u službi. Tužilaštvo sumnja da su od 15. novembra 2023. do 26. februara 2026. iz opštinskog budžeta finansirali dobrovoljno zdravstveno osiguranje zaposlenih iako za to nisu bili ispunjeni zakonski uslovi. Svima je određeno zadržavanje do 48 sati. Ana Brnabić (SNS) hapšenja naziva terorom i navodi da je raspisana javna nabavka. Posle saslušanja 20 osoba pušteno je da se brani sa slobode, a osmoro najviših funkcionera ostalo je u zadržavanju do saslušanja 25. decembra. Istog dana načelnik Opštinske uprave Željko Voštić podneo je ostavku. 28. dec: objavljeno je da je Viši sud u Nišu odredio pritvor do 30 dana predsedniku Opštinskog veća V.D. da ne bi uticao na svedoke. Hapšenje ne znači da je krivica utvrđena.",
    "osobe": "Vladica Dimitrov · Opština Dimitrovgrad · Predškolska ustanova „8. septembar” · VJT u Nišu",
    "red": 96,
    "status": "zvanicno",
@@ -13645,7 +13848,7 @@
     "https://www.srbija.gov.rs/vest/1015035/osnovana-radna-grupa-za-utvrdjivanje-kriterijuma-za-procenu-stete-u-opstinama-obrenovac-i-cukarica.php"
    ],
    "naslov": "Eksplozije u fabrici „Prva iskra Namenska” u Bariču, vanredna situacija u Obrenovcu",
-   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos. 16. dec: Ministarstvo odbrane odbacilo je Biočaninove tvrdnje i navelo da je fabrika koristila 59 odsto obezbeđenih skladišta i da nije prijavila prekoračenje dozvoljene količine. VBA je saopštila da nije nadležna za bezbednost fabrike. U bolnicama je još 212 povređenih, od kojih 23 na intenzivnoj nezi. Stigli su prvi timovi EU iz Slovenije, Rumunije i Italije, koji će ispitati vodu i zemljište i proceniti da li je povratak stanovnika bezbedan. Požar u fabrici je u potpunosti ugašen. Istog dana je, na zahtev tužioca TOK-a, u Službi za borbu protiv terorizma saslušan ministar odbrane u tehničkom mandatu Bratislav Gašić, a telefon mu je oduzet radi pretresa i veštačenja; Gašić je za Tanjug rekao da je saslušan u svojstvu građanina. 17. dec: javni tužilac JTOK-a sa pripadnicima Vojske i MUP-a započeo je uviđaj: pregledana je Upravna zgrada i izuzeti su serveri i računari sa snimcima sigurnosnih kamera fabrike, radi veštačenja; u delu kruga pronađena je opasna materija, koja je obezbeđena i evakuisana, a uviđaj se nastavlja posle izrade sigurnosnih koridora. Prema državnoj sekretarki Ministarstva zdravlja, poslednja brojka poginulih koju je objavio MUP je 15. Ursula fon der Lajen i Marta Kos posetile su Srbiju; EU je najavila 60 miliona evra za obnovu i pogođene porodice. Ambasada SAD ponudila je stručnu pomoć u istrazi, a poslanik SNS Uglješa Mrdić dao je iskaz u JTOK-u povodom zahteva za zajedničku istragu sa EU. 18. dec: MUP je saopštio da je broj poginulih porastao na 16 (jedan vatrogasac-spasilac i 15 građana) i da je identitet utvrđen za 14 osoba; iz ruševina je spaseno 48 ljudi. Koordinaciju sanacije preuzimaju Grad Beograd i GO Obrenovac, a leva strana Bariča ostaje crvena bezbednosna zona. V.d. predsednika Republike Čupić sazvao je za 19. decembar sednicu Saveta za nacionalnu bezbednost. 19. dec: posle sednice Saveta za nacionalnu bezbednost Čupić je saopštio zaključak da se istraga internacionalizuje i da se, na zahtev tužilaštva, zatraži međunarodna stručna pomoć; prema njegovim rečima, obavljeno je više od 2.000 uviđajnih radnji i saslušani su i pojedini nosioci vlasti. Njujork tajms je, pozivajući se na neimenovane američke zvaničnike, objavio da američke službe procenjuju da iza eksplozija stoji ruska vojna obaveštajna služba GRU; Moskva to odbacuje kao insinuaciju, a srpski organi uzrok nisu utvrdili. 20. dec: Dačić je rekao da se za još četiri preminule osobe obdukcijom utvrđuje da li su žrtve eksplozije. Tužilac Vrhovnog javnog tužilaštva Branko Stamenković rekao je da je radna pretpostavka JTOK-a teško delo protiv opšte sigurnosti, da su sve opcije otvorene i da 21. decembra u Beograd stiže misija Evrodžasta (tri tužioca i dva eksperta). 21. dec: direktor KBC Zemun saopštio je da je dan ranije preminuo pacijent povređen u eksploziji. Počela je procena štete na objektima i objavljen je javni poziv za prijavu štete (rok 60 dana); timovi Mehanizma civilne zaštite EU završili su rad na terenu. Portparol Evropske komisije izrazio je zabrinutost zbog obaveštajnih izveštaja o mogućoj umešanosti Rusije, a ruski ministar Maksim Rešetnjikov odbacio je takve navode u Beogradu. 22. dec: Dačić je saopštio da je broj potvrđenih žrtava porastao na 20 i da istragu vode isključivo domaći organi, uz ekspertsku pomoć stranih stručnjaka. Vlada u tehničkom mandatu osnovala je radnu grupu koja u roku od 30 dana predlaže kriterijume za procenu štete i iznos državne pomoći. Njujork tajms je, pozivajući se na neimenovane zapadne zvaničnike i preliminarne dokaze, objavio da su najverovatnije korišćeni naoružani dronovi po nalogu Rusije; Kremlj to odbacuje, a srpski organi uzrok nisu utvrdili. 23. dec: prema nedeljniku Vreme, za dva dana pregledano je 950 objekata, od kojih je oko četvrtine neupotrebljivo. Prema izveštaju predstavljenom na sednici Štaba u Obrenovcu, od 914 pregledanih objekata van crvene zone 82 su potpuno upotrebljiva, 299 uz preporuke, 368 je privremeno neupotrebljivo, a 165 neupotrebljivo. Danas je, pozivajući se na izvore iz vojske, objavio da je u TOK-u obavljen informativni razgovor sa generalom Nikolom Matovićem, šefom kabineta ministra odbrane i predsednikom Nadzornog odbora fabrike. 24. dec: prema Gradu Beogradu, pregledan je 1.701 objekat, a oko polovine je teško ili potpuno oštećeno; štetu je prijavilo 1.200 građana. 25. dec: vodosnabdevanje još nije moguće jer je postrojenje u crvenoj zoni, a provera gasne mreže je u završnoj fazi. 26. dec: na lečenju je još oko 170 povređenih, od kojih devetoro u kritičnom stanju; pregledano je više od 3.000 objekata, a 26 odsto je potpuno devastirano.",
+   "opis": "Oko 3.30 u Bariču kod Obrenovca odjeknuo je niz snažnih eksplozija (Republički seizmološki zavod registrovao je više od 10 detonacija u 15 minuta). Načelnik Sektora za vanredne situacije Luka Čaušić saopštio je da je eksplodirao blok A fabrike; vatrogasci su branili blok B, za koji se verovalo da u njemu ima nekoliko stotina tona eksploziva, a Čaušić je kasnije za N1 rekao da je i u bloku B došlo do eksplozije, ali da je deo sačuvan i da se ne očekuju nove razorne detonacije. Prema direktoru fabrike Stanoju Biočaninu, prva eksplozija dogodila se u objektu T3 za sušenje eksploziva. Krizni štab GO Obrenovac proglasio je vanrednu situaciju i evakuaciju celog naselja; Grad Beograd proglasio je vanrednu situaciju u Obrenovcu i na Čukarici, a Hala 3 Beogradskog sajma postaje prihvatni centar. Poginulo je najmanje 11 ljudi, među njima vatrogasac-spasilac iz Obrenovca; spasilački timovi izvukli su 48 osoba iz ruševina, a prema premijeru u tehničkom mandatu Đuri Macutu pomoć u bolnicama zatražilo je najmanje 1.772 ljudi. Vrhovno javno tužilaštvo poverilo je predmet Tužilaštvu za organizovani kriminal, koje vodi uviđaj, pa se VJT u Beogradu povuklo iz postupanja i ponudilo pomoć; zvaničan uzrok nije utvrđen. Ministar odbrane u tehničkom mandatu Bratislav Gašić rekao je da se ne isključuje ni diverzija, a direktor VBA da zasad nema dokaza o njoj. Vlada u tehničkom mandatu i Republički štab za vanredne situacije održali su hitne sednice, a Vlada je proglasila Dane žalosti od 13. do 15. decembra. 13. dec: u blizini fabrike pronađena su još dva tela, pa je broj poginulih, prema dosadašnjim informacijama, 13 (među njima i majorka Žandarmerije Milica Tešić). Nadležni javni tužilac izdao je naredbu o strogoj zabrani ulaska u evakuisanu zonu. Održana je sednica Saveta za nacionalnu bezbednost koju je sazvao v.d. predsednika Republike Aleksandar Čupić, uz prisustvo vrhovne javne tužiteljke i glavnog tužioca za organizovani kriminal; Čupić je posle sednice rekao da su požari pod kontrolom, da se povratak građana još ne preporučuje, da je pojačana bezbednost vojnih objekata i namenske industrije i da JTOK istražne radnje zasad vodi van fabrike, a pristup će dobiti 24 časa posle poslednje detonacije. Uveče je ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić saopštio da je broj poginulih porastao na 14 (među njima, prema MUP-u, verovatno jedan državljanin Indonezije). Čupić je za RTS rekao da je tužilaštvu dato puno poverenje, ali i odgovornost za rezultate istrage, i da je ministar Gašić objasnio da nije hteo da usmerava istragu. Evakuisani su iz škola premešteni na Beogradski sajam (141 osoba). 14. dec: prema RTS-u, 1.727 povređenih pregledano je u zdravstvenim ustanovama; Nebojša Panić iz Uprave za vanredne situacije kaže da se čuju manje eksplozije, ali bez opasnosti od novih požara, i da bi tužilac i forenzičari u fabrički krug mogli oko 48 sati posle prestanka detonacija. Direktor fabrike Stanoje Biočanin rekao je za TV Kurir da je godinama upozoravao nadležne na nedostatak prostora za skladištenje eksploziva i da će odgovarati bez obzira na ishod istrage. Posle vanredne sednice Vlade i Republičkog štaba za vanredne situacije Macut je saopštio da Srbija aktivira Mehanizam civilne zaštite EU; Vlada je proglasila elementarnu nepogodu (tehničko-tehnološku nesreću) i otvorila namenski račun za donacije. Evropski komesar za odbranu Andrijus Kubilijus pozvao je, prema FT-u, srpske vlasti da ispitaju i mogućnost namernog čina; dokazi o sabotaži zasad nisu javno predstavljeni. Požar u bloku B je ugašen, a deo bloka A još tinja. Prema Ambasadi Indonezije, traga se za troje indonežanskih državljana, a Dačić je rekao da su nedaleko od Bariča preminule još dve osobe i da će obdukcija pokazati da li su žrtve eksplozije. Skupštinski Odbor za odbranu i unutrašnje poslove saopštio je da od Ministarstva odbrane nije dobio zadovoljavajuće odgovore. Sindikalni poverenik Marko Tešić tvrdi da je u fabrici bilo više eksploziva nego što je dozvoljeno. Delegacija EU potvrdila je prijem zahteva Srbije za pomoć. 15. dec: zvanični bilans ostaje 14 poginulih i 1.727 povređenih, a pretraga terena se nastavlja. Požar u bloku A je lokalizovan. Po nalogu JTOK-a policija je obavila informativni razgovor sa direktorom Biočaninom, a uviđaj u fabrici počeće kada to bude bezbedno. BIRN je objavio da je inspekcija MUP-a krajem 2025. u fabrici našla stotine tona eksploziva preko dozvoljene količine i utvrdila neposrednu opasnost od eksplozije; nije poznato da li su naložene mere sprovedene. Biočanin je priznao da je bilo više eksploziva nego što je dozvoljeno i tvrdi da Ministarstvo odbrane od 2018. nije odgovaralo na zahteve za izmeštanje skladišta. Za 17. decembar najavljena je poseta Ursule fon der Lajen i Marte Kos. 16. dec: Ministarstvo odbrane odbacilo je Biočaninove tvrdnje i navelo da je fabrika koristila 59 odsto obezbeđenih skladišta i da nije prijavila prekoračenje dozvoljene količine. VBA je saopštila da nije nadležna za bezbednost fabrike. U bolnicama je još 212 povređenih, od kojih 23 na intenzivnoj nezi. Stigli su prvi timovi EU iz Slovenije, Rumunije i Italije, koji će ispitati vodu i zemljište i proceniti da li je povratak stanovnika bezbedan. Požar u fabrici je u potpunosti ugašen. Istog dana je, na zahtev tužioca TOK-a, u Službi za borbu protiv terorizma saslušan ministar odbrane u tehničkom mandatu Bratislav Gašić, a telefon mu je oduzet radi pretresa i veštačenja; Gašić je za Tanjug rekao da je saslušan u svojstvu građanina. 17. dec: javni tužilac JTOK-a sa pripadnicima Vojske i MUP-a započeo je uviđaj: pregledana je Upravna zgrada i izuzeti su serveri i računari sa snimcima sigurnosnih kamera fabrike, radi veštačenja; u delu kruga pronađena je opasna materija, koja je obezbeđena i evakuisana, a uviđaj se nastavlja posle izrade sigurnosnih koridora. Prema državnoj sekretarki Ministarstva zdravlja, poslednja brojka poginulih koju je objavio MUP je 15. Ursula fon der Lajen i Marta Kos posetile su Srbiju; EU je najavila 60 miliona evra za obnovu i pogođene porodice. Ambasada SAD ponudila je stručnu pomoć u istrazi, a poslanik SNS Uglješa Mrdić dao je iskaz u JTOK-u povodom zahteva za zajedničku istragu sa EU. 18. dec: MUP je saopštio da je broj poginulih porastao na 16 (jedan vatrogasac-spasilac i 15 građana) i da je identitet utvrđen za 14 osoba; iz ruševina je spaseno 48 ljudi. Koordinaciju sanacije preuzimaju Grad Beograd i GO Obrenovac, a leva strana Bariča ostaje crvena bezbednosna zona. V.d. predsednika Republike Čupić sazvao je za 19. decembar sednicu Saveta za nacionalnu bezbednost. 19. dec: posle sednice Saveta za nacionalnu bezbednost Čupić je saopštio zaključak da se istraga internacionalizuje i da se, na zahtev tužilaštva, zatraži međunarodna stručna pomoć; prema njegovim rečima, obavljeno je više od 2.000 uviđajnih radnji i saslušani su i pojedini nosioci vlasti. Njujork tajms je, pozivajući se na neimenovane američke zvaničnike, objavio da američke službe procenjuju da iza eksplozija stoji ruska vojna obaveštajna služba GRU; Moskva to odbacuje kao insinuaciju, a srpski organi uzrok nisu utvrdili. 20. dec: Dačić je rekao da se za još četiri preminule osobe obdukcijom utvrđuje da li su žrtve eksplozije. Tužilac Vrhovnog javnog tužilaštva Branko Stamenković rekao je da je radna pretpostavka JTOK-a teško delo protiv opšte sigurnosti, da su sve opcije otvorene i da 21. decembra u Beograd stiže misija Evrodžasta (tri tužioca i dva eksperta). 21. dec: direktor KBC Zemun saopštio je da je dan ranije preminuo pacijent povređen u eksploziji. Počela je procena štete na objektima i objavljen je javni poziv za prijavu štete (rok 60 dana); timovi Mehanizma civilne zaštite EU završili su rad na terenu. Portparol Evropske komisije izrazio je zabrinutost zbog obaveštajnih izveštaja o mogućoj umešanosti Rusije, a ruski ministar Maksim Rešetnjikov odbacio je takve navode u Beogradu. 22. dec: Dačić je saopštio da je broj potvrđenih žrtava porastao na 20 i da istragu vode isključivo domaći organi, uz ekspertsku pomoć stranih stručnjaka. Vlada u tehničkom mandatu osnovala je radnu grupu koja u roku od 30 dana predlaže kriterijume za procenu štete i iznos državne pomoći. Njujork tajms je, pozivajući se na neimenovane zapadne zvaničnike i preliminarne dokaze, objavio da su najverovatnije korišćeni naoružani dronovi po nalogu Rusije; Kremlj to odbacuje, a srpski organi uzrok nisu utvrdili. 23. dec: prema nedeljniku Vreme, za dva dana pregledano je 950 objekata, od kojih je oko četvrtine neupotrebljivo. Prema izveštaju predstavljenom na sednici Štaba u Obrenovcu, od 914 pregledanih objekata van crvene zone 82 su potpuno upotrebljiva, 299 uz preporuke, 368 je privremeno neupotrebljivo, a 165 neupotrebljivo. Danas je, pozivajući se na izvore iz vojske, objavio da je u TOK-u obavljen informativni razgovor sa generalom Nikolom Matovićem, šefom kabineta ministra odbrane i predsednikom Nadzornog odbora fabrike. 24. dec: prema Gradu Beogradu, pregledan je 1.701 objekat, a oko polovine je teško ili potpuno oštećeno; štetu je prijavilo 1.200 građana. 25. dec: vodosnabdevanje još nije moguće jer je postrojenje u crvenoj zoni, a provera gasne mreže je u završnoj fazi. 26. dec: na lečenju je još oko 170 povređenih, od kojih devetoro u kritičnom stanju; pregledano je više od 3.000 objekata, a 26 odsto je potpuno devastirano. Pre obilaska skupštinskog odbora vojska je iznad fabrike oborila dron čije poreklo nije utvrđeno. 29. dec: Crveni krst počinje isplatu po 242.840 dinara domaćinstvima sa oštećenim kućama; pregledano je 4.200 objekata, od kojih je oko četvrtine neupotrebljivo.",
    "osobe": "„Prva iskra – Namenska” · Sektor za vanredne situacije MUP · Tužilaštvo za organizovani kriminal · Krizni štab GO Obrenovac · Đuro Macut · Bratislav Gašić",
    "red": 88,
    "status": "zvanicno",
@@ -13947,10 +14150,11 @@
     "https://razglas-news.com/2026/12/11/dragan-j-vucicevic-osumnjicen-za-rasnu-diskriminaciju-i-izazivanje-nacionalne-i-verske-mrznje/",
     "https://www.rtv.rs/sr_lat/hronika/vucicevic-saslusan-u-centralnom-zatvoru-zbog-sumnje-na-izazivanje-verske-i-nacionalne-mrznje_1768583.html",
     "https://n1info.rs/vesti/produzen-pritvor-draganu-j-vucicevicu/",
-    "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/"
+    "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/",
+    "https://www.rtv.rs/sr_lat/hronika/sud-pritvor-draganu-vucicevicu-produzen-zakonski_1770106.html"
    ],
    "naslov": "Uhapšen vlasnik TV Informer Dragan J. Vučićević",
-   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu). 25. dec: Drugi osnovni sud produžio mu je pritvor do 30 dana zbog opasnosti od ponavljanja dela; odbrana tvrdi da pisano rešenje nije postojalo kada je prethodni pritvor istekao. 26. dec: prema njegovom advokatu, i VJT u Kraljevu zatražilo je pritvor u svom predmetu, a ročište je zakazano za 29. decembar.",
+   "opis": "Po nalogu Drugog osnovnog javnog tužilaštva u Beogradu MUP (PS Voždovac) doneo je rešenje o zadržavanju Dragana J. Vučićevića zbog osnova sumnje da je izvršio krivična dela izazivanje panike i nereda u produženom trajanju (čl. 343 st. 2 KZ) i ometanje pravde (čl. 336b KZ). Aleksandar Vučić i poslanici „Srbija pobeđuje” tvrde da je uhapšen zbog novinarskog rada; Jovo Bakić (Studentska lista) izjavio je da se sa svakim ko prekrši zakon postupa po zakonu. 26. nov: na saslušanju u Drugom OJT Vučićević je negirao krivicu; tužilaštvo je predložilo pritvor, a sud mu je istog dana odredio pritvor do 30 dana zbog opasnosti od ponavljanja krivičnog dela. 4. dec: odbijene su žalbe odbrane, pa ostaje u pritvoru do 25. decembra. 11. dec: VJT u Kraljevu potvrdilo je FoNetu da je Vučićević osumnjičeni u posebnom postupku zbog rasne i druge diskriminacije i izazivanja nacionalne, rasne i verske mržnje, zbog komentara o studentima Državnog univerziteta u Novom Pazaru. 22. dec: tužioci iz Kraljeva saslušavaju ga u tom postupku u Centralnom zatvoru u Beogradu (prema Radaru i FoNetu). 25. dec: Drugi osnovni sud produžio mu je pritvor do 30 dana zbog opasnosti od ponavljanja dela; odbrana tvrdi da pisano rešenje nije postojalo kada je prethodni pritvor istekao. 26. dec: prema njegovom advokatu, i VJT u Kraljevu zatražilo je pritvor u svom predmetu, a ročište je zakazano za 29. decembar. 28. dec: Drugi osnovni sud saopštio je da je rešenje o produženju pritvora doneto 25. decembra, u zakonskom roku, i da o eventualnim propustima po žalbi odlučuje Viši sud.",
    "osobe": "Dragan J. Vučićević · TV Informer · Drugo OJT Beograd",
    "red": 90,
    "status": "zvanicno",
@@ -14050,10 +14254,12 @@
     "https://n1info.rs/vesti/odredjen-pritvor-vladimiru-mandicu/",
     "https://www.rts.rs/lat/vesti/region/6104263/vladimir-mandic-uhapsen-u-istocnom-sarajevu.html",
     "https://www.rtv.rs/sr_lat/hronika/tuzilastvo-bih-smatra-da-postoje-uslovi-za-izrucenje-vladimira-mandica-srbiji_1769435.html",
-    "https://razglas-news.com/2026/12/28/mediji-u-bih-vladimir-mandic-bice-izrucen-srbiji/"
+    "https://razglas-news.com/2026/12/28/mediji-u-bih-vladimir-mandic-bice-izrucen-srbiji/",
+    "https://vreme.com/drustvo/sud-bih-odredio-ekstradicioni-pritvor-vladimiru-mandicu/",
+    "https://www.rtv.rs/sr_lat/hronika/vladimiru-mandicu-odredjen-ekstradicioni-pritvor-ali-ne-i-odluka-o-izrucenju-srbiji_1770198.html"
    ],
    "naslov": "Niš: poternica za vlasnikom firme „Manco plus” Vladimirom Mandićem zbog EU projekta",
-   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak. 25. dec: na ročištu je Tužilaštvo BiH ocenilo da postoje uslovi za izručenje Srbiji, što odbrana osporava; o izručenju se odlučuje zasebno. 28. dec: prema portalu Raport, Sud BiH prihvatio je predlog Tužilaštva BiH za ekstradicioni pritvor, čime počinje postupak izručenja.",
+   "opis": "Posebno odeljenje za suzbijanje korupcije VJT u Nišu naložilo je lišenje slobode i zadržavanje do 48 sati V.M., vlasnika firme „Manco plus” d.o.o. Beograd, zbog sumnje na zloupotrebu položaja odgovornog lica u sprovođenju IPA projekta Bugarska – Srbija (275.320 evra, finansirala EU). Osumnjičeni se nalazi van Srbije; pretresi su obavljeni. Prema N1, reč je o bivšem rukometašu i članu SNS Vladimiru Mandiću. Postupa se u koordinaciji sa Komisijom VJT. 26. nov: na predlog VJT sud u Nišu odredio je pritvor i raspisao poternicu za Mandićem. Prema rečima tužioca Aleksandra Radosavljevića za RTS, Mandić je 9. nov, dve nedelje pre pokretanja istrage, preko prelaza Sremska Rača prešao u BiH. 11. dec: Mandić je uhapšen u Istočnom Sarajevu po poternici Interpola Beograd; Sud BiH odredio mu je ekstradicioni pritvor do 28. decembra, a on se protivi izručenju i traži redovan ekstradicioni postupak. 25. dec: na ročištu je Tužilaštvo BiH ocenilo da postoje uslovi za izručenje Srbiji, što odbrana osporava; o izručenju se odlučuje zasebno. 28. dec: Sud BiH odredio je Mandiću ekstradicioni pritvor, koji može da traje najduže do 11. juna 2027. O izručenju još nije odlučeno, a odbrana je najavila žalbu na pritvor.",
    "osobe": "Vladimir Mandić · „Manco plus” · VJT Niš",
    "red": 60,
    "status": "zvanicno",
@@ -15833,9 +16039,9 @@
    "id": "o14"
   },
   {
-   "azurirano": "2026-11-07",
+   "azurirano": "2026-12-29",
    "datum": "2026-11-05",
-   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet.",
+   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet. 28. dec: poslanik Ilija Srdanović upozorio je da je u Vojvodini, pre izbora nove vlade, raspisano 11 konkursa za direktore i da se tako ozvaničava status dosadašnjih vršilaca dužnosti.",
    "naslov": "Reorganizacija uprava zdravstvenih ustanova i regularni konkursi",
    "opis": "Po formiranju vlade reorganizacija upravljačkog kadra u zdravstvenim ustanovama, u skladu sa zakonom, i raspisivanje konkursa za direktore.",
    "status": "najavljeno",
@@ -16527,10 +16733,10 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54622.941.html",
     "https://www.rtv.rs/sr_lat/politika/skupstinski-odbor-za-obrazovanje-nije-prihvatio-izvestaje-o-radu-ministarstva-prosvete_1770151.html",
     "https://razglas-news.com/2026/12/28/odbor-za-obrazovanje-nije-prihvatio-izvestaje-o-radu-ministarstva-prosvete/",
-    "https://nova.rs/vesti/politika/skupstinski-odbor-odlozio-izbor-direktora-kancelarije-za-informacionu-bezbednost-do-1-jula/",
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
+    "https://nova.rs/vesti/politika/skupstinski-odbor-odlozio-izbor-direktora-kancelarije-za-informacionu-bezbednost-do-1-jula/"
    ],
    "naslov": "Četvrta sednica",
    "odluke": [
@@ -16543,11 +16749,11 @@
     },
     {
      "ishod": "usvojeno",
-     "napomena": "Rok za imenovanje direktora Kancelarije za informacionu bezbednost pomera se sa 1. januara na 1. jul 2027.",
+     "napomena": "Prihvaćen jednoglasno. Rok za imenovanje direktora Kancelarije za informacionu bezbednost pomera se sa 1. januara na 1. jul 2027.",
      "naslov": "Predlog izmena Zakona o informacionoj bezbednosti, u načelu"
     }
    ],
-   "opis": "Odbor je razmatrao izveštaje o radu Ministarstva prosvete, koje je predstavila državna sekretarka Anđelka Mirković, i izmene Zakona o informacionoj bezbednosti.",
+   "opis": "Odbor je razmatrao izveštaje o radu Ministarstva prosvete, izmene Zakona o informacionoj bezbednosti i stanje u visokom obrazovanju, uključujući rad Nacionalnog tela za akreditaciju.",
    "organ": "skupstina",
    "status": "odrzana",
    "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
@@ -16556,12 +16762,23 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/odbor-za-kulturu-fokus-na-ustanove-kulture-i-pozorista_1770204.html",
     "https://www.rts.rs/lat/vesti/politika/6116455/odbor-za-kulturtu-i-informisanje-informer-rts.html",
+    "https://www.danas.rs/vesti/drustvo/nova-radar-odbor-skupstina-alpak-sns/",
     "https://n1info.rs/vesti/sper-od-januara-900-od-ukupno-1100-zaposlenih-u-rtv-primace-minimalac/",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
    ],
    "naslov": "Sednica odbora",
    "odluke": [
+    {
+     "ishod": "usvojeno",
+     "naslov": "Naredne sednice u Leskovcu i Subotici zbog stanja u narodnim pozorištima"
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Upućuje se Ministarstvu kulture i građevinskoj, ekološkoj i vodnoj inspekciji.",
+     "naslov": "Zahtev za hitno objašnjenje o radovima u koritu Resave kod manastira Manasija"
+    },
     {
      "ishod": "odbijeno",
      "naslov": "Predlog Nebojše Bakareca da se raspravlja o hapšenju Dragana J. Vučićevića"
@@ -16569,13 +16786,9 @@
     {
      "ishod": "odbijeno",
      "naslov": "Predlog da se raspravlja o odbijenim akreditacijama medija u štabu „Studenti ponovo pobeđuju”"
-    },
-    {
-     "ishod": "u_raspravi",
-     "naslov": "Stanje u RTS-u i RTV-u"
     }
    ],
-   "opis": "Na dnevnom redu bili su stanje u pozorištima van Beograda, zaštita manastira Manasija, RTS i RTV i problemi novinara Nove i Radara. Zaključci u trenutku ažuriranja nisu bili objavljeni.",
+   "opis": "Odbor je razmatrao stanje u pozorištima van Beograda, zaštitu manastira Manasija, RTS i RTV i položaj novinara Nove i Radara.",
    "organ": "skupstina",
    "status": "odrzana",
    "telo": "Odbor za kulturu i informisanje",
@@ -16584,13 +16797,14 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54624.941.html",
+    "https://vreme.com/vesti/cacilend-slusanje-mup-krik-kriminalci/",
     "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28",
     "https://www.parlament.gov.rs/sednica.54573.941.html"
    ],
    "naslov": "Javno slušanje o kampu u Pionirskom parku („Ćacilend”)",
    "odluke": [],
-   "opis": "Slušanje je počelo posle 15 časova, uz ministra policije u tehničkom mandatu Ivicu Dačića i direktora policije Dragana Vasiljevića. Zaključci u trenutku ažuriranja nisu bili objavljeni.",
+   "opis": "Slušanje je trajalo do kasno uveče, uz predstavnike MUP-a, stručnjake, novinare i udruženja. Učesnici traže da se utvrdi ko je odlučio o kampu i ko ga je plaćao; odluke nisu objavljene.",
    "organ": "skupstina",
    "status": "odrzana",
    "telo": "Odbor za odbranu i unutrašnje poslove",
