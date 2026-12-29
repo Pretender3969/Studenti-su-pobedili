@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-29T07:24+00:00",
+ "generisano": "2026-12-29T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-29",
   "izbori": "2026-10-25",
@@ -61,9 +61,109 @@
    }
   ],
   "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Svečana sednica na kojoj će Radomir Saičić položiti zakletvu očekuje se posle božićnih praznika. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
-  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku, rekao je Čupić 28. decembra. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
+  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku, a Šoškić očekuje da preuzme dužnost do sredine januara. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "korupcija",
+   "naslov": "EXPO 2027: do sada potrošeno 1,37 milijardi evra, ugovori vredni do 1,7 milijardi",
+   "red": 93,
+   "sazetak": "Podatke je na zajedničkoj sednici pet skupštinskih odbora izneo državni sekretar Ministarstva finansija Saša Stevanović. Sa PDV-om je od 2023. realizovano 214 milijardi dinara, a do kraja projekta moglo bi da se potroši još 330,5 miliona evra. Ministar Siniša Mali nije došao na sednicu.",
+   "url": "https://n1info.rs/biznis/pet-skupstinskih-odbora-o-expo-2027-kolika-je-vrednost-do-sada-zakljucenih-ugovora-a-koliko-je-potroseno-novca/",
+   "id": "v1314"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Vlada Srbije",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu usvojila uredbu o privremenom finansiranju do kraja marta",
+   "red": 92,
+   "sazetak": "Za prvi kvartal 2027. predviđeni su prihodi od 564,4 milijarde i rashodi od 725,8 milijardi dinara. U tom periodu država neće izdavati garancije ni uzimati nove projektne zajmove.",
+   "url": "https://www.srbija.gov.rs/vest/1015779/vlada-usvojila-uredbu-o-privremenom-finansiranju-do-marta-2027-godine.php",
+   "id": "v1315"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Narodna skupština",
+   "kategorija": "institucije",
+   "naslov": "Odbor za finansije ispituje razloge za razrešenje Saveta guvernera NBS",
+   "red": 91,
+   "sazetak": "Zaključak je usvojen jednoglasno zbog sumnji u način na koji je Savet vršio nadležnosti u slučaju Alta banke, pre svega nadzor nad upravljanjem rizicima i unutrašnjim kontrolama. Time postupak razrešenja još nije pokrenut.",
+   "url": "https://www.parlament.gov.rs/sednica.54632.941.html",
+   "id": "v1316"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1 / JTOK",
+   "kategorija": "korupcija",
+   "naslov": "Guvernerka Jorgovanka Tabaković biće ispitana kao svedok u slučaju Alta banke",
+   "red": 90,
+   "sazetak": "JTOK je za N1 potvrdio da je ispitivanje zakazano za 12. januar. Kao svedok biće ispitan i direktor Sektora za kontrolu poslovanja banaka NBS Darko Stamenković. Osumnjičeni su Davor Macura i drugi.",
+   "url": "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke/",
+   "id": "v1317"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder / Tajms",
+   "kategorija": "institucije",
+   "naslov": "Šoškić za Tajms: razmotriću poziv Rusiji da se uključi u istragu o Bariču",
+   "red": 86,
+   "sazetak": "Kandidat za premijera kaže da ne bi isključio nijednu mogućnost i da bi multinacionalna istraga bila korisna. Dužnost očekuje da preuzme do sredine januara. Traži i da istraga o događaju na protestu 15. marta 2025. bude završena i transparentna.",
+   "url": "https://insajder.net/vesti/soskic-bio-sam-na-ulici-15-marta-verujem-da-je-nesto-upotrebljeno-razmotricemo-ucesce-rusije-u-istrazi-u-baricu",
+   "id": "v1318"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Vreme",
+   "kategorija": "korupcija",
+   "naslov": "EXPO 2027: otkazivanje bi, prema proceni, koštalo oko 92 miliona evra obeštećenja",
+   "red": 82,
+   "sazetak": "Komesarka Jagoda Lazarević navela je 1,1 milion evra za Međunarodni biro za izložbe i oko 90,8 miliona za države učesnice, uz ogradu da iznos može biti i veći. Poslanik Vladan Kuzmanović procenjuje štetu na pola milijarde do milijardu evra. Raskinuti su ugovori sa firmama koje nisu zamenile garancije Alta banke.",
+   "url": "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/",
+   "id": "v1319"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "mediji",
+   "naslov": "SNS podneo predlog za razrešenje svih osam članova Saveta REM-a",
+   "red": 78,
+   "sazetak": "Ana Brnabić tvrdi da Savet cenzuriše medije, krši zakon i izvršava naredbe Studentske liste, i traži hitnu raspravu u Skupštini. U izvoru nema odgovora REM-a.",
+   "url": "https://n1info.rs/vesti/sns-trazi-smenu-svih-clanova-saveta-rem-a/",
+   "id": "v1320"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder",
+   "kategorija": "bezbednost",
+   "naslov": "Insajder: „Prva iskra” nije sprovela sve mere zaštite od požara, postupak zastareo",
+   "red": 76,
+   "sazetak": "MUP je mere naložio 2019, a kontrolu sproveo tek u novembru 2024. i potom podneo prekršajni zahtev protiv fabrike i direktora Stanoja Biočanina. Prekršajni sud u Obrenovcu obustavio je postupak zbog zastarelosti. Ni mere naložene 2025. nisu u celosti sprovedene.",
+   "url": "https://insajder.net/vesti/mup-prvoj-iskri-2019-nalozio-mere-zastite-od-pozara-inspekcija-utvrdila-da-nisu-sve-primenjene-postupak-pred-sudom-zastareo-video",
+   "id": "v1321"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: Stefanović i tužioci beogradskog VJT izjasnili se o disciplinskim prijavama",
+   "red": 74,
+   "sazetak": "Prema saznanjima portala, pisana izjašnjenja prosleđena su disciplinskom tužiocu, a sledi zakazivanje disciplinskih rasprava. Datum još nije poznat.",
+   "url": "https://nova.rs/vesti/hronika/sledi-zakazivanje-disciplinske-rasprave-protiv-nenada-stefanovica-tuzioci-beogradskog-vjt-dostavili-pisana-izjasnjenja/",
+   "id": "v1322"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Narodna skupština",
+   "kategorija": "korupcija",
+   "naslov": "I Odbor za privredu formirao radnu grupu za praćenje poslovanja Telekoma Srbija",
+   "red": 72,
+   "sazetak": "Čine je poslanici Studentske liste Sreten Stojanović, Dražen Drašković i Miloš Todorović. Sarađivaće sa istovetnom radnom grupom Odbora za finansije.",
+   "url": "https://www.parlament.gov.rs/sednica.54634.941.html",
+   "id": "v1323"
+  },
   {
    "datum": "2026-12-29",
    "izvor": "N1",
@@ -76,6 +176,86 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Danas / VJT u Nišu",
+   "kategorija": "institucije",
+   "naslov": "Slučaj Danke Ilić: predmet protiv sedam policajaca iz Bora prelazi u OJT u Boru",
+   "red": 68,
+   "sazetak": "VJT u Nišu ustupilo je spise pošto su sudovi utvrdili da niški organi nisu nadležni. Policajci se sumnjiče za tešku telesnu povredu i zlostavljanje i mučenje dvojice osumnjičenih.",
+   "url": "https://www.danas.rs/vesti/drustvo/osnovno-javno-tuzilastvo-u-boru-preuzima-slucaj-uhapsenih-policajaca-zbog-zlostavljanja-i-mucenja-osumnjicenih-za-ubistvo-danke-ilic/",
+   "id": "v1324"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Forbes Srbija",
+   "kategorija": "bezbednost",
+   "naslov": "Forbes: Ministarstvo odbrane 2016. tražilo da „Mei Ta” bude 100 metara od „Prve iskre”",
+   "red": 66,
+   "sazetak": "Reč je o najmanjoj udaljenosti iz pravilnika iz 1969. Prema merenju redakcije, najbliži pogon „Mei Ta” bio je oko 180 metara od prvih zgrada u krugu „Prve iskre”.",
+   "url": "https://forbes.n1info.rs/biznis/propisi/otkrivamo-koliko-je-ministarstvo-odbrane-trazilo-da-se-mei-ta-odmakne-od-prve-iskre-baric/",
+   "id": "v1325"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Razglas / Moj Novi Sad",
+   "kategorija": "korupcija",
+   "naslov": "Agencija nije proveravala izveštaje o imovini Dine Vučinić",
+   "red": 64,
+   "sazetak": "Agencija za sprečavanje korupcije navodi da nije vršila ni redovnu ni vanrednu proveru podataka poslanice SNS i predsednice Skupštine Novog Sada. Upozorenje joj je izrekla 2017. zbog obavljanja dve javne funkcije bez saglasnosti. Povod su navodi pokreta Bravo o njenom zaposlenju u Elektrodistribuciji.",
+   "url": "https://razglas-news.com/2026/12/29/agencija-za-sprecavanje-korupcije-izvestaji-dine-vucinic-o-imovini-i-prihodima-nisu-proveravani/",
+   "id": "v1326"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1 / Vlada Srbije",
+   "kategorija": "institucije",
+   "naslov": "Dimović: Srbima sa Kosova nisu produženi ugovori; Kancelarija za KiM to negira",
+   "red": 62,
+   "sazetak": "Poslanik Studentske liste poziva se na prijave upućene skupštinskom odboru i traži pisano izjašnjenje Kancelarije. Ona tvrdi da se ugovori u lokalnim samoupravama produžavaju automatski, a da su za zdravstvo, prosvetu i kulturu nadležna ministarstva.",
+   "url": "https://n1info.rs/vesti/dimovic-srbi-sa-kosova-prijavili-odboru-da-im-ugovori-nisu-produzeni-u-srpskim-institucijama/",
+   "id": "v1327"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Danas",
+   "kategorija": "bezbednost",
+   "naslov": "Studenti Pravnog fakulteta u Kragujevcu: izloženi smo pretnjama i optužbama bez dokaza",
+   "red": 61,
+   "sazetak": "Navode da im se pripisuje saradnja sa službama i SNS-om i da su tome doprineli i pojedini poslanici, koje ne imenuju. Odbacuju tvrdnje o sukobu plenuma i Studentske liste. U izvoru nema odgovora poslanika.",
+   "url": "https://www.danas.rs/vesti/politika/studentski-pokret-pfkg-pojedini-rade-na-tome-da-se-izgubi-poverenje-izmedju-studenata-i-studentske-liste/",
+   "id": "v1328"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1 / NUNS",
+   "kategorija": "mediji",
+   "naslov": "NUNS: nove uznemirujuće poruke redakciji portala Vranje njuz i njihovoj deci",
+   "red": 60,
+   "sazetak": "Poruke su stigle sa istog naloga kao u junu, kada je slučaj prijavljen tužilaštvu. Pretnje je na mrežama dobio i kolumnista Danasa Dejan Hristov. NUNS traži hitnu istragu.",
+   "url": "https://n1info.rs/vesti/nuns-preceno-porodicama-redakcije-vranje-njuz/",
+   "id": "v1329"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Danas",
+   "kategorija": "izbori",
+   "naslov": "Putin čestitao Saičiću pobedu na predsedničkim izborima",
+   "red": 59,
+   "sazetak": "Telegram je upućen diplomatskim kanalima, navela je Ambasada Rusije, koja rezultat vidi kao nastavak političkih procesa u zemlji.",
+   "url": "https://www.danas.rs/vesti/politika/putin-cestitao-saicicu-pobedu-na-izborima/",
+   "id": "v1330"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Branislav Orlić novi v.d. direktora Republičkog zavoda za zaštitu spomenika kulture",
+   "red": 58,
+   "sazetak": "Vlada u tehničkom mandatu imenovala ga je odlukom od 24. decembra. Zamenio je Gorana Vasića, optuženog u slučaju Generalštab, koji je dan ranije podneo ostavku.",
+   "url": "https://insajder.net/vesti/novi-vd-direktora-republickog-zavoda-za-zastitu-spomenika-kulture-branislav-orlic",
+   "id": "v1331"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "RTV",
    "kategorija": "bezbednost",
    "naslov": "Barič: počinje isplata po 242.840 dinara domaćinstvima sa oštećenim kućama",
@@ -83,6 +263,46 @@
    "sazetak": "Novac isplaćuje Crveni krst Srbije u Bariču, Maloj Moštanici i Mislođinu. Stručnjaci su pregledali 4.200 objekata, od kojih je oko četvrtine, prema prvim procenama, neupotrebljivo.",
    "url": "https://www.rtv.rs/sr_lat/drustvo/pocinje-isplata-pomoci-ziteljima-barica-svaki-cetvrti-pregledani-objekat-neupotrebljiv_1770281.html",
    "id": "v1313"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Apelacioni sud: bivši inspektor Predrag Simonović zlostavljan na radu u MUP-u",
+   "red": 56,
+   "sazetak": "MUP mora da mu isplati 900.000 dinara odštete i da objavi presudu u medijima. Sud je utvrdio da su ga od 2011. do 2015. zlostavljali nadređeni Dragan Timotijević i Nevenko Marić. Simonović je radio na slučajevima ubistava novinara Ćuruvije i Pantića.",
+   "url": "https://insajder.net/vesti/apelacioni-sud-utvrdio-da-je-penzionisani-policajac-pretpeo-zlostavljanje-na-radu",
+   "id": "v1332"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Predsednik Skupštine opštine Ćićevac Miloš Radosavljević podneo ostavku",
+   "red": 55,
+   "sazetak": "Funkcioner SNS naveo je lične razloge.",
+   "url": "https://n1info.rs/vesti/ostavku-podneo-predsednik-skupstine-opstine-cicevac/",
+   "id": "v1333"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Istraživači: u Bariču najmanje pet eksplozija, najjača bila druga",
+   "red": 53,
+   "sazetak": "Zarija Lukić, Tijana Prodanović i Dragana Ilić koristili su javne podatke seizmografa i merenja vazdušnog pritiska. Najjaču eksploziju procenjuju na nekoliko stotina tona TNT-a, uz napomenu da je to najnesigurniji deo nalaza. Rad nije deo zvanične istrage.",
+   "url": "https://n1info.rs/vesti/srpski-istrazivaci-rekonstruisali-eksplozije-u-baricu/",
+   "id": "v1334"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Osamnaest privatnih vrtića: Beograd kasni sa subvencijama, prete zatvaranja",
+   "red": 52,
+   "sazetak": "Vrtići su od predsednika Skupštine i poslanika zatražili pomoć i hitnu isplatu dugovanja. Subvencionisane privatne vrtiće pohađa oko 26.000 dece. U izvoru nema odgovora Grada.",
+   "url": "https://n1info.rs/vesti/privatni-vrtici-upozoravaju-zbog-kasnjenja-subvencija-prete-zatvaranja-i-otkazi/",
+   "id": "v1335"
   },
   {
    "datum": "2026-12-28",
@@ -13197,6 +13417,37 @@
  ],
  "hronika": [
   {
+   "datum": "2026-12-29",
+   "iznos": "1,37 mlrd. € (do 1,7 mlrd. €)",
+   "izvori": [
+    "https://n1info.rs/biznis/pet-skupstinskih-odbora-o-expo-2027-kolika-je-vrednost-do-sada-zakljucenih-ugovora-a-koliko-je-potroseno-novca/",
+    "https://www.rtv.rs/sr_lat/politika/pet-skupstinskih-odbora-o-ekspu-ugovori-vredni-1-7-milijardi-evra-za-ceremonije-otvaranja-i-zatvaranja-19-8-miliona_1770383.html",
+    "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/",
+    "https://insajder.net/vesti/lazarevic-srbija-bi-u-slucaju-otkazivanja-ekspa-morala-da-plati-11-mln-evra-medunarodnom-birou-za-izlozbe"
+   ],
+   "naslov": "Pet skupštinskih odbora o EXPO 2027: potrošeno 1,37 milijardi evra",
+   "opis": "Na zajedničkoj sednici razmatran je izveštaj Vlade u tehničkom mandatu. Državni sekretar Ministarstva finansija Saša Stevanović rekao je da osnovna vrednost pet ugovora iznosi 1,3 milijarde evra, a sa rezervama 1,7 milijardi, bez PDV-a, i da bi moglo da se potroši još 330,5 miliona. Ugovor za ceremonije otvaranja i zatvaranja vredi 19,8 miliona evra. Komesarka Jagoda Lazarević priznala je kašnjenje i procenila da bi otkazivanje koštalo 1,1 milion evra prema Međunarodnom birou za izložbe i oko 90,8 miliona prema državama učesnicama. Predsednik Odbora za prostorno planiranje Aleksandar Milojković ocenio je da izveštaj nije pouzdana osnova za odluku o nastavku projekta. Ministar finansija Siniša Mali nije došao.",
+   "osobe": "Saša Stevanović · Jagoda Lazarević · Danilo Jerinić · Aleksandar Milojković · Vladan Kuzmanović · Narodna skupština",
+   "red": 85,
+   "status": "zvanicno",
+   "tip": "korak",
+   "id": "h170"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvori": [
+    "https://www.parlament.gov.rs/sednica.54632.941.html",
+    "https://n1info.rs/biznis/odbor-za-finansije-pokrece-postupak-ispitivanja-ima-li-osnova-za-razresenje-saveta-guvernera-nbs/"
+   ],
+   "naslov": "Skupštinski odbor ispituje razloge za razrešenje Saveta guvernera NBS zbog Alta banke",
+   "opis": "Odbor za finansije jednoglasno je usvojio zaključak kojim se pokreće ispitivanje razloga za razrešenje predsednika i članova Saveta guvernera Narodne banke Srbije. Kao povod navode se sumnje u način vršenja nadležnosti, naročito u nadzor nad upravljanjem rizicima i unutrašnjim kontrolama, i u to da li je Savet na vreme raspolagao važnim informacijama. Predsednik Saveta Ivan Nikolić ranije je rekao da Savet ne planira da pokrene pitanje odgovornosti guvernerke Jorgovanke Tabaković. Odluka o razrešenju nije doneta.",
+   "osobe": "Dejan Šoškić · Ivan Nikolić · Savet guvernera NBS · Odbor za finansije · Alta banka",
+   "red": 80,
+   "status": "zvanicno",
+   "tip": "korak",
+   "id": "h171"
+  },
+  {
    "datum": "2026-12-28",
    "iznos": "≈ 2,88 mil. RSD",
    "izvori": [
@@ -13684,11 +13935,12 @@
   {
    "datum": "2026-12-20",
    "izvori": [
+    "https://www.srbija.gov.rs/vest/1015779/vlada-usvojila-uredbu-o-privremenom-finansiranju-do-marta-2027-godine.php",
     "https://www.rtv.rs/sr_lat/ekonomija/aktuelno/sutra-istice-rok-za-usvajanje-budzeta-uredba-o-privremenom-finansiranju-do-31.-decembra_1767955.html",
     "https://razglas-news.com/2026/12/20/kako-budzet-srbije-za-2027-nije-usvojen-sledi-privremeno-finansiranje/"
    ],
-   "naslov": "Budžet za 2027. nije usvojen u zakonskom roku, sledi privremeno finansiranje",
-   "opis": "Zakonski rok za usvajanje republičkog budžeta za 2027. istekao je 20. decembra bez predloga budžeta u Skupštini, pa Vlada u tehničkom mandatu do kraja godine treba da donese uredbu o privremenom finansiranju. Ono može da traje tri meseca i da bude produženo još tri; potrošnja je ograničena na četvrtinu rashoda iz prethodne godine, zakonske obaveze (plate, penzije, socijalna davanja, dugovi) se izmiruju, ali se ne mogu preuzimati nove obaveze, pokretati novi projekti ni izdavati nove garancije.",
+   "naslov": "Budžet za 2027. nije usvojen u roku, doneta uredba o privremenom finansiranju",
+   "opis": "Zakonski rok za usvajanje republičkog budžeta za 2027. istekao je 20. decembra bez predloga budžeta u Skupštini, pa Vlada u tehničkom mandatu do kraja godine treba da donese uredbu o privremenom finansiranju. Ono može da traje tri meseca i da bude produženo još tri; potrošnja je ograničena na četvrtinu rashoda iz prethodne godine, zakonske obaveze (plate, penzije, socijalna davanja, dugovi) se izmiruju, ali se ne mogu preuzimati nove obaveze, pokretati novi projekti ni izdavati nove garancije. 29. dec: Vlada u tehničkom mandatu usvojila je uredbu za period januar–mart 2027, sa prihodima od 564,4 milijarde i rashodima od 725,8 milijardi dinara.",
    "osobe": "Vlada u tehničkom mandatu · Narodna skupština",
    "red": 72,
    "status": "zvanicno",
@@ -14019,10 +14271,11 @@
     "https://n1info.rs/vesti/vst-za-n1-stefanovicu-i-drugim-tuziocima-dostavljeni-na-izjasnjenje-predlozi-za-vodjenje-disciplinskog-postupka/",
     "https://beograd.vjt.rs/aktuelnosti/dopunsko-obracanje-evropskim-i-medjunarodnim-institucijama/",
     "https://www.rts.rs/lat/vesti/hronika/6103867/vjt-sbpok-tuzioci.html",
-    "https://n1info.rs/vesti/najnovija-vest-sbpok-usao-u-vjt/"
+    "https://n1info.rs/vesti/najnovija-vest-sbpok-usao-u-vjt/",
+    "https://nova.rs/vesti/hronika/sledi-zakazivanje-disciplinske-rasprave-protiv-nenada-stefanovica-tuzioci-beogradskog-vjt-dostavili-pisana-izjasnjenja/"
    ],
    "naslov": "Disciplinski postupak protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića i šest tužilaca",
-   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca. 7. dec: Stefanović je TOK-u podneo krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića zbog sumnje na zloupotrebu službenog položaja, tvrdeći da je tužiocima uskratio pravo na odbranu i postupao pod pritiskom Zagorke Dolovac i predsednika Komisije Gorana Ilića. 9. dec: VST je za N1 potvrdio da je Disciplinska komisija dostavila Stefanoviću i tužiocima VJT predloge za vođenje disciplinskog postupka na izjašnjenje. 10. dec: VJT u Beogradu ponovo se obratilo evropskim institucijama i UN zbog, kako navodi, pritiska. Istog dana pripadnici SBPOK ušli su u VJT u Beogradu i, kako je JTOK potvrdio za RTS i N1, po naredbama Višeg suda u Beogradu (Posebno odeljenje za organizovani kriminal) donetim na predlog JTOK-a, Stefanoviću i Markoviću oduzeli mobilne telefone; JTOK im je uručio pozive za saslušanje. Stefanović kaže da je sve urađeno po zakonu i da očekuje isto postupanje prema Zagorki Dolovac. 25. dec: Stefanović i Marković saslušani su u JTOK-u i, prema braniocima, negirali su optužbe. Odbrana je zatražila izuzeće Dolovac i svih tužilaca Vrhovnog javnog tužilaštva.",
+   "opis": "Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za vođenje disciplinskog postupka protiv Nenada Stefanovića i šest javnih tužilaca VJT u Beogradu (među njima prvi zamenik Miodrag Marković) zbog teških disciplinskih prekršaja, posle izveštaja ad hoc Komisije Vrhovnog javnog tužilaštva. Stefanović je dan ranije u otvorenom pismu osporio zakonitost tog izveštaja, a 1. decembra je podneo krivičnu prijavu TOK-u protiv vrhovne javne tužiteljke Zagorke Dolovac. VJT u Beogradu je 4. decembra odluku disciplinskog tužioca ocenilo kao „skandaloznu i neosnovanu”. 5. dec: prema nezvaničnim saznanjima Nova.rs (prenosi N1), JTOK je za 11. decembar pozvao Stefanovića i više tužilaca na saslušanje u svojstvu osumnjičenih za zloupotrebu položaja u vezi sa sedam spornih predmeta iz izveštaja Komisije; JTOK to nije zvanično potvrdio. 6. dec: Stefanović je za N1 rekao da on poziv nije dobio i da su pozive zasad dobila tri javna tužioca. 7. dec: Stefanović je TOK-u podneo krivičnu prijavu protiv disciplinskog tužioca VST Zorana Vidakovića zbog sumnje na zloupotrebu službenog položaja, tvrdeći da je tužiocima uskratio pravo na odbranu i postupao pod pritiskom Zagorke Dolovac i predsednika Komisije Gorana Ilića. 9. dec: VST je za N1 potvrdio da je Disciplinska komisija dostavila Stefanoviću i tužiocima VJT predloge za vođenje disciplinskog postupka na izjašnjenje. 10. dec: VJT u Beogradu ponovo se obratilo evropskim institucijama i UN zbog, kako navodi, pritiska. Istog dana pripadnici SBPOK ušli su u VJT u Beogradu i, kako je JTOK potvrdio za RTS i N1, po naredbama Višeg suda u Beogradu (Posebno odeljenje za organizovani kriminal) donetim na predlog JTOK-a, Stefanoviću i Markoviću oduzeli mobilne telefone; JTOK im je uručio pozive za saslušanje. Stefanović kaže da je sve urađeno po zakonu i da očekuje isto postupanje prema Zagorki Dolovac. 25. dec: Stefanović i Marković saslušani su u JTOK-u i, prema braniocima, negirali su optužbe. Odbrana je zatražila izuzeće Dolovac i svih tužilaca Vrhovnog javnog tužilaštva. 29. dec: prema saznanjima Nova.rs, svi prijavljeni tužioci dostavili su pisana izjašnjenja; sledi zakazivanje disciplinskih rasprava, a datum nije poznat.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Visoki savet tužilaštva · Zoran Vidaković · Zagorka Dolovac",
    "red": 70,
    "status": "zvanicno",
@@ -14587,10 +14840,11 @@
    "datum": "2026-11-13",
    "izvori": [
     "https://n1info.rs/vesti/vjt-u-nisu-uhapsena-sedmorica-policajaca-iz-bora-zbog-mucenja-osumnjicenih-za-ubistvo-danke-ilic/",
-    "https://razglas-news.com/2026/11/14/uhapseno-jos-sedam-policajaca-iz-pu-bor-zbog-smrti-dalibora-dragijevica/"
+    "https://razglas-news.com/2026/11/14/uhapseno-jos-sedam-policajaca-iz-pu-bor-zbog-smrti-dalibora-dragijevica/",
+    "https://www.danas.rs/vesti/drustvo/osnovno-javno-tuzilastvo-u-boru-preuzima-slucaj-uhapsenih-policajaca-zbog-zlostavljanja-i-mucenja-osumnjicenih-za-ubistvo-danke-ilic/"
    ],
    "naslov": "Uhapšeno sedam policajaca PU Bor zbog mučenja osumnjičenih u slučaju Danke Ilić",
-   "opis": "Policija je po nalogu Višeg javnog tužilaštva u Nišu uhapsila sedam službenika PU Bor (D.B, M.M, M.R, N.J, S.F, D.P, G.Ž.) zbog sumnje na tešku telesnu povredu u sticaju sa zlostavljanjem i mučenjem Srđana Jankovića i Dejana Dragijevića u prostorijama PU Bor. Određeno im je zadržavanje do 48 sati. Tužilaštvo navodi da Sektor unutrašnje kontrole MUP-a ranije nije postupao po nalozima za hapšenje. Odvojeno od slučaja smrti Dalibora Dragijevića.",
+   "opis": "Policija je po nalogu Višeg javnog tužilaštva u Nišu uhapsila sedam službenika PU Bor (D.B, M.M, M.R, N.J, S.F, D.P, G.Ž.) zbog sumnje na tešku telesnu povredu u sticaju sa zlostavljanjem i mučenjem Srđana Jankovića i Dejana Dragijevića u prostorijama PU Bor. Određeno im je zadržavanje do 48 sati. Tužilaštvo navodi da Sektor unutrašnje kontrole MUP-a ranije nije postupao po nalozima za hapšenje. Odvojeno od slučaja smrti Dalibora Dragijevića. 14. nov: VJT u Nišu donelo je naredbu o sprovođenju istrage. 28. dec: VJT u Nišu ustupilo je predmet Osnovnom javnom tužilaštvu u Boru, pošto je Viši sud u Nišu 15. decembra potvrdio da niški organi nisu nadležni.",
    "osobe": "VJT u Nišu · PU Bor · Sektor unutrašnje kontrole MUP",
    "red": 82,
    "status": "zvanicno",
@@ -15322,11 +15576,12 @@
     "https://n1info.rs/vesti/insajder-tok-vlasniku-alta-banke-i-njegovim-firmama-zabranilo-raspolaganje-imovinom/",
     "https://n1info.rs/vesti/krik-uhapseni-brat-davora-macure-i-direktorka-firme-alta-grupe/",
     "https://www.rts.rs/lat/vesti/hronika/6092893/iznosenje-novca-iz-trezora-i-fiktivne-uplate--za-sta-tok-sumnjici-brata-davora-macure-i-jos-dvoje-uhapsenih.html",
-    "https://razglas-news.com/2026/12/01/davoru-macuri-i-dvojici-zaposlenih-u-alta-banci-produzen-pritvor/"
+    "https://razglas-news.com/2026/12/01/davoru-macuri-i-dvojici-zaposlenih-u-alta-banci-produzen-pritvor/",
+    "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke/"
    ],
    "naslov": "TOK: uhapšen vlasnik Alta banke i dvoje zaposlenih zbog iznošenja novca iz trezora",
-   "opis": "Po nalogu TOK-a lišeni su slobode D.M. (prema medijima Davor Macura), odgovorno lice Alta banke, G.M., direktor Odeljenja trezora, i I.P., saradnik za trezorsko poslovanje. D.M. se sumnjiči za zloupotrebu položaja odgovornog lica (čl. 227 KZ) zbog iznošenja oko 45,6 milijardi dinara iz trezora, a dvoje zaposlenih da su mu omogućili pristup. Pretresi su obavljeni 31. oktobra i 1. novembra. Macura je pred TOK-om negirao krivicu, naveo je njegov advokat. 4. nov: Viši sud u Beogradu objavio je da je svoj trojici određen pritvor do 30 dana zbog opasnosti od uticaja na svedoke i ponavljanja dela, a Macuri i zbog opasnosti od bekstva. 11. nov: prema Insajderu, TOK je Macuri i njegovim firmama (Alta holding, Alta lizing, Campari International) zabranio raspolaganje imovinom, uključujući oko 35 ha zemljišta bivšeg IMT-a; o privremenom oduzimanju odlučuje sud. 25. nov: prema saznanjima KRIK-a uhapšeni su i Dubravko Macura, brat Davora Macure, i Tatjana Bundalo, direktorka Alta grupe. 26. nov: TOK je zvanično saopštio da su uhapšeni D.M. (specijalni savetnik u Alta banci), J.P. (blagajnica banke) i T.B. (direktorka „Alta grupa”), osumnjičeni za pomaganje u zloupotrebi položaja: iznošenje gotovine iz trezora i fiktivne naloge za uplatu pazara preko kojih je novac prebacivan na Macurin račun. 1. dec: Viši sud u Beogradu produžio je pritvor za još 30 dana Davoru Macuri i dvojici zaposlenih u Alta banci.",
-   "osobe": "Davor Macura (D.M.) · G.M. · I.P. · Dubravko Macura · Tatjana Bundalo · J.P. · Alta banka · Alta grupa · TOK",
+   "opis": "Po nalogu TOK-a lišeni su slobode D.M. (prema medijima Davor Macura), odgovorno lice Alta banke, G.M., direktor Odeljenja trezora, i I.P., saradnik za trezorsko poslovanje. D.M. se sumnjiči za zloupotrebu položaja odgovornog lica (čl. 227 KZ) zbog iznošenja oko 45,6 milijardi dinara iz trezora, a dvoje zaposlenih da su mu omogućili pristup. Pretresi su obavljeni 31. oktobra i 1. novembra. Macura je pred TOK-om negirao krivicu, naveo je njegov advokat. 4. nov: Viši sud u Beogradu objavio je da je svoj trojici određen pritvor do 30 dana zbog opasnosti od uticaja na svedoke i ponavljanja dela, a Macuri i zbog opasnosti od bekstva. 11. nov: prema Insajderu, TOK je Macuri i njegovim firmama (Alta holding, Alta lizing, Campari International) zabranio raspolaganje imovinom, uključujući oko 35 ha zemljišta bivšeg IMT-a; o privremenom oduzimanju odlučuje sud. 25. nov: prema saznanjima KRIK-a uhapšeni su i Dubravko Macura, brat Davora Macure, i Tatjana Bundalo, direktorka Alta grupe. 26. nov: TOK je zvanično saopštio da su uhapšeni D.M. (specijalni savetnik u Alta banci), J.P. (blagajnica banke) i T.B. (direktorka „Alta grupa”), osumnjičeni za pomaganje u zloupotrebi položaja: iznošenje gotovine iz trezora i fiktivne naloge za uplatu pazara preko kojih je novac prebacivan na Macurin račun. 1. dec: Viši sud u Beogradu produžio je pritvor za još 30 dana Davoru Macuri i dvojici zaposlenih u Alta banci. 29. dec: JTOK je potvrdio da će guvernerka NBS Jorgovanka Tabaković i direktor Sektora za kontrolu poslovanja banaka Darko Stamenković biti ispitani kao svedoci; za guvernerku je zakazan 12. januar.",
+   "osobe": "Davor Macura (D.M.) · G.M. · I.P. · Dubravko Macura · Tatjana Bundalo · J.P. · Jorgovanka Tabaković (svedok) · Alta banka · Alta grupa · TOK",
    "red": 95,
    "status": "zvanicno",
    "tip": "hapsenje",
@@ -15937,9 +16192,9 @@
    "id": "o03"
   },
   {
-   "azurirano": "2026-12-15",
+   "azurirano": "2026-12-29",
    "datum": "2026-10-29",
-   "napomena": "31. okt: Studentska lista uputila apel bankama da pojačaju nadzor prekograničnih plaćanja koja uključuju javna sredstva i državna preduzeća. 14. dec: skupštinski Odbor za kulturu i informisanje zakazao je za 17. decembar javno slušanje o EXPO 2027 (obaveze, realizacija, rizici). Vlada još nije formirana.",
+   "napomena": "31. okt: Studentska lista uputila apel bankama da pojačaju nadzor prekograničnih plaćanja koja uključuju javna sredstva i državna preduzeća. 14. dec: skupštinski Odbor za kulturu i informisanje zakazao je za 17. decembar javno slušanje o EXPO 2027 (obaveze, realizacija, rizici). 29. dec: pet skupštinskih odbora razmatralo je izveštaj o EXPO 2027; Ministarstvo finansija navelo je da je potrošeno 1,37 milijardi evra. Vlada još nije formirana.",
    "naslov": "Provera tokova novca za velike projekte",
    "opis": "Ekspo, Beograd na vodi, stadioni u Leskovcu i Loznici, auto-put Miloš Veliki, Koridor 10, Rio Tinto i nabavke tokom kovida.",
    "status": "najavljeno",
@@ -16041,7 +16296,7 @@
   {
    "azurirano": "2026-12-29",
    "datum": "2026-11-05",
-   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet. 28. dec: poslanik Ilija Srdanović upozorio je da je u Vojvodini, pre izbora nove vlade, raspisano 11 konkursa za direktore i da se tako ozvaničava status dosadašnjih vršilaca dužnosti.",
+   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet. 28. dec: poslanik Ilija Srdanović upozorio je da je u Vojvodini, pre izbora nove vlade, raspisano 11 konkursa za direktore i da se tako ozvaničava status dosadašnjih vršilaca dužnosti. 29. dec: Srdanović je najavio proveru svakog od tih konkursa i odluka upravnih odbora, a poslanici su na isti obrazac upozorili i u Nišu.",
    "naslov": "Reorganizacija uprava zdravstvenih ustanova i regularni konkursi",
    "opis": "Po formiranju vlade reorganizacija upravljačkog kadra u zdravstvenim ustanovama, u skladu sa zakonom, i raspisivanje konkursa za direktore.",
    "status": "najavljeno",
@@ -16647,67 +16902,100 @@
   {
    "datum": "2026-12-29",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29",
-    "https://nova.rs/vesti/politika/pet-skupstinskih-odbora-u-utorak-o-ekspu/",
-    "https://insajder.net/prenosimo/odbor-za-zastitu-zivotne-sredine-doneo-odluku-o-formiranju-tri-pododbora"
+    "https://n1info.rs/biznis/pet-skupstinskih-odbora-o-expo-2027-kolika-je-vrednost-do-sada-zakljucenih-ugovora-a-koliko-je-potroseno-novca/",
+    "https://www.rtv.rs/sr_lat/politika/pet-skupstinskih-odbora-o-ekspu-ugovori-vredni-1-7-milijardi-evra-za-ceremonije-otvaranja-i-zatvaranja-19-8-miliona_1770383.html",
+    "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/",
+    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
    ],
    "naslov": "Zajednička sednica o EXPO 2027",
-   "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Jedina tačka je izveštaj Vlade u tehničkom mandatu o stanju priprema za EXPO 2027.",
+   "odluke": [
+    {
+     "ishod": "u_raspravi",
+     "napomena": "Ishod glasanja do popodneva nije objavljen.",
+     "naslov": "Izveštaj o pripremama za EXPO 2027"
+    }
+   ],
+   "opis": "Razmatran je izveštaj Vlade u tehničkom mandatu o pripremama za EXPO 2027. Prema Ministarstvu finansija, do sada je potrošeno 1,37 milijardi evra; ministar Siniša Mali nije došao.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Pet odbora: za životnu sredinu, prostorno planiranje, kulturu, finansije i spoljne poslove",
    "id": "s44"
   },
   {
    "datum": "2026-12-29",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+    "https://www.parlament.gov.rs/sednica.54634.941.html",
+    "https://nova.rs/vesti/biznis/formirana-radna-grupa-za-pracenje-poslovanja-i-finansijskih-pokazatelja-telekoma-srbija/"
    ],
    "naslov": "Peta sednica",
-   "odluke": [],
-   "opis": "Zakazana za 11 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "napomena": "Članovi su Sreten Stojanović, Dražen Drašković i Miloš Todorović.",
+     "naslov": "Radna grupa za praćenje poslovanja i finansijskih pokazatelja Telekoma Srbija"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Izveštaj o predstavkama građana, 24. novembar – 23. decembar"
+    }
+   ],
+   "opis": "Odbor je izabrao članove radne grupe za Telekom Srbija i razmotrio predstavke građana. Predsedavao je Ivan Ćirić.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za privredu, regionalni razvoj, trgovinu, turizam i energetiku",
    "id": "s48"
   },
   {
    "datum": "2026-12-29",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+    "https://www.parlament.gov.rs/sednica.54640.941.html",
+    "https://n1info.rs/vesti/na-sednici-odbora-za-prava-deteta-predstavljena-inicijativa-srbija-po-meri-deteta/"
    ],
    "naslov": "Treća sednica",
    "odluke": [],
-   "opis": "Zakazana za 12 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "opis": "Odbor se informisao o inicijativi „Srbija po meri deteta” Centra za prava deteta, predlogu prioriteta za nacionalnu politiku 2027–2031. Predsedavao je Aleksandar Čupić; odluke nisu objavljene.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za prava deteta",
    "id": "s49"
   },
   {
    "datum": "2026-12-29",
    "izvori": [
+    "https://www.rtv.rs/sr_lat/politika/odbor-za-obrazovanje-formirao-radno-telo-za-izbor-clanova-komisije-za-etiku_1770441.html",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
    ],
    "naslov": "Sednica odbora",
-   "odluke": [],
-   "opis": "Zakazana za 14 časova u Domu Narodne skupštine, dan posle sednice najavljene za 28. decembar. Dnevni red nije naveden u kalendaru.",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "napomena": "Usvojeno jednoglasno. Članice su Aleksandra Popin, Suzana Rogan i Milica Blagojević Vasiljević.",
+     "naslov": "Radno telo za izbor članova Komisije za etiku"
+    }
+   ],
+   "opis": "Odbor je pokrenuo izbor tri predstavnika fakultetskog osoblja za Komisiju za etiku Narodne skupštine. Pet filozofskih fakulteta treba da predloži kandidate do 20. januara.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
    "id": "s51"
   },
   {
    "datum": "2026-12-29",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+    "https://www.parlament.gov.rs/sednica.54632.941.html",
+    "https://n1info.rs/biznis/odbor-za-finansije-pokrece-postupak-ispitivanja-ima-li-osnova-za-razresenje-saveta-guvernera-nbs/"
    ],
-   "naslov": "Sednica odbora",
-   "odluke": [],
-   "opis": "Zakazana za 11.30 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "naslov": "Šesta sednica",
+   "odluke": [
+    {
+     "ishod": "usvojeno",
+     "napomena": "Usvojeno jednoglasno. Odnosi se na predsednika i članove Saveta.",
+     "naslov": "Pokretanje ispitivanja razloga za razrešenje Saveta guvernera NBS"
+    }
+   ],
+   "opis": "Odbor je razmatrao nadzor Narodne banke Srbije nad Alta bankom i ulogu Saveta guvernera. Predsedavao je Dejan Šoškić.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava",
    "id": "s53"
   },
@@ -16762,13 +17050,13 @@
   {
    "datum": "2026-12-28",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54636.941.html",
     "https://www.rtv.rs/sr_lat/politika/odbor-za-kulturu-fokus-na-ustanove-kulture-i-pozorista_1770204.html",
     "https://www.rts.rs/lat/vesti/politika/6116455/odbor-za-kulturtu-i-informisanje-informer-rts.html",
     "https://www.danas.rs/vesti/drustvo/nova-radar-odbor-skupstina-alpak-sns/",
-    "https://n1info.rs/vesti/sper-od-januara-900-od-ukupno-1100-zaposlenih-u-rtv-primace-minimalac/",
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-28"
+    "https://n1info.rs/vesti/sper-od-januara-900-od-ukupno-1100-zaposlenih-u-rtv-primace-minimalac/"
    ],
-   "naslov": "Sednica odbora",
+   "naslov": "Četvrta sednica",
    "odluke": [
     {
      "ishod": "usvojeno",
@@ -16776,8 +17064,12 @@
     },
     {
      "ishod": "usvojeno",
-     "napomena": "Upućuje se Ministarstvu kulture i građevinskoj, ekološkoj i vodnoj inspekciji.",
+     "napomena": "Upućuje se Ministarstvu kulture, inspekcijama, nadležnom tužilaštvu i MUP-u.",
      "naslov": "Zahtev za hitno objašnjenje o radovima u koritu Resave kod manastira Manasija"
+    },
+    {
+     "ishod": "usvojeno",
+     "naslov": "Javna slušanja o položaju radnika u kulturi i izdavaštvu"
     },
     {
      "ishod": "odbijeno",
