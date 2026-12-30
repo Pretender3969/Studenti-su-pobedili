@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-29T15:16+00:00",
+ "generisano": "2026-12-30T06:50+00:00",
  "stanje": {
-  "azurirano": "2026-12-29",
+  "azurirano": "2026-12-30",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -61,9 +61,19 @@
    }
   ],
   "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Svečana sednica na kojoj će Radomir Saičić položiti zakletvu očekuje se posle božićnih praznika. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
-  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku, a Šoškić očekuje da preuzme dužnost do sredine januara. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
+  "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku: Šoškić očekuje da preuzme dužnost do sredine januara, a Jovo Bakić da odluka o ministrima bude doneta do kraja januara. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2026-12-29",
+   "izvor": "Danas / Vrhovno javno tužilaštvo",
+   "kategorija": "institucije",
+   "naslov": "Drugi izveštaj Komisije: u radu Nenada Stefanovića i pojedinih tužilaca osnovi sumnje na krivična dela",
+   "red": 94,
+   "sazetak": "Komisija Vrhovnog javnog tužilaštva analizirala je devet predmeta VJT u Beogradu i navela da je u više njih posledica bila „pogodovanje pojedinim okrivljenima”. Izveštaj ide disciplinskom tužiocu i nadležnom javnom tužilaštvu. Odgovornost nije utvrđena.",
+   "url": "https://www.danas.rs/vesti/drustvo/komisija-vrhovnog-javnog-tuzilastva-nenad-stefanovic-izvestaji/",
+   "id": "v1336"
+  },
   {
    "datum": "2026-12-29",
    "izvor": "N1",
@@ -106,6 +116,26 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Studenti",
+   "kategorija": "program",
+   "naslov": "Studentski pokret traži rasformiranje BIA, novu službu i otvaranje dosijea",
+   "red": 89,
+   "sazetak": "Predlaže da nova vlada na prvoj sednici smeni direktora BIA, zamenike i načelnike regionalnih centara, a da agencija bude ukinuta zakonom u roku od najviše 12 meseci. Dosijei bi prešli u Državni arhiv i postepeno bili dostupni javnosti.",
+   "url": "https://studenti.org.rs/vesti/glogov-kolac/",
+   "id": "v1337"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "N1 / Viši sud u Novom Sadu",
+   "kategorija": "hapsenje",
+   "naslov": "Direktoru JGSP „Novi Sad” Milanu Balaću određen pritvor do 30 dana",
+   "red": 88,
+   "sazetak": "Sud je pritvor odredio zbog mogućeg uticaja na svedoke i ponavljanja dela. Balać se sumnjiči da je vozače slao na političke skupove i preduzeću naneo štetu od oko 2,9 miliona dinara. Dozvoljena je žalba.",
+   "url": "https://n1info.rs/vesti/direktoru-jgsp-novi-sad-milanu-balacu-odredjen-pritvor-do-30-dana/",
+   "id": "v1338"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "Insajder / Tajms",
    "kategorija": "institucije",
    "naslov": "Šoškić za Tajms: razmotriću poziv Rusiji da se uključi u istragu o Bariču",
@@ -116,6 +146,16 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "Radar: vlasniku firme Haotiken posle izbora obračunate dividende od oko 11 miliona evra",
+   "red": 85,
+   "sazetak": "Siniša Narić, koga Radar opisuje kao bliskog SNS-u, vlasnik je firme sa 172 ugovora o javnim nabavkama od 2017, vrednih 27,55 milijardi dinara. Dan posle izbora firma je sa Elektrodistribucijom zaključila ugovore od 745 miliona dinara. U tekstu nema njegovog odgovora.",
+   "url": "https://radar.nova.rs/drustvo/program-za-spijuniranje-i-prvi-milion/",
+   "id": "v1339"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "Vreme",
    "kategorija": "korupcija",
    "naslov": "EXPO 2027: otkazivanje bi, prema proceni, koštalo oko 92 miliona evra obeštećenja",
@@ -123,6 +163,26 @@
    "sazetak": "Komesarka Jagoda Lazarević navela je 1,1 milion evra za Međunarodni biro za izložbe i oko 90,8 miliona za države učesnice, uz ogradu da iznos može biti i veći. Poslanik Vladan Kuzmanović procenjuje štetu na pola milijarde do milijardu evra. Raskinuti su ugovori sa firmama koje nisu zamenile garancije Alta banke.",
    "url": "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/",
    "id": "v1319"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Savet guvernera naložio vanrednu reviziju postupanja NBS u slučaju Alta banke",
+   "red": 81,
+   "sazetak": "Rezultate će sredinom januara dostaviti skupštinskom Odboru za finansije. Savet tvrdi da u kvartalnim izveštajima nije bilo naznaka problema u banci. NBS je odvojeno poručila da navedeni razlozi po zakonu nisu dovoljni za razrešenje članova Saveta.",
+   "url": "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs",
+   "id": "v1340"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Razglas / RTV",
+   "kategorija": "institucije",
+   "naslov": "Bakić: odluka o ministrima do kraja januara, bez dogovora sa studentima odlučuju poslanici",
+   "red": 80,
+   "sazetak": "Šef poslaničke grupe Studentske liste kaže da između poslanika i studenata nema istinskih pukotina, već razlika u mišljenjima. Prednost ima rešenje prihvatljivo većini kandidata i plenuma.",
+   "url": "https://razglas-news.com/2026/12/29/bakic-izmedu-poslanika-i-studenata-nema-istinskih-pukotina-samo-razlika-u-misljenjima/",
+   "id": "v1341"
   },
   {
    "datum": "2026-12-29",
@@ -166,6 +226,16 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "RTV",
+   "kategorija": "institucije",
+   "naslov": "Oparnica: Zakon o ministarstvima i podela resora očekuju se sredinom januara",
+   "red": 71,
+   "sazetak": "Poslanica Studentske liste kaže da predlog postoji i da su u toku još neka usaglašavanja.",
+   "url": "https://www.rtv.rs/sr_lat/politika/nova-politicka-realnost-u-srbiji-sta-donosi-formiranje-buduce-vlade-i-ko-ce-je-ciniti_1770511.html",
+   "id": "v1342"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "N1",
    "kategorija": "bezbednost",
    "naslov": "N1: „Prva iskra” nije bila u registru postrojenja sa opasnošću od velikih udesa",
@@ -186,6 +256,16 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Insajder",
+   "kategorija": "bezbednost",
+   "naslov": "Sindikat: „Mei Ta” u Bariču od februara sprema otpuštanje 800 do 900 radnika",
+   "red": 67,
+   "sazetak": "Prema Savezu samostalnih sindikata Beograda, zaposleni u januaru idu na prinudni odmor uz 60 odsto zarade, a rukovodstvo razmatra selidbu mašina u Kinu, Indiju ili Nemačku. Uprava navodi da od države nije dobila odgovor o pomoći.",
+   "url": "https://insajder.net/prenosimo/savez-samostalnih-sindikata-beograda-hitno-pronaci-resenje-za-opstanak-fabrike-mei-ta-u-baricu",
+   "id": "v1343"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "Forbes Srbija",
    "kategorija": "bezbednost",
    "naslov": "Forbes: Ministarstvo odbrane 2016. tražilo da „Mei Ta” bude 100 metara od „Prve iskre”",
@@ -196,6 +276,16 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Osam naučnih instituta pred odborom: autonomija ugrožena zbog podrške studentima",
+   "red": 65,
+   "sazetak": "Traže nadzor nad promenama upravnih odbora i razrešenje odgovornih. Ministar nauke u tehničkom mandatu Bela Balint tvrdi da je pod njegovim rukovodstvom sve išlo po zakonu. Odbor je zatražio pisane nalaze u roku od 15 dana.",
+   "url": "https://insajder.net/prenosimo/osam-naucnih-instituta-pred-skupstinskim-odborom-autonomija-ugrozena-zbog-podrske-studentima-traze-nadzor-i-smene",
+   "id": "v1344"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "Razglas / Moj Novi Sad",
    "kategorija": "korupcija",
    "naslov": "Agencija nije proveravala izveštaje o imovini Dine Vučinić",
@@ -203,6 +293,16 @@
    "sazetak": "Agencija za sprečavanje korupcije navodi da nije vršila ni redovnu ni vanrednu proveru podataka poslanice SNS i predsednice Skupštine Novog Sada. Upozorenje joj je izrekla 2017. zbog obavljanja dve javne funkcije bez saglasnosti. Povod su navodi pokreta Bravo o njenom zaposlenju u Elektrodistribuciji.",
    "url": "https://razglas-news.com/2026/12/29/agencija-za-sprecavanje-korupcije-izvestaji-dine-vucinic-o-imovini-i-prihodima-nisu-proveravani/",
    "id": "v1326"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Insajder / Vrhovno javno tužilaštvo",
+   "kategorija": "institucije",
+   "naslov": "Komisija najavila uvid u predmete viših tužilaštava u Nišu, Novom Sadu i Kragujevcu",
+   "red": 63,
+   "sazetak": "U Nišu će biti od 15. do 31. januara, a u Novom Sadu i Kragujevcu tokom februara. Potom slede druga viša i osnovna tužilaštva, JTOK i Tužilaštvo za ratne zločine.",
+   "url": "https://insajder.net/drustvo/komisija-vrhovnog-javnog-tuzilastva-najavila-uvid-u-predmete-tuzilastava-u-nisu-novom-sadu-i-kragujevcu",
+   "id": "v1345"
   },
   {
    "datum": "2026-12-29",
@@ -286,6 +386,16 @@
   },
   {
    "datum": "2026-12-29",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Nova.rs: sud naložio KBC Zvezdara da hirurga Aleksandra Karamarkovića vrati na posao",
+   "red": 54,
+   "sazetak": "Prvi osnovni sud u Beogradu odredio je privremenu meru do okončanja spora o otkazu od 18. decembra. Karamarković tvrdi da je otkaz politički i lično motivisan, a uprava je kao razlog navela nepoštovanje radne discipline.",
+   "url": "https://nova.rs/vesti/drustvo/sud-nalozio-kbc-zvezdari-da-hirurga-vrati-na-posao/",
+   "id": "v1346"
+  },
+  {
+   "datum": "2026-12-29",
    "izvor": "N1",
    "kategorija": "bezbednost",
    "naslov": "Istraživači: u Bariču najmanje pet eksplozija, najjača bila druga",
@@ -303,6 +413,26 @@
    "sazetak": "Vrtići su od predsednika Skupštine i poslanika zatražili pomoć i hitnu isplatu dugovanja. Subvencionisane privatne vrtiće pohađa oko 26.000 dece. U izvoru nema odgovora Grada.",
    "url": "https://n1info.rs/vesti/privatni-vrtici-upozoravaju-zbog-kasnjenja-subvencija-prete-zatvaranja-i-otkazi/",
    "id": "v1335"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Cenzolovka",
+   "kategorija": "mediji",
+   "naslov": "Devet medijskih udruženja traži da se lokalni medijski konkursi odlože do izbora nove vlade",
+   "red": 51,
+   "sazetak": "Traže da se najpre otklone nepravilnosti u radu komisija i raspodeli novca. Prema analizi UNS-a i ANEM-a, u 2026. je na 153 konkursa podeljeno 1,84 milijarde dinara, a izdavači Alo i Informera sa povezanim firmama dobili su više od 185 miliona.",
+   "url": "https://www.cenzolovka.rs/drzava-i-mediji/novinarska-i-medijska-udruzenja-pozivaju-lokalne-samouprave-da-odloze-raspisivanje-medijskih-konkursa-za-2027-godinu/",
+   "id": "v1347"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Danas",
+   "kategorija": "bezbednost",
+   "naslov": "Subotica: pravosnažna kazna od 50.000 dinara zbog vređanja policajaca na protestu 2025.",
+   "red": 50,
+   "sazetak": "Prekršajni apelacioni sud odbio je žalbu Atile Saboa. Odbrana tvrdi da snimak ne dokazuje prekršaj i razmatra vanredne pravne lekove.",
+   "url": "https://www.danas.rs/vesti/drustvo/apelacioni-sud-potvrdio-novcanu-kaznu-zbog-vredjanja-policajaca-na-protestu-u-subotici/",
+   "id": "v1348"
   },
   {
    "datum": "2026-12-28",
@@ -13418,6 +13548,33 @@
  "hronika": [
   {
    "datum": "2026-12-29",
+   "izvori": [
+    "https://www.danas.rs/vesti/drustvo/komisija-vrhovnog-javnog-tuzilastva-nenad-stefanovic-izvestaji/",
+    "https://nova.rs/vesti/hronika/otkrivamo-devet-predmeta-i-nezakonitih-postupanja-nenada-stefanovica-i-njemu-bliskih-tuzilaca-iz-vjt-sta-pise-u-drugom-izvestaju-komisije-vrhovnog-tuzilastva/",
+    "https://n1info.rs/vesti/predlog-bia-vise-lici-na-politicki-pamflet-komisija-vrhovnog-tuzilastva-o-slucaju-matovica-i-antica/",
+    "https://n1info.rs/vesti/vrhovno-javno-tuzilastvo-tuzilac-stefanovic-uspostavio-paratuzilaski-sistem-i-krsio-zakon-izvestaj-komisije-poslat-jtok-u-na-postupanje/",
+    "https://www.rts.rs/lat/vesti/drustvo/6080587/komisija-vjt-objavila-prvi-izvestaj-predlazu-pokretanje-postupaka-protiv-nenada-stefanovica-i-vise-tuzilaca.html",
+    "https://n1info.rs/vesti/sta-je-utvrdila-komisija-u-postupanju-u-slucaju-zvucnog-topa-predlazu-postupak-protiv-tuzioca-markovica/",
+    "https://beograd.vjt.rs/aktuelnosti/reagovanje-povodom-izvestaja-komisije/",
+    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1491/",
+    "https://n1info.rs/vesti/sef-beogradskog-vjt-stefanovic-podneo-krivicnu-prijavu-protiv-tuzioca-ilica-iz-vrhovnog-tuzilastva/",
+    "https://beograd.vjt.rs/aktuelnosti/tendenciozni-zakljucci-komisije/",
+    "https://beograd.vjt.rs/aktuelnosti/disciplinska-prijava-protiv-branka-stamenkovica/",
+    "https://www.rts.rs/lat/vesti/drustvo/6081804/udruzenje-tuzilaca-srbije.html",
+    "https://www.rts.rs/lat/vesti/politika/6081630/ministarstvo-pravde-izvestaj-komisije-vrhovnog-tuzilastva-iz-vise-razloga.html",
+    "https://n1info.rs/vesti/jtok-za-n1-formiran-predmet-o-izvestaju-komisije-vjt-postupamo-po-njemu/",
+    "https://beograd.vjt.rs/aktuelnosti/reagovanje-29/"
+   ],
+   "naslov": "Komisija Vrhovnog javnog tužilaštva u dva izveštaja: osnovi sumnje protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića",
+   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe. 29. dec: objavljen je drugi izveštaj, o devet predmeta, među kojima su slučaj „Aman” i optužnica protiv Novice Antića, Ivana Matovića i još četvorice. Komisija navodi da je posledica u više predmeta bila pogodovanje pojedinim okrivljenima, da je Marković preuzimao predmete drugih tužilaca bez jasnih zakonskih razloga i da postoje osnovi sumnje da su učinjena krivična dela. Izveštaj se dostavlja disciplinskom tužiocu i nadležnom javnom tužilaštvu. Odgovornost nije utvrđena.",
+   "osobe": "Nenad Stefanović · Miodrag Marković · Vrhovno javno tužilaštvo · JTOK · VJT u Beogradu",
+   "red": 88,
+   "status": "zvanicno",
+   "tip": "prijava",
+   "id": "h87"
+  },
+  {
+   "datum": "2026-12-29",
    "iznos": "1,37 mlrd. € (do 1,7 mlrd. €)",
    "izvori": [
     "https://n1info.rs/biznis/pet-skupstinskih-odbora-o-expo-2027-kolika-je-vrednost-do-sada-zakljucenih-ugovora-a-koliko-je-potroseno-novca/",
@@ -13437,10 +13594,12 @@
    "datum": "2026-12-29",
    "izvori": [
     "https://www.parlament.gov.rs/sednica.54632.941.html",
-    "https://n1info.rs/biznis/odbor-za-finansije-pokrece-postupak-ispitivanja-ima-li-osnova-za-razresenje-saveta-guvernera-nbs/"
+    "https://n1info.rs/biznis/odbor-za-finansije-pokrece-postupak-ispitivanja-ima-li-osnova-za-razresenje-saveta-guvernera-nbs/",
+    "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs",
+    "https://insajder.net/prenosimo/reakcija-nbs-na-postupak-odbora-za-finansije-apel-da-se-strogo-postuju-zakonske-norme-i-samostalnost-centralne-banke"
    ],
    "naslov": "Skupštinski odbor ispituje razloge za razrešenje Saveta guvernera NBS zbog Alta banke",
-   "opis": "Odbor za finansije jednoglasno je usvojio zaključak kojim se pokreće ispitivanje razloga za razrešenje predsednika i članova Saveta guvernera Narodne banke Srbije. Kao povod navode se sumnje u način vršenja nadležnosti, naročito u nadzor nad upravljanjem rizicima i unutrašnjim kontrolama, i u to da li je Savet na vreme raspolagao važnim informacijama. Predsednik Saveta Ivan Nikolić ranije je rekao da Savet ne planira da pokrene pitanje odgovornosti guvernerke Jorgovanke Tabaković. Odluka o razrešenju nije doneta.",
+   "opis": "Odbor za finansije jednoglasno je usvojio zaključak kojim se pokreće ispitivanje razloga za razrešenje predsednika i članova Saveta guvernera Narodne banke Srbije. Kao povod navode se sumnje u način vršenja nadležnosti, naročito u nadzor nad upravljanjem rizicima i unutrašnjim kontrolama, i u to da li je Savet na vreme raspolagao važnim informacijama. Predsednik Saveta Ivan Nikolić ranije je rekao da Savet ne planira da pokrene pitanje odgovornosti guvernerke Jorgovanke Tabaković. Savet je istog dana saopštio da je naložio vanrednu reviziju postupanja NBS, čije će rezultate dostaviti Odboru sredinom januara, i da u kvartalnim izveštajima nije bilo naznaka problema u banci. NBS tvrdi da je Odbor nepotpuno preneo zakon, po kojem je za razrešenje potrebno i znatno odstupanje od stabilnosti cena. Odluka o razrešenju nije doneta.",
    "osobe": "Dejan Šoškić · Ivan Nikolić · Savet guvernera NBS · Odbor za finansije · Alta banka",
    "red": 80,
    "status": "zvanicno",
@@ -13448,16 +13607,31 @@
    "id": "h171"
   },
   {
+   "datum": "2026-12-29",
+   "iznos": "27,55 mlrd. RSD (vrednost ugovora)",
+   "izvori": [
+    "https://radar.nova.rs/drustvo/program-za-spijuniranje-i-prvi-milion/"
+   ],
+   "naslov": "Radar: Haotiken, firma sa poslovima od 27,55 milijardi dinara, posle izbora obračunala velike dividende",
+   "opis": "Radar navodi da je Haotiken od 2017. dobio 172 ugovora o javnim nabavkama, sam ili sa partnerima, vredna 27,55 milijardi dinara bez PDV-a. Dan posle izbora zaključio je sa Elektrodistribucijom dva ugovora od 745 miliona, a potom i ugovor od 224 miliona dinara sa Nacionalnom službom za zapošljavanje; tenderi su raspisani u avgustu. Vlasniku Siniši Nariću za 23 dana obračunate su dve dividende, ukupno oko 1,52 milijarde dinara bruto, odnosno oko 11 miliona evra posle poreza. Radar je objavio i belešku bivše šefice pravne službe Jugoimporta SDPR Larise Jakšić iz 2013. o ugovoru od 905.000 evra i o projektu za koji je upozorila da liči na sajber kriminal, posle čega je smenjena. Reč je o navodima medija; u tekstu nema odgovora firme, a postupak tužilaštva nije pomenut.",
+   "osobe": "Siniša Narić · Haotiken · Jugoimport SDPR · Jugoslav Petković · Larisa Jakšić · Elektrodistribucija Srbije",
+   "red": 72,
+   "status": "navod",
+   "tip": "otkrice",
+   "id": "h172"
+  },
+  {
    "datum": "2026-12-28",
    "iznos": "≈ 2,88 mil. RSD",
    "izvori": [
+    "https://n1info.rs/vesti/direktoru-jgsp-novi-sad-milanu-balacu-odredjen-pritvor-do-30-dana/",
     "https://n1info.rs/vesti/uhapsen-direktor-jgsp-novi-sad-zbog-sumnje-da-je-vozace-slao-na-mitinge-i-angazovao-zamene/",
     "https://razglas-news.com/2026/12/28/uhapsen-direktor-jgsp-novi-sad-milan-balac-zbog-sumnje-na-zloupotrebu-sluzbenog-polozaja/",
     "https://n1info.rs/vesti/micin-hapsenje-milana-balaca-politicki-progon/"
    ],
-   "naslov": "Uhapšen direktor JGSP „Novi Sad” Milan Balać zbog odlaska vozača na političke skupove",
-   "opis": "Po odobrenju Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu određeno mu je zadržavanje do 48 sati zbog sumnje na produženu zloupotrebu službenog položaja. Tužilaštvo sumnja da je od aprila 2025. do kraja novembra 2026. vozačima nalagao da izostaju s posla radi odlaska na političke skupove i mitinge, dok im je plata isplaćivana kao da su radili. Zamenskim vozačima deo rada plaćen je kao prekovremeni, a evidencije su, prema sumnji, menjane da se to prikrije. Vozači su tako stekli korist od 1.482.638 dinara. Gradonačelnik Žarko Mićin hapšenje naziva političkim progonom. Hapšenje ne znači da je krivica utvrđena.",
-   "osobe": "Milan Balać · JGSP „Novi Sad” · VJT u Novom Sadu",
+   "naslov": "Pritvor direktoru JGSP „Novi Sad” Milanu Balaću zbog odlaska vozača na političke skupove",
+   "opis": "Po odobrenju Posebnog odeljenja za suzbijanje korupcije VJT u Novom Sadu određeno mu je zadržavanje do 48 sati zbog sumnje na produženu zloupotrebu službenog položaja. Tužilaštvo sumnja da je od aprila 2025. do kraja novembra 2026. vozačima nalagao da izostaju s posla radi odlaska na političke skupove i mitinge, dok im je plata isplaćivana kao da su radili. Zamenskim vozačima deo rada plaćen je kao prekovremeni, a evidencije su, prema sumnji, menjane da se to prikrije. Vozači su tako stekli korist od 1.482.638 dinara. Gradonačelnik Žarko Mićin hapšenje naziva političkim progonom. 29. dec: Viši sud u Novom Sadu odredio je pritvor do 30 dana zbog mogućeg uticaja na svedoke i ponavljanja dela; dozvoljena je žalba. Hapšenje ne znači da je krivica utvrđena.",
+   "osobe": "Milan Balać · JGSP „Novi Sad” · VJT u Novom Sadu · Viši sud u Novom Sadu",
    "red": 88,
    "status": "zvanicno",
    "tip": "hapsenje",
@@ -14931,30 +15105,6 @@
    "id": "h89"
   },
   {
-   "datum": "2026-11-10",
-   "izvori": [
-    "https://n1info.rs/vesti/vrhovno-javno-tuzilastvo-tuzilac-stefanovic-uspostavio-paratuzilaski-sistem-i-krsio-zakon-izvestaj-komisije-poslat-jtok-u-na-postupanje/",
-    "https://www.rts.rs/lat/vesti/drustvo/6080587/komisija-vjt-objavila-prvi-izvestaj-predlazu-pokretanje-postupaka-protiv-nenada-stefanovica-i-vise-tuzilaca.html",
-    "https://n1info.rs/vesti/sta-je-utvrdila-komisija-u-postupanju-u-slucaju-zvucnog-topa-predlazu-postupak-protiv-tuzioca-markovica/",
-    "https://beograd.vjt.rs/aktuelnosti/reagovanje-povodom-izvestaja-komisije/",
-    "https://beograd.vjt.rs/aktuelnosti/saopstenje-1491/",
-    "https://n1info.rs/vesti/sef-beogradskog-vjt-stefanovic-podneo-krivicnu-prijavu-protiv-tuzioca-ilica-iz-vrhovnog-tuzilastva/",
-    "https://beograd.vjt.rs/aktuelnosti/tendenciozni-zakljucci-komisije/",
-    "https://beograd.vjt.rs/aktuelnosti/disciplinska-prijava-protiv-branka-stamenkovica/",
-    "https://www.rts.rs/lat/vesti/drustvo/6081804/udruzenje-tuzilaca-srbije.html",
-    "https://www.rts.rs/lat/vesti/politika/6081630/ministarstvo-pravde-izvestaj-komisije-vrhovnog-tuzilastva-iz-vise-razloga.html",
-    "https://n1info.rs/vesti/jtok-za-n1-formiran-predmet-o-izvestaju-komisije-vjt-postupamo-po-njemu/",
-    "https://beograd.vjt.rs/aktuelnosti/reagovanje-29/"
-   ],
-   "naslov": "Komisija Vrhovnog javnog tužilaštva: osnovi sumnje protiv glavnog tužioca VJT u Beogradu, izveštaj prosleđen JTOK-u",
-   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe.",
-   "osobe": "Nenad Stefanović · Miodrag Marković · Vrhovno javno tužilaštvo · JTOK · VJT u Beogradu",
-   "red": 88,
-   "status": "zvanicno",
-   "tip": "prijava",
-   "id": "h87"
-  },
-  {
    "datum": "2026-11-09",
    "izvori": [
     "https://beograd.vjt.rs/aktuelnosti/saopstenje-1488/",
@@ -16210,9 +16360,9 @@
    "id": "o05"
   },
   {
-   "azurirano": "2026-12-11",
+   "azurirano": "2026-12-30",
    "datum": "2026-10-29",
-   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor. 4. dec: Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za disciplinski postupak protiv Stefanovića i šest tužilaca VJT u Beogradu. 10. dec: po naredbi Višeg suda na predlog JTOK-a, SBPOK je Stefanoviću i zameniku Miodragu Markoviću oduzeo telefone, a JTOK im je uručio pozive za saslušanje. Smene čelnika BIA, VBA, Ustavnog suda i VJT još nisu sprovedene.",
+   "napomena": "1. nov: VJT u Beogradu potvrdio hapšenje načelnika UKP Marka Krička i Boška Sekulovića (slučaj „Senjak”); 3. nov: Viši sud im odredio pritvor do 30 dana, a MUP ih privremeno udaljio s rada. 4. nov: uhapšen komandant SAJ-a Igor Žmirić; NUNS zatražio hitnu smenu direktora BIA Orlića. 5. nov: TOK saopštio da je zatražio od SBPOK-a provere i razgovor s Orlićem po krivičnoj prijavi; Danas navodi da UKP sada vodi zamenik Nevenko Marić, što stručnjaci osporavaju. 6. nov: Žmiriću određen pritvor, a MUP ga privremeno udaljio sa rada; kandidati Studentske liste podneli TOK-u krivičnu prijavu protiv tužioca Nenada Stefanovića. 10. nov: Komisija Vrhovnog javnog tužilaštva predložila postupak za razrešenje i udaljenje Stefanovića i prosledila izveštaj JTOK-u; VJT u Beogradu odbacuje navode. Stefanović je istog dana TOK-u prijavio predsednika Komisije Gorana Ilića. 11. nov: Radar je objavio da je smenjen zamenik direktora BIA Tomislav Radovanović, što BIA demantuje. 17. nov: Radar javlja da je direktor VBA Đuro Jovanić 16. novembra penzionisan na lični zahtev, a da je v.d. predsednika Ana Brnabić za novog šefa VBA imenovala Nenada Nešovića; zvanične potvrde nema. Prvo OJT saslušalo je Marka Krička i u slučaju zlostavljanja studenata u garaži Vlade i predložilo pritvor. 4. dec: Visoki savet tužilaštva potvrdio je da je disciplinski tužilac podneo predlog za disciplinski postupak protiv Stefanovića i šest tužilaca VJT u Beogradu. 10. dec: po naredbi Višeg suda na predlog JTOK-a, SBPOK je Stefanoviću i zameniku Miodragu Markoviću oduzeo telefone, a JTOK im je uručio pozive za saslušanje. 29. dec: Studentski pokret predložio je da nova vlada na prvoj sednici smeni direktora BIA, njegove zamenike i načelnike regionalnih centara, a da BIA zatim bude ukinuta zakonom i zamenjena novom službom; istog dana drugi izveštaj Komisije ponovo je ukazao na osnove sumnje u radu Stefanovića. Smene čelnika BIA, Ustavnog suda i VJT još nisu sprovedene.",
    "naslov": "Smena čelnika policije, BIA, VBA, Ustavnog suda i VJT",
    "opis": "Tražene ostavke: Vasiljević, Orlić, Jovanić, Petrov, Stefanović; smene u vrhu policije (Kričak, Repac i drugi).",
    "status": "najavljeno",
@@ -16384,9 +16534,9 @@
    "id": "o23"
   },
   {
-   "azurirano": "2026-12-26",
+   "azurirano": "2026-12-30",
    "datum": "2026-11-22",
-   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku. 25. dec: Nemanja Karović rekao je da konačan broj ministarstava još nije utvrđen i da se razmatra da li će Kosovo i evropske integracije biti ministarstva ili kancelarije. 26. dec: Katarina Šćepanović rekla je da bi školstvo trebalo odvojiti od visokog obrazovanja i nauke, ali da konačnog dogovora još nema.",
+   "napomena": "Vlada još nije formirana; predlog izmena zakona nije podnet. 22–24. nov: Čupić najavio izmene Zakona o ministarstvima odmah posle konstitutivne sednice (sada 25 ministarstava i pet ministara bez portfelja); Štimac kaže da se ne isključuje spajanje ministarstava. 3. dec: Mario Reljanović rekao je da je novi Zakon o ministarstvima u izradi, da je cilj 19–20 ili manje resora i da neće biti ministara bez portfelja. 23. dec: Jovo Bakić rekao je da će nova vlada najverovatnije imati 19 ili 20 ministarstava. 24. dec: izmene zakona razmatrane su na sastanku Studentske liste i Studentskog pokreta, bez zaključaka; Aleksandar Baucal najavio je posebna ministarstva za prosvetu i za nauku. 25. dec: Nemanja Karović rekao je da konačan broj ministarstava još nije utvrđen i da se razmatra da li će Kosovo i evropske integracije biti ministarstva ili kancelarije. 26. dec: Katarina Šćepanović rekla je da bi školstvo trebalo odvojiti od visokog obrazovanja i nauke, ali da konačnog dogovora još nema. 29. dec: Ljubica Oparnica rekla je da predlog postoji, da su u toku usaglašavanja i da se usvajanje zakona očekuje sredinom januara.",
    "naslov": "Manje ministarstava: izmena Zakona o ministarstvima",
    "opis": "Predsednik Skupštine Aleksandar Čupić najavio je izmene Zakona o ministarstvima i smanjenje broja resora u novoj vladi; Aleksandra Štimac je 20. novembra rekla da se razmatra smanjenje broja ministarstava.",
    "status": "najavljeno",
@@ -16902,16 +17052,16 @@
   {
    "datum": "2026-12-29",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54646.941.html",
     "https://n1info.rs/biznis/pet-skupstinskih-odbora-o-expo-2027-kolika-je-vrednost-do-sada-zakljucenih-ugovora-a-koliko-je-potroseno-novca/",
     "https://www.rtv.rs/sr_lat/politika/pet-skupstinskih-odbora-o-ekspu-ugovori-vredni-1-7-milijardi-evra-za-ceremonije-otvaranja-i-zatvaranja-19-8-miliona_1770383.html",
-    "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/",
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+    "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/"
    ],
    "naslov": "Zajednička sednica o EXPO 2027",
    "odluke": [
     {
      "ishod": "u_raspravi",
-     "napomena": "Ishod glasanja do popodneva nije objavljen.",
+     "napomena": "Rasprava je završena; Skupština u saopštenju ne navodi da se o izveštaju glasalo.",
      "naslov": "Izveštaj o pripremama za EXPO 2027"
     }
    ],
@@ -16963,6 +17113,7 @@
    "datum": "2026-12-29",
    "izvori": [
     "https://www.rtv.rs/sr_lat/politika/odbor-za-obrazovanje-formirao-radno-telo-za-izbor-clanova-komisije-za-etiku_1770441.html",
+    "https://insajder.net/prenosimo/osam-naucnih-instituta-pred-skupstinskim-odborom-autonomija-ugrozena-zbog-podrske-studentima-traze-nadzor-i-smene",
     "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
    ],
    "naslov": "Sednica odbora",
@@ -16971,9 +17122,14 @@
      "ishod": "usvojeno",
      "napomena": "Usvojeno jednoglasno. Članice su Aleksandra Popin, Suzana Rogan i Milica Blagojević Vasiljević.",
      "naslov": "Radno telo za izbor članova Komisije za etiku"
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Rok je 15 dana.",
+     "naslov": "Zahtev Ministarstvu nauke za pisane nalaze o prijavama nepravilnosti u naučnim institutima"
     }
    ],
-   "opis": "Odbor je pokrenuo izbor tri predstavnika fakultetskog osoblja za Komisiju za etiku Narodne skupštine. Pet filozofskih fakulteta treba da predloži kandidate do 20. januara.",
+   "opis": "Odbor je razmatrao pritiske na koje ukazuje osam naučnih instituta, rad Fonda za nauku i slučaj uznemiravanja u sportu, i pokrenuo izbor tri predstavnika fakultetskog osoblja za Komisiju za etiku. Pet filozofskih fakulteta treba da predloži kandidate do 20. januara.",
    "organ": "skupstina",
    "status": "odrzana",
    "telo": "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
