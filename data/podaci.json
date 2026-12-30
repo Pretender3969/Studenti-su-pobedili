@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-30T06:50+00:00",
+ "generisano": "2026-12-30T15:16+00:00",
  "stanje": {
   "azurirano": "2026-12-30",
   "izbori": "2026-10-25",
@@ -60,10 +60,180 @@
     "mandati": 1
    }
   ],
-  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. Svečana sednica na kojoj će Radomir Saičić položiti zakletvu očekuje se posle božićnih praznika. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
+  "skupstina": "Konstituisana 17. nov 2026 (15. saziv); konstitutivna sednica završena je 25. nov, a nova plenarna sednica još nije zakazana. SNS je 30. decembra zatražio vanrednu sednicu za 5. januar. Svečana sednica na kojoj će Radomir Saičić položiti zakletvu očekuje se posle božićnih praznika. Rade odbori; SNS, SVM i SDP ne učestvuju u njihovom radu.",
   "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Izbor ministara je u toku: Šoškić očekuje da preuzme dužnost do sredine januara, a Jovo Bakić da odluka o ministrima bude doneta do kraja januara. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1 / DRI",
+   "kategorija": "korupcija",
+   "naslov": "DRI traži razrešenje direktora Srbijagasa Dušana Bajatovića",
+   "red": 95,
+   "sazetak": "Državna revizorska institucija utvrdila je da je Srbijagas bez javnih nabavki ugovarao radove na gasovodima vredne blizu 319 miliona evra, iako za to nije bilo zakonskog osnova. Zahtev je upućen Ministarstvu rudarstva i energetike, a obaveštena je i Narodna skupština.",
+   "url": "https://n1info.rs/biznis/dri-trazi-razresenje-bajatovica-srbijagas-tesko-krsio-obavezu-dobrog-poslovanja/",
+   "id": "v1349"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Razglas",
+   "kategorija": "institucije",
+   "naslov": "Predsednik opštine Bečej Vuk Radojević podneo ostavku 22 minuta pre sednice o razrešenju",
+   "red": 90,
+   "sazetak": "Ostavkom su prestali i mandati njegovog zamenika i svih članova Opštinskog veća. Razrešenje je tražilo 19 odbornika njegove odborničke grupe. Opozicioni odbornik Milan Bokun podneo je protiv njega krivičnu prijavu zbog sumnje na nepravilnosti u prikazivanju budžeta za 2025.",
+   "url": "https://razglas-news.com/2026/12/30/vuk-radojevic-podneo-ostavku-22-minuta-pre-sednice-podneta-nova-krivicna-prijava/",
+   "id": "v1350"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "SNS traži vanrednu sednicu Skupštine 5. januara",
+   "red": 88,
+   "sazetak": "Milenko Jovanov kaže da je zahtev potpisalo više od trećine poslanika. Predložili su razrešenje potpredsednice Skupštine Sare Valentik i članova Saveta REM-a, kao i izmene četiri zakona da bi stranke mogle da daju humanitarne donacije. Datum sednice još nije određen.",
+   "url": "https://n1info.rs/vesti/jovanov-trazimo-vanrednu-sednicu-skupstine-razresenje-sare-valentik-i-clanova-saveta-rem-a/",
+   "id": "v1351"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Nova.rs / VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "VJT u Beogradu odbacilo drugi izveštaj Komisije Vrhovnog javnog tužilaštva",
+   "red": 86,
+   "sazetak": "Tužilaštvo kojim rukovodi Nenad Stefanović tvrdi da je rad Komisije nezakonit i da služi za obračun sa njim i drugim tužiocima. Navodi da izveštaj nije potpisan i da je objavljen pre nego što im je dostavljen.",
+   "url": "https://nova.rs/vesti/hronika/reagovanje-viseg-javnog-tuzilastva-povodom-drugog-izvestaja-komisije-vrhovnog-javnog-tuzilastva/",
+   "id": "v1352"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1 / Fiskalni savet",
+   "kategorija": "institucije",
+   "naslov": "Fiskalni savet: privremeno finansiranje što pre zameniti redovnim budžetom",
+   "red": 84,
+   "sazetak": "Savet ocenjuje da Uredba ne ugrožava fiskalnu stabilnost, ali da do budžeta nema povećanja plata u javnom sektoru ni novih subvencija. Zamera što se rata za avione „rafal” izričito ne navodi, a 10,5 milijardi dinara za EXPO nije obrazloženo. RFZO ima oko 18 milijardi dinara dospelih neplaćenih obaveza.",
+   "url": "https://n1info.rs/biznis/fiskalni-savet-privremeno-finansiranje-sto-pre-zameniti-redovnim-budzetom-vladi-dotad-vezane-ruke-i-za-opravdane-potrebe/",
+   "id": "v1353"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Danas",
+   "kategorija": "korupcija",
+   "naslov": "Svedok na javnom slušanju: u „Ćacilendu” isplaćivane dnevnice od 50 do 150 evra",
+   "red": 82,
+   "sazetak": "Dejan Tadić iz udruženja „Iksan – Snaga pravde” tvrdi da mu se direktor PIO fonda Relja Ognjenović predstavio kao glavni koordinator kampa. Navodi nisu potvrđeni, a informativna služba SNS nije odgovorila Danasu do objavljivanja teksta.",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/cacilend-sns-koordinatori-javno-slusanje-dnevnice/",
+   "id": "v1354"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Narodna skupština",
+   "kategorija": "institucije",
+   "naslov": "Odbor za dijasporu nije prihvatio izveštaj ministra Đorđa Milićevića",
+   "red": 80,
+   "sazetak": "Traži se dopuna podacima o budžetu, dodeljenim sredstvima, konkursima i rezultatima projekata u 2026. Ministar bez portfelja u tehničkom mandatu rekao je da je takvu odluku očekivao.",
+   "url": "https://www.parlament.gov.rs/sednica.54653.941.html",
+   "id": "v1355"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Nova.rs / Kreni-Promeni",
+   "kategorija": "korupcija",
+   "naslov": "Kreni-Promeni: novosadskim javnim preduzećima u Alta banci zarobljeno 584 miliona dinara",
+   "red": 78,
+   "sazetak": "Prema podacima dobijenim po zahtevu za informacije od javnog značaja, od toga je 372 miliona dinara novac JKP „Informatika”. Pokret traži da se utvrdi zašto je Grad svoj novac povukao na vreme, a preduzeća nisu.",
+   "url": "https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci/",
+   "id": "v1356"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1 / VJT u Beogradu",
+   "kategorija": "bezbednost",
+   "naslov": "Slučaj „Senjak”: vlasnik restorana „27” priznao prikrivanje tragova ubistva",
+   "red": 75,
+   "sazetak": "N.L. je sa tužilaštvom zaključio sporazum koji predviđa godinu dana zatvora. Sporazum tek treba da potvrdi Viši sud u Beogradu. U vezi sa istim ubistvom sudi se i bivšem načelniku beogradske policije Veselinu Miliću, zbog neprijavljivanja krivičnog dela.",
+   "url": "https://n1info.rs/vesti/vlasnik-restorana-27-na-senjaku-sa-vjt-zakljucio-sporazum-o-priznanju-krivicnog-dela/",
+   "id": "v1357"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Slučaj Danke Ilić: tužilaštvo u Boru vratilo Nišu predmet protiv sedam policajaca",
+   "red": 72,
+   "sazetak": "OJT u Boru navodi da je VJT u Nišu već vodilo istragu i da ga je za to odredilo Apelaciono tužilaštvo. Niško tužilaštvo odgovara da je Bor morao da pokrene sukob nadležnosti.",
+   "url": "https://insajder.net/vesti/osnovno-tuzilastvo-u-boru-vratilo-predmet-u-slucaju-danke-ilic-u-nis-vjt-tvrdi-da-je-moralo-da-pokrene-sukob-nadleznosti",
+   "id": "v1358"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1 / ANEM",
+   "kategorija": "mediji",
+   "naslov": "ANEM: nova pretnja smrću redakciji portala Vranje News",
+   "red": 70,
+   "sazetak": "Poslata je sa iste imejl adrese sa koje godinu i po dana stižu pretnje toj i drugim lokalnim redakcijama. ANEM je dan ranije prijavio pretnje deci novinara Tužilaštvu za visokotehnološki kriminal.",
+   "url": "https://n1info.rs/vesti/nove-pretnje-smrcu-redakciji-portala-vranje-news-sa-iste-imejl-adrese/",
+   "id": "v1359"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Danas / Treće OJT u Beogradu",
+   "kategorija": "hapsenje",
+   "naslov": "Direktoru Centra za velike poreske obveznike određeno zadržavanje zbog sumnje na nasilje u porodici",
+   "red": 68,
+   "sazetak": "Momiru Mijatoviću je po nalogu Trećeg osnovnog javnog tužilaštva određeno zadržavanje do 48 sati. Zadržavanje ne znači da je krivica utvrđena.",
+   "url": "https://www.danas.rs/vesti/drustvo/direktoru-u-poreskoj-upravi-odredjeno-policijsko-zadrzavanje-zbog-nasilja-nad-suprugom-i-sinom/",
+   "id": "v1360"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Vreme / UNS",
+   "kategorija": "mediji",
+   "naslov": "Deo zaposlenih na Euronews Srbija traži smenu Dragane Pejović i Minje Miletić",
+   "red": 66,
+   "sazetak": "U pismu UNS-u ograđuju se od uređivačkih odluka i javnih istupa rukovodstva i traže hitan sastanak sa vlasnikom i centralom u Briselu. Neprihvatljivim smatraju i uskraćivanje akreditacija njihovim novinarima u štabu Radomira Saičića.",
+   "url": "https://vreme.com/drustvo/zaposleni-juronjuz-traze-smenu-dragana-pejovic-minja-miletic/",
+   "id": "v1361"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "RTV / REM",
+   "kategorija": "mediji",
+   "naslov": "Konkurs za pet članova Upravnog odbora RTV-a otvoren do 14. januara",
+   "red": 64,
+   "sazetak": "REM je saopštio da se rok računa od 30. decembra, kada je tekst konkursa postao dostupan na sajtu „Službenog lista AP Vojvodine”.",
+   "url": "https://www.rtv.rs/sr_lat/vojvodina/novi-sad/raspisan-javni-konkurs-za-imenovanje-pet-clanova-upravnog-odbora-jmu-rtv-rok-do-14.-januara_1770621.html",
+   "id": "v1362"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "N1 / DS",
+   "kategorija": "institucije",
+   "naslov": "DS: Beograd duguje Srbijavozu oko 1,4 milijarde dinara, BG voz pod znakom pitanja",
+   "red": 62,
+   "sazetak": "Stranka tvrdi da preduzeće upozorava na obustavu saobraćaja ako do kraja godine ne bude plaćena bar polovina duga. Srbijavoz do objavljivanja teksta nije odgovorio na upit N1, a odgovora Grada nema u izvoru.",
+   "url": "https://n1info.rs/biznis/ds-zbog-dugova-grada-srbijavoz-upozorava-na-obustavu-saobracaja-bg-voza/",
+   "id": "v1363"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Danas / Transparentnost Srbija",
+   "kategorija": "izbori",
+   "naslov": "TV oglašavanje za predsedničke izbore 94 odsto jeftinije nego za parlamentarne",
+   "red": 60,
+   "sazetak": "Transparentnost Srbija procenjuje Dačićevo oglašavanje na oko 484.500 evra, a Karićevo na 273.200. Saičić se oglašavao samo na lokalnim i regionalnim televizijama, za oko 23.000 evra. Za parlamentarne izbore vrednost je bila najmanje 12,5 miliona evra.",
+   "url": "https://www.danas.rs/vesti/politika/ts-oglasavanje-za-predsednicke-izbore-94-odsto-jeftinije-nego-za-parlamentarne/",
+   "id": "v1364"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Danas",
+   "kategorija": "bezbednost",
+   "naslov": "Barič: stručni tim i tužilaštvo ušli u crvenu zonu, u delu šuta ima azbesta",
+   "red": 58,
+   "sazetak": "Gradski sekretar Darko Glavaš kaže da se procenjuje upotrebljivost objekata uz fabriku i da je iz Bariča odneto oko 5.000 kubika šuta. Građani su podneli oko 4.000 prijava štete.",
+   "url": "https://www.danas.rs/vesti/drustvo/glavas-strucno-operativni-tim-danas-sa-tuzilastvom-ide-u-crvenu-zonu-u-delu-suta-pronadjen-azbest/",
+   "id": "v1365"
+  },
   {
    "datum": "2026-12-29",
    "izvor": "Danas / Vrhovno javno tužilaštvo",
@@ -13547,9 +13717,40 @@
  ],
  "hronika": [
   {
+   "datum": "2026-12-30",
+   "iznos": "≈ 319 mil. € (37,4 mlrd. RSD)",
+   "izvori": [
+    "https://n1info.rs/biznis/dri-trazi-razresenje-bajatovica-srbijagas-tesko-krsio-obavezu-dobrog-poslovanja/",
+    "https://vreme.com/vesti/dri-trazi-razresenje-dusana-bajatovica-direktora-srbijagasa/"
+   ],
+   "naslov": "DRI: Srbijagas bez javnih nabavki ugovorio radove od blizu 319 miliona evra, traži se smena Bajatovića",
+   "opis": "Državna revizorska institucija zatražila je od Ministarstva rudarstva i energetike razrešenje direktora Dušana Bajatovića zbog teškog kršenja obaveze dobrog poslovanja. Ugovori i aneksi za izgradnju gasovodne infrastrukture zaključivani su bez primene Zakona o javnim nabavkama, iako nije postojao osnov za izuzeće; ukupna vrednost je oko 37,4 milijarde dinara, a poslednji obuhvaćeni ugovor je od 28. maja 2026. DRI navodi da su mere ispravljanja samo delimično dokumentovane i da sumnja u istinitost pojedinih navoda preduzeća. Obaveštena je i Narodna skupština. Odluka o razrešenju nije doneta, a u izvorima nema odgovora Srbijagasa.",
+   "osobe": "Dušan Bajatović · JP Srbijagas · Državna revizorska institucija · Ministarstvo rudarstva i energetike",
+   "red": 88,
+   "status": "zvanicno",
+   "tip": "otkrice",
+   "id": "h173"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvori": [
+    "https://razglas-news.com/2026/12/30/vuk-radojevic-podneo-ostavku-22-minuta-pre-sednice-podneta-nova-krivicna-prijava/",
+    "https://vreme.com/vesti/vuk-radojevic-ostavka-becej-sednica-razresenje/",
+    "https://www.danas.rs/vesti/politika/vuk-radojevic-predsednik-opstine-becej-ostavka/"
+   ],
+   "naslov": "Ostavka predsednika opštine Bečej Vuka Radojevića",
+   "opis": "Radojević (SNS) predao je ostavku 22 minuta pre sednice na kojoj je trebalo da se odlučuje o njegovom razrešenju, koje je tražilo 19 odbornika grupe „Aleksandar Vučić – Bečej sutra”. Predsednik Skupštine opštine Igor Kiš konstatovao je prestanak mandata predsednika, zamenika Daneta Mandića i Opštinskog veća. Radojević je ostavku objasnio odgovornošću zbog saobraćajnog prekršaja i dogovorom sa stranačkim organima. Opozicioni odbornik Milan Bokun podneo je protiv njega VJT-u u Novom Sadu krivičnu prijavu zbog sumnje na nepravilnosti u prikazivanju budžeta za 2025; to su navodi podnosioca.",
+   "osobe": "Vuk Radojević · Igor Kiš · Dane Mandić · Milan Bokun · Opština Bečej",
+   "red": 74,
+   "status": "zvanicno",
+   "tip": "ostavka",
+   "id": "h174"
+  },
+  {
    "datum": "2026-12-29",
    "izvori": [
     "https://www.danas.rs/vesti/drustvo/komisija-vrhovnog-javnog-tuzilastva-nenad-stefanovic-izvestaji/",
+    "https://nova.rs/vesti/hronika/reagovanje-viseg-javnog-tuzilastva-povodom-drugog-izvestaja-komisije-vrhovnog-javnog-tuzilastva/",
     "https://nova.rs/vesti/hronika/otkrivamo-devet-predmeta-i-nezakonitih-postupanja-nenada-stefanovica-i-njemu-bliskih-tuzilaca-iz-vjt-sta-pise-u-drugom-izvestaju-komisije-vrhovnog-tuzilastva/",
     "https://n1info.rs/vesti/predlog-bia-vise-lici-na-politicki-pamflet-komisija-vrhovnog-tuzilastva-o-slucaju-matovica-i-antica/",
     "https://n1info.rs/vesti/vrhovno-javno-tuzilastvo-tuzilac-stefanovic-uspostavio-paratuzilaski-sistem-i-krsio-zakon-izvestaj-komisije-poslat-jtok-u-na-postupanje/",
@@ -13566,7 +13767,7 @@
     "https://beograd.vjt.rs/aktuelnosti/reagovanje-29/"
    ],
    "naslov": "Komisija Vrhovnog javnog tužilaštva u dva izveštaja: osnovi sumnje protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića",
-   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe. 29. dec: objavljen je drugi izveštaj, o devet predmeta, među kojima su slučaj „Aman” i optužnica protiv Novice Antića, Ivana Matovića i još četvorice. Komisija navodi da je posledica u više predmeta bila pogodovanje pojedinim okrivljenima, da je Marković preuzimao predmete drugih tužilaca bez jasnih zakonskih razloga i da postoje osnovi sumnje da su učinjena krivična dela. Izveštaj se dostavlja disciplinskom tužiocu i nadležnom javnom tužilaštvu. Odgovornost nije utvrđena.",
+   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe. 29. dec: objavljen je drugi izveštaj, o devet predmeta, među kojima su slučaj „Aman” i optužnica protiv Novice Antića, Ivana Matovića i još četvorice. Komisija navodi da je posledica u više predmeta bila pogodovanje pojedinim okrivljenima, da je Marković preuzimao predmete drugih tužilaca bez jasnih zakonskih razloga i da postoje osnovi sumnje da su učinjena krivična dela. Izveštaj se dostavlja disciplinskom tužiocu i nadležnom javnom tužilaštvu. 30. dec: VJT u Beogradu odbacilo je i drugi izveštaj, tvrdeći da nije potpisan, da je Komisija postupala nezakonito i da je izveštaj objavljen pre nego što im je dostavljen. Odgovornost nije utvrđena.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Vrhovno javno tužilaštvo · JTOK · VJT u Beogradu",
    "red": 88,
    "status": "zvanicno",
@@ -13669,6 +13870,7 @@
    "datum": "2026-12-28",
    "izvori": [
     "https://www.parlament.gov.rs/sednica.54624.941.html",
+    "https://www.danas.rs/vesti/politika/izbori26/cacilend-sns-koordinatori-javno-slusanje-dnevnice/",
     "https://vreme.com/vesti/cacilend-slusanje-mup-krik-kriminalci/",
     "https://n1info.rs/vesti/vasiljevic-policija-ima-24-prijave-protiv-osoba-u-cacilendu-kao-i-140-prekrsajnih-prijava-zbog-sukoba-u-parku/",
     "https://insajder.net/vesti/u-toku-javno-slusanje-o-satorskom-naselju-u-pionirskom-parku-organizuje-ga-skupstinski-odbor-za-odbranu-i-unutrasnje-poslove",
@@ -13676,7 +13878,7 @@
     "https://www.danas.rs/vesti/politika/javno-slusanje-o-cacilendu-zakazano-u-skupstini/"
    ],
    "naslov": "Javno slušanje u Skupštini o kampu u Pionirskom parku („Ćacilend”)",
-   "opis": "Slušanje je počelo 28. decembra posle 15 časova u Domu Narodne skupštine. Predsednica Odbora Svetlana Stanarević rekla je da je kamp postojao od 6. marta 2025. do 25. oktobra 2026. i da treba utvrditi po kom pravnom osnovu je prostor korišćen. Prema podacima koje je iznela, izbila su četiri požara, jedan čovek je ranjen iz vatrenog oružja, a novinarska udruženja evidentirala su najmanje 35 napada, pretnji i ometanja novinara. Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup prijavio Miloš Pavlović, da zakon ne ograničava trajanje skupova i da je reč o političkom, a ne policijskom pitanju. Ivan Dimitrijević sa Fakulteta bezbednosti naveo je da su institucije od prvog dana znale za rizike. Direktor policije Dragan Vasiljević saopštio je da su protiv ljudi koji su boravili u kampu podnete 24 krivične prijave, uz 140 prekršajnih zbog sukoba u zoni parka. Urednik KRIK-a Stevan Dojčinović rekao je da je redakcija utvrdila najmanje 22 pripadnika kriminalnih grupa u kampu. Učesnici traže da se utvrdi ko je odlučio o kampu, ko ga je plaćao i da li su korišćeni javni resursi.",
+   "opis": "Slušanje je počelo 28. decembra posle 15 časova u Domu Narodne skupštine. Predsednica Odbora Svetlana Stanarević rekla je da je kamp postojao od 6. marta 2025. do 25. oktobra 2026. i da treba utvrditi po kom pravnom osnovu je prostor korišćen. Prema podacima koje je iznela, izbila su četiri požara, jedan čovek je ranjen iz vatrenog oružja, a novinarska udruženja evidentirala su najmanje 35 napada, pretnji i ometanja novinara. Ministar policije u tehničkom mandatu Ivica Dačić rekao je da je skup prijavio Miloš Pavlović, da zakon ne ograničava trajanje skupova i da je reč o političkom, a ne policijskom pitanju. Ivan Dimitrijević sa Fakulteta bezbednosti naveo je da su institucije od prvog dana znale za rizike. Direktor policije Dragan Vasiljević saopštio je da su protiv ljudi koji su boravili u kampu podnete 24 krivične prijave, uz 140 prekršajnih zbog sukoba u zoni parka. Urednik KRIK-a Stevan Dojčinović rekao je da je redakcija utvrdila najmanje 22 pripadnika kriminalnih grupa u kampu. Dejan Tadić iz udruženja „Iksan – Snaga pravde” tvrdio je da su isplaćivane dnevnice od 50 do 150 evra i da mu se direktor PIO fonda Relja Ognjenović predstavio kao glavni koordinator kampa; to su njegovi navodi, koji nisu potvrđeni, a SNS nije odgovorio Danasu. Učesnici traže da se utvrdi ko je odlučio o kampu, ko ga je plaćao i da li su korišćeni javni resursi.",
    "osobe": "Svetlana Stanarević · Ivica Dačić · Dragan Vasiljević · Ivan Dimitrijević · Odbor za odbranu i unutrašnje poslove",
    "red": 60,
    "status": "zvanicno",
@@ -13688,10 +13890,11 @@
    "iznos": "≈ 12,4 mil. RSD",
    "izvori": [
     "https://vreme.com/drustvo/predskolska-ustanova-nasa-radost-subotica-rukovodioci-visak/",
-    "https://www.danas.rs/vesti/drustvo/dri-teske-nepravilnosti-u-poslovanju-pu-nasa-radost-subotica-traze-se-mere-protiv-ustanove/"
+    "https://www.danas.rs/vesti/drustvo/dri-teske-nepravilnosti-u-poslovanju-pu-nasa-radost-subotica-traze-se-mere-protiv-ustanove/",
+    "https://www.danas.rs/vesti/drustvo/grad-subotica-nalozio-vrticu-da-otkloni-nepravilnosti-koje-je-utvrdio-dri-bez-odgovora-o-smenama/"
    ],
    "naslov": "DRI: nepravilne isplate i 42 rukovodioca viška u subotičkom vrtiću „Naša radost”",
-   "opis": "Državna revizorska institucija utvrdila je da je Predškolska ustanova „Naša radost” tokom 2024. mimo propisa isplatila 10,5 miliona dinara jednokratne pomoći zaposlenima i 1,9 miliona za platu i doprinose tehničkog direktora. Na rukovodećim mestima bilo je 42 zaposlenih više od propisanog broja, a oprema od 1,4 miliona dinara predložena je za rashod iako popisom nije potvrđeno da postoji. DRI je ocenila da je ustanova teško prekršila obavezu dobrog poslovanja, zatražila mere od Skupštine grada Subotice i obavestila Narodnu skupštinu. Direktoru Nebojši Markezu mandat je istekao pre objavljivanja izveštaja.",
+   "opis": "Državna revizorska institucija utvrdila je da je Predškolska ustanova „Naša radost” tokom 2024. mimo propisa isplatila 10,5 miliona dinara jednokratne pomoći zaposlenima i 1,9 miliona za platu i doprinose tehničkog direktora. Na rukovodećim mestima bilo je 42 zaposlenih više od propisanog broja, a oprema od 1,4 miliona dinara predložena je za rashod iako popisom nije potvrđeno da postoji. DRI je ocenila da je ustanova teško prekršila obavezu dobrog poslovanja, zatražila mere od Skupštine grada Subotice i obavestila Narodnu skupštinu. Direktoru Nebojši Markezu mandat je istekao pre objavljivanja izveštaja. 30. dec: Grad Subotica naložio je ustanovi da otkloni nepravilnosti, ali nije odgovorio da li će neko biti smenjen.",
    "osobe": "Predškolska ustanova „Naša radost” · Nebojša Markez · Državna revizorska institucija · Skupština grada Subotice",
    "red": 58,
    "status": "zvanicno",
@@ -15015,10 +15218,11 @@
    "izvori": [
     "https://n1info.rs/vesti/vjt-u-nisu-uhapsena-sedmorica-policajaca-iz-bora-zbog-mucenja-osumnjicenih-za-ubistvo-danke-ilic/",
     "https://razglas-news.com/2026/11/14/uhapseno-jos-sedam-policajaca-iz-pu-bor-zbog-smrti-dalibora-dragijevica/",
-    "https://www.danas.rs/vesti/drustvo/osnovno-javno-tuzilastvo-u-boru-preuzima-slucaj-uhapsenih-policajaca-zbog-zlostavljanja-i-mucenja-osumnjicenih-za-ubistvo-danke-ilic/"
+    "https://www.danas.rs/vesti/drustvo/osnovno-javno-tuzilastvo-u-boru-preuzima-slucaj-uhapsenih-policajaca-zbog-zlostavljanja-i-mucenja-osumnjicenih-za-ubistvo-danke-ilic/",
+    "https://insajder.net/vesti/osnovno-tuzilastvo-u-boru-vratilo-predmet-u-slucaju-danke-ilic-u-nis-vjt-tvrdi-da-je-moralo-da-pokrene-sukob-nadleznosti"
    ],
    "naslov": "Uhapšeno sedam policajaca PU Bor zbog mučenja osumnjičenih u slučaju Danke Ilić",
-   "opis": "Policija je po nalogu Višeg javnog tužilaštva u Nišu uhapsila sedam službenika PU Bor (D.B, M.M, M.R, N.J, S.F, D.P, G.Ž.) zbog sumnje na tešku telesnu povredu u sticaju sa zlostavljanjem i mučenjem Srđana Jankovića i Dejana Dragijevića u prostorijama PU Bor. Određeno im je zadržavanje do 48 sati. Tužilaštvo navodi da Sektor unutrašnje kontrole MUP-a ranije nije postupao po nalozima za hapšenje. Odvojeno od slučaja smrti Dalibora Dragijevića. 14. nov: VJT u Nišu donelo je naredbu o sprovođenju istrage. 28. dec: VJT u Nišu ustupilo je predmet Osnovnom javnom tužilaštvu u Boru, pošto je Viši sud u Nišu 15. decembra potvrdio da niški organi nisu nadležni.",
+   "opis": "Policija je po nalogu Višeg javnog tužilaštva u Nišu uhapsila sedam službenika PU Bor (D.B, M.M, M.R, N.J, S.F, D.P, G.Ž.) zbog sumnje na tešku telesnu povredu u sticaju sa zlostavljanjem i mučenjem Srđana Jankovića i Dejana Dragijevića u prostorijama PU Bor. Određeno im je zadržavanje do 48 sati. Tužilaštvo navodi da Sektor unutrašnje kontrole MUP-a ranije nije postupao po nalozima za hapšenje. Odvojeno od slučaja smrti Dalibora Dragijevića. 14. nov: VJT u Nišu donelo je naredbu o sprovođenju istrage. 28. dec: VJT u Nišu ustupilo je predmet Osnovnom javnom tužilaštvu u Boru, pošto je Viši sud u Nišu 15. decembra potvrdio da niški organi nisu nadležni. 29. dec: OJT u Boru vratilo je predmet Nišu, jer je to tužilaštvo već vodilo istragu. VJT u Nišu odgovorilo je 30. decembra da je Bor morao da pokrene sukob nadležnosti; ko će dalje voditi postupak nije rešeno.",
    "osobe": "VJT u Nišu · PU Bor · Sektor unutrašnje kontrole MUP",
    "red": 82,
    "status": "zvanicno",
@@ -16378,9 +16582,9 @@
    "id": "o07"
   },
   {
-   "azurirano": "2026-12-26",
+   "azurirano": "2026-12-30",
    "datum": "2026-10-27",
-   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; novi odbori RTS-a i RTV-a očekuju se oko februara. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska; novi upravni odbor i generalni direktor još nisu izabrani. 2. dec: Dejan Jovanović razrešio Uskokovića i za v.d. glavnog urednika postavio Slavicu Kovačević. 3. dec: za v.d. glavnog urednika imenovan Milan Srdić; REM najavio usvajanje pravilnika o upravnim odborima javnih servisa 7. decembra i konkurs posle objave; DRI objavila nepravilnosti u nabavkama RTS-a (11,95 mil. €). 15. dec: pravilnik usvojen 7. decembra objavljen je u Službenom glasniku i stupa na snagu 19. decembra, posle čega REM raspisuje konkurs za upravne odbore RTS-a i RTV-a. 25. dec: konkurs je objavljen u Službenom glasniku (šest članova za RTS, pet za RTV), sa rokom za prijave od 15 dana.",
+   "napomena": "Manja Grčić podnela ostavku; Dejan Jovanović imenovan za v.d. direktora suprotno zahtevu. 29. okt: smenjeni urednici Informativnog programa, najavljene ostavke u Radio Beogradu; studenti traže ostavke, ne izvinjenje. 30. okt: UO RTS prihvatio ostavku Grčić; ostavku podneo i direktor RTV-a Goran Karadžić. 3. nov: UO RTS odložio izbor v.d. generalnog direktora. 4. nov: Savet REM-a usvojio nacrt pravilnika o imenovanju članova upravnih odbora javnih servisa; novi odbori RTS-a i RTV-a očekuju se oko februara. 10. nov: v.d. glavnog urednika Informativnog programa Borivoje Uskoković rekao je da program radi bez političkog pritiska; novi upravni odbor i generalni direktor još nisu izabrani. 2. dec: Dejan Jovanović razrešio Uskokovića i za v.d. glavnog urednika postavio Slavicu Kovačević. 3. dec: za v.d. glavnog urednika imenovan Milan Srdić; REM najavio usvajanje pravilnika o upravnim odborima javnih servisa 7. decembra i konkurs posle objave; DRI objavila nepravilnosti u nabavkama RTS-a (11,95 mil. €). 15. dec: pravilnik usvojen 7. decembra objavljen je u Službenom glasniku i stupa na snagu 19. decembra, posle čega REM raspisuje konkurs za upravne odbore RTS-a i RTV-a. 25. dec: konkurs je objavljen u Službenom glasniku (šest članova za RTS, pet za RTV), sa rokom za prijave od 15 dana. 30. dec: konkurs za RTV postao je dostupan i u Službenom listu AP Vojvodine, pa rok za prijave za RTV ističe 14. januara 2027.",
    "naslov": "Departizacija RTS-a i ostavke rukovodstva javnog servisa",
    "opis": "Ostavke generalnog direktora, zamenika i glavnih urednika; nezavisan REM.",
    "status": "delimicno",
@@ -17039,13 +17243,24 @@
   {
    "datum": "2026-12-30",
    "izvori": [
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-30"
+    "https://www.parlament.gov.rs/sednica.54653.941.html",
+    "https://insajder.net/vesti/odbor-za-dijasporu-nije-prihvatio-izvestaj-ministra-bez-portfelja-trazi-podatke-o-finansijama-i-konkursima-za-kampove"
    ],
-   "naslov": "Sednica odbora",
-   "odluke": [],
-   "opis": "Zakazana za 13 časova u Domu Narodne skupštine. Dnevni red nije naveden u kalendaru.",
+   "naslov": "Četvrta sednica",
+   "odluke": [
+    {
+     "ishod": "odbijeno",
+     "naslov": "Izveštaj o radu Kabineta ministra bez portfelja zaduženog za dijasporu za 2026."
+    },
+    {
+     "ishod": "usvojeno",
+     "napomena": "Traže se podaci o budžetu, dodeljenim sredstvima, konkursima i rezultatima projekata.",
+     "naslov": "Zaključak da se izveštaj dopuni"
+    }
+   ],
+   "opis": "Odbor je razmatrao rad Kabineta ministra bez portfelja zaduženog za dijasporu u 2026, uz ministra u tehničkom mandatu Đorđa Milićevića. Predsedavao je Uroš Mikić.",
    "organ": "skupstina",
-   "status": "zakazana",
+   "status": "odrzana",
    "telo": "Odbor za dijasporu i Srbe u regionu",
    "id": "s54"
   },
@@ -17112,11 +17327,11 @@
   {
    "datum": "2026-12-29",
    "izvori": [
+    "https://www.parlament.gov.rs/sednica.54648.941.html",
     "https://www.rtv.rs/sr_lat/politika/odbor-za-obrazovanje-formirao-radno-telo-za-izbor-clanova-komisije-za-etiku_1770441.html",
-    "https://insajder.net/prenosimo/osam-naucnih-instituta-pred-skupstinskim-odborom-autonomija-ugrozena-zbog-podrske-studentima-traze-nadzor-i-smene",
-    "https://www.parlament.gov.rs/info-tabla.3041.html?calDate=2026-12-29"
+    "https://insajder.net/prenosimo/osam-naucnih-instituta-pred-skupstinskim-odborom-autonomija-ugrozena-zbog-podrske-studentima-traze-nadzor-i-smene"
    ],
-   "naslov": "Sednica odbora",
+   "naslov": "Peta sednica",
    "odluke": [
     {
      "ishod": "usvojeno",
