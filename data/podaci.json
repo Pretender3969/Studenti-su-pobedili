@@ -1,5 +1,5 @@
 {
- "generisano": "2026-12-31T06:52+00:00",
+ "generisano": "2026-12-31T15:15+00:00",
  "stanje": {
   "azurirano": "2026-12-31",
   "izbori": "2026-10-25",
@@ -26,7 +26,7 @@
      "studenti": true
     }
    ],
-   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.235 od 8.307 biračkih mesta (28. dec uveče).",
+   "napomena": "Saičić je pobedio u prvom krugu; preliminarni rezultati RIK, obrađeno 8.235 od 8.307 biračkih mesta (28. dec uveče). Na 11 mesta glasanje se ponavlja 10. januara.",
    "status": "zavrseni"
   },
   "procenat": "53,01%",
@@ -66,6 +66,26 @@
  "vesti": [
   {
    "datum": "2026-12-31",
+   "izvor": "Insajder / RIK",
+   "kategorija": "izbori",
+   "naslov": "RIK: predsednički izbori se 10. januara ponavljaju na 11 biračkih mesta",
+   "red": 90,
+   "sazetak": "Glasa se od 7 do 20 časova, a pravo glasa imaju 4.617 birača. Reč je o mestima na kojima je glasanje poništeno ili rezultati nisu mogli da se utvrde, među njima u Novom Pazaru, Loznici, Pirotu i Šapcu.",
+   "url": "https://insajder.net/vesti/ponovno-glasanje-na-predsednickim-izborima-rik-odredio-datum-ponovnog-glasanja-na-11-birackih-mesta",
+   "id": "v1383"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / Prvi osnovni sud",
+   "kategorija": "hapsenje",
+   "naslov": "Slučaj „Garaža”: Žmiriću i Vukoviću produžen pritvor, sedmorica policajaca puštena",
+   "red": 89,
+   "sazetak": "Prvi osnovni sud u Beogradu produžio je pritvor za još najviše 30 dana suspendovanom komandantu SAJ-a Igoru Žmiriću i Milanu Vukoviću. Sedmorici sadašnjih i bivših pripadnika JZO pritvor je ukinut; mediji navode da ih oštećeni nisu prepoznali. Postupak protiv njih nije obustavljen.",
+   "url": "https://vreme.com/vesti/slucaj-garaza-zmiric-produzen-pritvor/",
+   "id": "v1384"
+  },
+  {
+   "datum": "2026-12-31",
    "izvor": "Radar",
    "kategorija": "korupcija",
    "naslov": "Radar: firme osumnjičene za pranje 40 miliona evra plaćale putovanja saradnici Siniše Malog i Vučićevom kumu",
@@ -73,6 +93,46 @@
    "sazetak": "Prema dokumentaciji redakcije, avio-karte su plaćane v.d. pomoćnika ministra finansija Sonji Talijan i Zoranu Bašanoviću, nekadašnjem članu Glavnog odbora SNS-a. Firma „Maj kejs” je sa partnerom od Ministarstva finansija dobila sedam ugovora vrednih oko 12,3 miliona evra. Talijan i Bašanović nisu obuhvaćeni istragom.",
    "url": "https://radar.nova.rs/ekonomija/dokazi-pranje-novca-i-bivsi-rezim/",
    "id": "v1366"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "N1 / RTS",
+   "kategorija": "hapsenje",
+   "naslov": "Ukinut pritvor bivšoj gradonačelnici Smedereva Jasmini Vojinović i još dvoje okrivljenih",
+   "red": 86,
+   "sazetak": "Viši sud u Smederevu usvojio je žalbe branilaca i odredio zabranu napuštanja stana uz elektronski nadzor, bez telefona, interneta i poseta. Postupak se vodi zbog nelegalne deponije u Radincu.",
+   "url": "https://n1info.rs/vesti/ukinut-pritvor-bivsoj-gradonacelnici-smedereva-jasmini-vojinovic/",
+   "id": "v1385"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / VJT u Beogradu",
+   "kategorija": "institucije",
+   "naslov": "Stefanović podneo krivičnu prijavu protiv svih devet članova Komisije Vrhovnog javnog tužilaštva",
+   "red": 84,
+   "sazetak": "Glavni tužilac VJT u Beogradu tvrdi da su Goran Ilić i ostali potpisnici Prvog izveštaja prekoračili ovlašćenja i povredili samostalnost tužilaca. Prijava je podneta JTOK-u. Komisija je u dva izveštaja ukazala na nepravilnosti u Stefanovićevom radu.",
+   "url": "https://vreme.com/vesti/stefanovic-prijava-devet-clanova-komisija-vjt-vrjt/",
+   "id": "v1386"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / Beta",
+   "kategorija": "institucije",
+   "naslov": "Policija u Institutu BioSens posle krivične prijave protiv v.d. direktorke",
+   "red": 82,
+   "sazetak": "Dušanka Cvijanović prijavljena je 30. decembra zbog sumnje na ometanje dokazivanja, odnosno uništavanje snimaka sednica Upravnog odbora. Troje članova odbora iz reda zaposlenih, koji su podneli ostavke, navodi i da je tužilaštvo naložilo gonjenje pokrajinskog sekretara Branka Markoskog.",
+   "url": "https://vreme.com/vesti/policija-biosens-prijava-unistavanje-snimaka-dusanka-cvijanovic/",
+   "id": "v1387"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "N1 / Tanjug",
+   "kategorija": "bezbednost",
+   "naslov": "BIA: rasformiranje agencije ugrozilo bi nacionalnu bezbednost",
+   "red": 81,
+   "sazetak": "Agencija je tako odgovorila na predlog Studentskog pokreta da bude ukinuta i zamenjena novom službom. Tvrdi i da bi otvaranje dosijea nanelo nenadoknadivu štetu.",
+   "url": "https://n1info.rs/vesti/bia-o-predlogu-da-bude-rasformirana/",
+   "id": "v1388"
   },
   {
    "datum": "2026-12-31",
@@ -86,6 +146,16 @@
   },
   {
    "datum": "2026-12-31",
+   "izvor": "Danas / DRI",
+   "kategorija": "korupcija",
+   "naslov": "DRI: Agencija za bezbednost saobraćaja nema dokumentaciju za prihode od 761,5 miliona dinara",
+   "red": 78,
+   "sazetak": "Državna revizorska institucija zato se uzdržala od mišljenja o finansijskim izveštajima za 2025. Vršilac dužnosti direktora je na funkciji od juna 2022, a konkurs nije raspisan u zakonskom roku.",
+   "url": "https://www.danas.rs/vesti/drustvo/dri-agencija-za-bezbednost-saobracaja/",
+   "id": "v1389"
+  },
+  {
+   "datum": "2026-12-31",
    "izvor": "Danas",
    "kategorija": "program",
    "naslov": "Bakić: članstvo u EU sada nije prioritet, referendum ne pre kraja mandata buduće vlade",
@@ -93,6 +163,66 @@
    "sazetak": "Šef poslaničke grupe Studentske liste, koji se pominje kao mogući ministar policije, kaže da Šoškić mora da ima poslednju reč o ministrima. Najavljuje da bi MUP pod njim izvršavao naloge tužilaštva u borbi protiv organizovanog kriminala i korupcije.",
    "url": "https://www.danas.rs/vesti/politika/intervju-jovo-bakic-hapsenje-vucica/",
    "id": "v1368"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vlada Srbije",
+   "kategorija": "institucije",
+   "naslov": "Vlada: EU u januaru isplaćuje Srbiji više od 225 miliona evra",
+   "red": 73,
+   "sazetak": "Vlada u tehničkom mandatu poziva se na najavu Ursule fon der Lajen. Novac je iz Instrumenta za reforme i rast, po tri zahteva podneta od jula 2025. do jula 2026. Peti zahtev podnosi se do 15. januara.",
+   "url": "https://www.srbija.gov.rs/vest/1016001/vlada-ispunila-planirane-korake-iz-reformske-agende-za-2026-godinu.php",
+   "id": "v1390"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / Beta",
+   "kategorija": "institucije",
+   "naslov": "Ministar Novica Tončev napustio sednicu Vlade zbog novca za Surdulicu",
+   "red": 70,
+   "sazetak": "Premijer u tehničkom mandatu Đuro Macut nije prihvatio da se na dnevni red stavi 20 miliona dinara za dug opštine za struju. Tončev tvrdi da je iz budžetske rezerve podeljeno 35 milijardi dinara. Vlada navodi da za njegove predloge nisu bila pribavljena obavezna mišljenja.",
+   "url": "https://vreme.com/vesti/toncev-napustio-sednicu-vlade-macut-surdulica/",
+   "id": "v1391"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs",
+   "kategorija": "hapsenje",
+   "naslov": "Pritvor do 30 dana direktoru Centra za velike poreske obveznike",
+   "red": 66,
+   "sazetak": "Momir Mijatović sumnjiči se za nasilje u porodici. Njegov advokat potvrdio je pritvor i pozvao na poštovanje pretpostavke nevinosti.",
+   "url": "https://nova.rs/vesti/hronika/tek-treba-utvrditi-sve-okolnosti-dogadjaja-oglasio-se-advokat-privedenog-direktora-centra-za-velike-poreske-obveznike-za-novars/",
+   "id": "v1392"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs / Prvo OJT u Beogradu",
+   "kategorija": "hapsenje",
+   "naslov": "Tužilaštvo traži pritvor za sedmoro osumnjičenih za napad u Borči 25. oktobra",
+   "red": 62,
+   "sazetak": "Saslušani su 31. decembra zbog napada na grupu motociklista. Tužilaštvo navodi opasnost od uticaja na svedoke i ponavljanja dela, a ispitaće i devet oštećenih.",
+   "url": "https://nova.rs/vesti/hronika/sedmoro-osumnjicenih-za-napad-na-motocikliste-u-borci-saslusano/",
+   "id": "v1393"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "N1 / NUNS",
+   "kategorija": "mediji",
+   "naslov": "NUNS: gotovo 300 slučajeva ugrožavanja novinara i medija u 2026.",
+   "red": 60,
+   "sazetak": "Zabeležena su 83 fizička napada, 111 pretnji smrću i ugrožavanja fizičke bezbednosti, 51 druga pretnja i 37 napada na medije. Godinu ranije bilo je 313 slučajeva, a 2024. godine 131.",
+   "url": "https://n1info.rs/vesti/nuns-gotovo-300-slucajeva-ugrozavanja-novinara-u-2026-godini/",
+   "id": "v1394"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / BIRN",
+   "kategorija": "bezbednost",
+   "naslov": "BIRN: nedoslednosti u optužnici za prevoz eksploziva i dronova iz Rusije",
+   "red": 58,
+   "sazetak": "VJT u Subotici optužilo je 7. decembra sedmoricu državljana Srbije, a sud optužnicu još nije potvrdio. BIRN navodi da se pojedini podaci koji grupu povezuju sa eksplozivom kod gasovoda u Kanjiži ne slažu sa zapisnikom sa uviđaja.",
+   "url": "https://vreme.com/vesti/birn-optuznica-eksploziv-rusija-fsb-kanjiza/",
+   "id": "v1395"
   },
   {
    "datum": "2026-12-30",
@@ -13887,6 +14017,20 @@
  ],
  "hronika": [
   {
+   "datum": "2027-01-10",
+   "izvori": [
+    "https://insajder.net/vesti/ponovno-glasanje-na-predsednickim-izborima-rik-odredio-datum-ponovnog-glasanja-na-11-birackih-mesta",
+    "https://www.danas.rs/vesti/politika/glasanje-u-inostranstvu-za-predsednika/"
+   ],
+   "naslov": "Ponovno glasanje za predsednika Republike na 11 biračkih mesta",
+   "opis": "RIK je 31. decembra odlučio da se glasanje ponovi od 7 do 20 časova na po jednom biračkom mestu u Novom Pazaru, Bačkoj Palanci, Despotovcu, Žablju, Kniću, Loznici, Malom Zvorniku, Pirotu, Rači, Ćićevcu i Šapcu. Na njima je glasanje od 27. decembra poništeno ili rezultati nisu mogli da se utvrde. Upisano je 4.617 birača.",
+   "osobe": "RIK · Radomir Saičić · Ivica Dačić · Bogoljub Karić",
+   "red": 80,
+   "status": "najavljeno",
+   "tip": "izbori",
+   "id": "h176"
+  },
+  {
    "datum": "2026-12-31",
    "iznos": "≈ 12,3 mil. € (vrednost ugovora)",
    "izvori": [
@@ -13900,6 +14044,36 @@
    "status": "navod",
    "tip": "otkrice",
    "id": "h175"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvori": [
+    "https://vreme.com/vesti/stefanovic-prijava-devet-clanova-komisija-vjt-vrjt/",
+    "https://www.danas.rs/vesti/drustvo/nenad-stefanovic-krivicna-prijava/",
+    "https://n1info.rs/vesti/nenad-stefanovic-podneo-tok-u-krivicnu-prijavu-protiv-devet-tuzilaca-vrhovnog-javnog-tuzilastva/"
+   ],
+   "naslov": "Krivična prijava Nenada Stefanovića protiv devet članova Komisije Vrhovnog javnog tužilaštva",
+   "opis": "Glavni tužilac VJT u Beogradu prijavio je JTOK-u potpisnike Prvog izveštaja Komisije zbog sumnje na zloupotrebu službenog položaja u saizvršilaštvu. Tvrdi da su prekoračili ovlašćenja u nadzoru nad sedam predmeta, da nisu sačinili zapisnik i da mu izveštaj nisu dostavili na izjašnjenje. Komisija je u tom izveštaju predložila postupke protiv samog Stefanovića. Reč je o navodima podnosioca; u izvorima nema odgovora prijavljenih.",
+   "osobe": "Nenad Stefanović · Goran Ilić · Tamara Mirović · Nataša Krivokapić · Miljko Radisavljević · Dušan Knežević · Branko Stamenković · Zorica Stojšić · Đorđe Ostojić · Gordana Janićijević · JTOK",
+   "red": 68,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h177"
+  },
+  {
+   "datum": "2026-12-31",
+   "iznos": "761,5 mil. RSD (prihodi bez dokumentacije)",
+   "izvori": [
+    "https://www.danas.rs/vesti/drustvo/dri-agencija-za-bezbednost-saobracaja/",
+    "https://n1info.rs/biznis/gde-su-papiri-vise-od-7615-miliona-dinara-bez-dokumentacije-dri-nije-mogla-da-da-misljenje-o-finansijama-agencije-za-bezbednost-saobracaja/"
+   ],
+   "naslov": "DRI: Agencija za bezbednost saobraćaja bez dokumentacije za najmanje 761,5 miliona dinara prihoda",
+   "opis": "Državna revizorska institucija uzdržala se od mišljenja o finansijskim izveštajima za 2025. Najmanje 671 milion dinara od uverenja o ispitivanju vozila i 90,5 miliona od korišćenja baze podataka knjiženo je samo na osnovu uplata. Nedostaje i dokumentacija za deo troškova i obaveza. Zapošljavano je bez saglasnosti nadležne komisije, a poslovne knjige nisu zatvarane ni za 2024. ni za 2025. Nalaz ne znači da je novac nestao; u izvoru nema odgovora Agencije.",
+   "osobe": "Agencija za bezbednost saobraćaja · Državna revizorska institucija",
+   "red": 66,
+   "status": "zvanicno",
+   "tip": "otkrice",
+   "id": "h179"
   },
   {
    "datum": "2026-12-30",
@@ -13930,6 +14104,20 @@
    "status": "zvanicno",
    "tip": "ostavka",
    "id": "h174"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvori": [
+    "https://vreme.com/vesti/policija-biosens-prijava-unistavanje-snimaka-dusanka-cvijanovic/",
+    "https://nova.rs/vesti/hronika/clanovi-upravnog-odbora-policija-usla-u-institut-biosens-nakon-krivicne-prijave-protiv-v-d-direktorke/"
+   ],
+   "naslov": "BioSens: krivična prijava protiv v.d. direktorke Dušanke Cvijanović, policija u Institutu",
+   "opis": "Prijava je podneta zbog sumnje na sprečavanje i ometanje dokazivanja. U njoj se tvrdi da su uništeni audio-snimci sednica Upravnog odbora od 70. do 74. Policija je istog dana ušla u novosadski Institut radi prikupljanja dokaza i, prema nezvaničnim informacijama, preuzela zapisnike. Članovi odbora iz reda zaposlenih, koji su podneli ostavke, navode da je naloženo i gonjenje pokrajinskog sekretara Branka Markoskog i četvoro bivših članova odbora; za koje delo, nije saopšteno. Tužilaštvo se u izvorima nije oglasilo, a nema ni odgovora direktorke na prijavu.",
+   "osobe": "Dušanka Cvijanović · Branko Markoski · Oskar Marko · Vesna Bengin · Tijana Nikolić Lugonja · Vladimir Crnojević · Institut BioSens",
+   "red": 64,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h178"
   },
   {
    "datum": "2026-12-29",
@@ -15436,6 +15624,7 @@
   {
    "datum": "2026-11-12",
    "izvori": [
+    "https://n1info.rs/vesti/ukinut-pritvor-bivsoj-gradonacelnici-smedereva-jasmini-vojinovic/",
     "https://n1info.rs/vesti/uhapsena-gradonacelnica-smedereva/",
     "https://www.rtv.rs/sr_lat/drustvo/uhapsena-gradonacelnica-smedereva-i-jos-dve-osobe-zbog-divlje-deponije_1758339.html",
     "https://razglas-news.com/2026/11/12/uhapsena-gradonacelnica-smedereva-jasmina-vojinovic/",
@@ -15444,7 +15633,7 @@
     "https://www.rts.rs/lat/vesti/politika/6106187/smederevo-ostavka.html"
    ],
    "naslov": "Uhapšena gradonačelnica Smedereva zbog nelegalnog odlaganja otpada",
-   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke. 11. dec: Vojinović je iz pritvora podnela neopozivu ostavku na funkciju gradonačelnice, navodeći lične razloge. 14. dec: ostavka je saopštena na sednici Skupštine grada, čime je prestao mandat i zameniku gradonačelnika i članovima Gradskog veća (vode tekuće poslove do izbora novog rukovodstva u roku od 30 dana); glavni pretres zakazan je za 30. decembar.",
+   "opis": "Po nalogu OJT u Smederevu uhapšeni su gradonačelnica Jasmina Vojinović (SNS), načelnica Gradske uprave i direktor JKP „Zelenilo i groblja”, zbog sumnje na krivično delo nepreduzimanje mera zaštite životne sredine. Tužilaštvo navodi da su posle zatvaranja gradske deponije krajem septembra otpad odlagali na smetlište bez dozvola. Određeno im je zadržavanje do 48 sati. 10. dec: objavljeno je da je Osnovni sud u Smederevu svima produžio pritvor do 30 dana zbog opasnosti od ponavljanja dela, a optužni predlog vratio tužilaštvu da otkloni formalne nedostatke. 11. dec: Vojinović je iz pritvora podnela neopozivu ostavku na funkciju gradonačelnice, navodeći lične razloge. 14. dec: ostavka je saopštena na sednici Skupštine grada, čime je prestao mandat i zameniku gradonačelnika i članovima Gradskog veća (vode tekuće poslove do izbora novog rukovodstva u roku od 30 dana); glavni pretres zakazan je za 30. decembar. 31. dec: Viši sud u Smederevu ukinuo je pritvor svima troma po žalbama branilaca i odredio im zabranu napuštanja stana uz elektronski nadzor, zabranu korišćenja telefona i interneta i primanja drugih lica.",
    "osobe": "Jasmina Vojinović · Ivana Mitrović Stamenković · Miroslav Ilić · JKP „Zelenilo i groblja” · OJT u Smederevu",
    "red": 85,
    "status": "zvanicno",
@@ -15859,6 +16048,7 @@
   {
    "datum": "2026-11-04",
    "izvori": [
+    "https://vreme.com/vesti/slucaj-garaza-zmiric-produzen-pritvor/",
     "https://n1info.rs/vesti/mup-potvrdio-hapsenje-zmirica-privedeno-ukupno-osmoro-bivsih-i-sadasnjih-policajaca/",
     "https://www.krik.rs/uhapsen-komandant-saj-a-igor-zmiric/",
     "https://www.danas.rs/vesti/drustvo/uhapsen-direktor-posebne-pritvorske-jedinice-okruznog-zatvora-u-beogradu-milan-vukovic-zvani-baka/",
@@ -15873,7 +16063,7 @@
     "https://insajder.net/vesti/odreden-pritvor-kricku-osumnjicenom-za-zlostavljanje-i-mucenje-u-garazi-vlade-srbije"
    ],
    "naslov": "Komandantu SAJ-a Igoru Žmiriću i još osmorici određen pritvor zbog zlostavljanja u garaži Vlade",
-   "opis": "MUP je saopštio da je po nalogu Prvog OJT u Beogradu određeno zadržavanje do 48 sati za osam policijskih službenika i jednog bivšeg službenika, zbog sumnje na zlostavljanje i mučenje u garaži zgrade Vlade u Nemanjinoj, u noći 14/15. avgusta 2025. Prema MUP-u, primenom sile i pretnji naneli su veliki bol i teške patnje većem broju lica. Prvo OJT je saslušalo svih devetoro i predložilo im pritvor; oštećeno je deset osoba. 6. nov: Prvi osnovni sud u Beogradu odredio je pritvor do 30 dana svoj devetorici, sadašnjim i bivšim pripadnicima Jedinice za obezbeđenje određenih ličnosti i objekata, zbog opasnosti od uticaja na svedoke i uznemirenja javnosti; žalba je moguća u roku od tri dana. MUP je istog dana privremeno udaljio Žmirića sa rada, a dužnost preuzima zamenik. Prema Telegrafu, prvookrivljeni je Marko Kričak, koji je već u pritvoru. Navodi tužilaštva nisu sudski utvrđeni. 17. nov: Prvo OJT saslušalo je i Marka Krička (M.K., 1983), za kog se sumnja da je u saizvršilaštvu sa devetoricom ranije saslušanih učestvovao u zlostavljanju, i Prvom osnovnom sudu predložilo pritvor zbog opasnosti od uticaja na svedoke. Istog dana sudija za prethodni postupak Prvog osnovnog suda odredio je Kričku pritvor do 30 dana (uticaj na svedoke, uznemirenje javnosti); žalba je moguća u roku od tri dana.",
+   "opis": "MUP je saopštio da je po nalogu Prvog OJT u Beogradu određeno zadržavanje do 48 sati za osam policijskih službenika i jednog bivšeg službenika, zbog sumnje na zlostavljanje i mučenje u garaži zgrade Vlade u Nemanjinoj, u noći 14/15. avgusta 2025. Prema MUP-u, primenom sile i pretnji naneli su veliki bol i teške patnje većem broju lica. Prvo OJT je saslušalo svih devetoro i predložilo im pritvor; oštećeno je deset osoba. 6. nov: Prvi osnovni sud u Beogradu odredio je pritvor do 30 dana svoj devetorici, sadašnjim i bivšim pripadnicima Jedinice za obezbeđenje određenih ličnosti i objekata, zbog opasnosti od uticaja na svedoke i uznemirenja javnosti; žalba je moguća u roku od tri dana. MUP je istog dana privremeno udaljio Žmirića sa rada, a dužnost preuzima zamenik. Prema Telegrafu, prvookrivljeni je Marko Kričak, koji je već u pritvoru. Navodi tužilaštva nisu sudski utvrđeni. 17. nov: Prvo OJT saslušalo je i Marka Krička (M.K., 1983), za kog se sumnja da je u saizvršilaštvu sa devetoricom ranije saslušanih učestvovao u zlostavljanju, i Prvom osnovnom sudu predložilo pritvor zbog opasnosti od uticaja na svedoke. Istog dana sudija za prethodni postupak Prvog osnovnog suda odredio je Kričku pritvor do 30 dana (uticaj na svedoke, uznemirenje javnosti); žalba je moguća u roku od tri dana. Početkom decembra pritvor je produžen svoj devetorici. 31. dec: sud je pritvor produžio za još najviše 30 dana samo Žmiriću i Milanu Vukoviću, zbog uznemirenja javnosti, a sedmorici ga je ukinuo; mediji navode da ih oštećeni nisu prepoznali. Postupak protiv njih nije obustavljen.",
    "osobe": "Igor Žmirić (I.Ž., komandant SAJ-a) · Milan Vuković · Marko Kričak · MUP · Prvo OJT u Beogradu · Prvi osnovni sud u Beogradu · Marko Kričak",
    "red": 94,
    "status": "zvanicno",
