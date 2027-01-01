@@ -1,7 +1,7 @@
 {
- "generisano": "2026-12-31T15:15+00:00",
+ "generisano": "2027-01-01T06:49+00:00",
  "stanje": {
-  "azurirano": "2026-12-31",
+  "azurirano": "2027-01-01",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -146,6 +146,16 @@
   },
   {
    "datum": "2026-12-31",
+   "izvor": "Nova.rs / BIE",
+   "kategorija": "institucije",
+   "naslov": "Međunarodni biro za izložbe: ako otkaže EXPO, Srbija plaća odštetu i birou i zemljama učesnicama",
+   "red": 79,
+   "sazetak": "Biro za Nova.rs navodi da se iznos od oko 1,1 milion evra odnosi samo na njega. Naknadu zemljama učesnicama odredila bi Generalna skupština biroa prema dokumentovanim troškovima, pa se ukupna obaveza sada ne može proceniti. Srbija nije donela odluku o odustajanju.",
+   "url": "https://nova.rs/vesti/biznis/medjunarodni-biro-za-izlozbe-za-novars-ako-srbija-otkaze-ekspo-morace-da-plati-odstetu-i-nama-i-zemljama-ucesnicima-na-kocki-je-velika-prilika/",
+   "id": "v1396"
+  },
+  {
+   "datum": "2026-12-31",
    "izvor": "Danas / DRI",
    "kategorija": "korupcija",
    "naslov": "DRI: Agencija za bezbednost saobraćaja nema dokumentaciju za prihode od 761,5 miliona dinara",
@@ -153,6 +163,16 @@
    "sazetak": "Državna revizorska institucija zato se uzdržala od mišljenja o finansijskim izveštajima za 2025. Vršilac dužnosti direktora je na funkciji od juna 2022, a konkurs nije raspisan u zakonskom roku.",
    "url": "https://www.danas.rs/vesti/drustvo/dri-agencija-za-bezbednost-saobracaja/",
    "id": "v1389"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs / Vrhovno javno tužilaštvo",
+   "kategorija": "institucije",
+   "naslov": "Komisija Vrhovnog tužilaštva: predmet o pogibiji radnika u TENT-u 2021. ide JTOK-u",
+   "red": 77,
+   "sazetak": "U drugom izveštaju Komisija navodi da su Nenad Stefanović i Miodrag Marković iz VJT u Beogradu napravili niz propusta i da prva krivična prijava porodice nije bila ni zavedena. Predmet se dostavlja zbog sumnje na zloupotrebu službenog položaja. VJT u Beogradu je ranije odbacilo ceo izveštaj, a odgovornost nije utvrđena.",
+   "url": "https://nova.rs/vesti/hronika/da-li-je-vise-javno-tuzilastvo-u-beogradu-zataskavalo-pogibiju-radnika-u-tent-predmet-u-fokusu-ponovo-nakon-pet-godina-zbog-izvestaja-vrhovnog-tuzilastva/",
+   "id": "v1397"
   },
   {
    "datum": "2026-12-31",
@@ -166,6 +186,16 @@
   },
   {
    "datum": "2026-12-31",
+   "izvor": "Studenti",
+   "kategorija": "izbori",
+   "naslov": "Saičić u svim zemljama u kojima se glasalo osvojio više od 89 odsto glasova dijaspore",
+   "red": 74,
+   "sazetak": "Prema podacima Studentskog pokreta, koji ih naziva preliminarnim, najviše je dobio u Indoneziji (100 odsto) i Holandiji (99,8), a najmanje u Rusiji (89,9) i Severnoj Makedoniji (91,3). Izlaznost je bila najveća u Belgiji, 91,4 odsto upisanih birača.",
+   "url": "https://studenti.org.rs/vesti/preliminarni-predsednicki-dijaspora/",
+   "id": "v1398"
+  },
+  {
+   "datum": "2026-12-31",
    "izvor": "Vlada Srbije",
    "kategorija": "institucije",
    "naslov": "Vlada: EU u januaru isplaćuje Srbiji više od 225 miliona evra",
@@ -173,6 +203,26 @@
    "sazetak": "Vlada u tehničkom mandatu poziva se na najavu Ursule fon der Lajen. Novac je iz Instrumenta za reforme i rast, po tri zahteva podneta od jula 2025. do jula 2026. Peti zahtev podnosi se do 15. januara.",
    "url": "https://www.srbija.gov.rs/vest/1016001/vlada-ispunila-planirane-korake-iz-reformske-agende-za-2026-godinu.php",
    "id": "v1390"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs / Ustavni sud",
+   "kategorija": "izbori",
+   "naslov": "Ustavni sud odbio predloge za ocenu akata RIK-a sa izbora 2023. godine",
+   "red": 72,
+   "sazetak": "Predlagači su osporavali uputstvo i obrasce zapisnika o radu biračkih odbora za izbore od 17. decembra 2023. Sud je odluku doneo na sednici 19. novembra 2026, a odbio je i zahtev za obustavu radnji preduzetih na osnovu uputstva.",
+   "url": "https://nova.rs/vesti/politika/ustavni-sud-na-celu-sa-vladanom-petrovim-posle-cetiri-godine-odbacio-zahtev-opozicije-da-se-poniste-parlamentarni-izbori-iz-2023/",
+   "id": "v1399"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Tužiteljka Stojiljković Pomoriški: VJT u Beogradu uzimalo predmete na uvid i pojedine nije vraćalo",
+   "red": 71,
+   "sazetak": "Glavna tužiteljka Trećeg osnovnog javnog tužilaštva traži da se preispita kako je VJT preuzelo predmet braće Panić. Potvrdila je i da je protiv nje podneta krivična prijava u vezi sa jednim od predmeta o „Milenijum timu”, iako je bila izuzeta. U izvoru nema odgovora VJT.",
+   "url": "https://nova.rs/vesti/hronika/intervju-tuziteljka-ivana-stojiljkovic-pomoriski-o-slucajevima-sapic-braca-panic-i-milenijum-tim-ali-i-pritiscima-sa-kojima-se-susrece-trece-ojt/",
+   "id": "v1400"
   },
   {
    "datum": "2026-12-31",
@@ -187,12 +237,42 @@
   {
    "datum": "2026-12-31",
    "izvor": "Nova.rs",
+   "kategorija": "bezbednost",
+   "naslov": "Predlog za rasformiranje BIA podržalo 45 organizacija i grupa iz dijaspore",
+   "red": 68,
+   "sazetak": "U otvorenom pismu traže da Skupština i nova Vlada usvoje predlog Studentskog pokreta od 29. decembra. BIA je istog dana saopštila da bi njeno rasformiranje ugrozilo nacionalnu bezbednost.",
+   "url": "https://nova.rs/vesti/hronika/otvoreno-pismo-45-organizacija-i-grupa-iz-dijaspore-podrska-predlogu-za-rasformiranje-bia/",
+   "id": "v1401"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs",
    "kategorija": "hapsenje",
    "naslov": "Pritvor do 30 dana direktoru Centra za velike poreske obveznike",
    "red": 66,
    "sazetak": "Momir Mijatović sumnjiči se za nasilje u porodici. Njegov advokat potvrdio je pritvor i pozvao na poštovanje pretpostavke nevinosti.",
    "url": "https://nova.rs/vesti/hronika/tek-treba-utvrditi-sve-okolnosti-dogadjaja-oglasio-se-advokat-privedenog-direktora-centra-za-velike-poreske-obveznike-za-novars/",
    "id": "v1392"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Razglas / Nova",
+   "kategorija": "bezbednost",
+   "naslov": "Rektor Đokić tvrdi da je bivša vlast htela da studentski pokret proglasi terorističkom organizacijom",
+   "red": 65,
+   "sazetak": "Prema njegovim rečima, cilj je bio uvođenje vanrednog stanja. To je njegova tvrdnja, a u izvoru nema odgovora bivših zvaničnika. Dodao je da ga tužilaštvo još nije pozvalo povodom krivične prijave zbog špijunskog softvera „Pegasus”.",
+   "url": "https://razglas-news.com/2026/12/31/dokic-bivsa-vlast-nameravala-da-studente-proglasi-teroristima-i-uvede-vanredno-stanje-ili-otvorenu-diktaturu/",
+   "id": "v1402"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs / Danas",
+   "kategorija": "izbori",
+   "naslov": "Štimac: Studentska lista se sprema za lokalne i pokrajinske izbore",
+   "red": 64,
+   "sazetak": "Zamenica šefa poslaničke grupe ocenila je da skupštine u mnogim gradovima i opštinama više ne odražavaju volju građana. Redovni lokalni izbori u 2027. treba da budu održani u više od 65 lokalnih samouprava.",
+   "url": "https://nova.rs/vesti/politika/aleksandra-stimac-spremamo-se-uveliko-za-lokalne-i-pokrajinske-izbore/",
+   "id": "v1403"
   },
   {
    "datum": "2026-12-31",
@@ -203,6 +283,16 @@
    "sazetak": "Saslušani su 31. decembra zbog napada na grupu motociklista. Tužilaštvo navodi opasnost od uticaja na svedoke i ponavljanja dela, a ispitaće i devet oštećenih.",
    "url": "https://nova.rs/vesti/hronika/sedmoro-osumnjicenih-za-napad-na-motocikliste-u-borci-saslusano/",
    "id": "v1393"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Nova.rs / Sindikat „Opstanak”",
+   "kategorija": "institucije",
+   "naslov": "Sindikat: „Apoteka Beograd” još nije dobila 100 miliona dinara iz gradskog budžeta",
+   "red": 61,
+   "sazetak": "Sindikat tvrdi da gradonačelnik Aleksandar Šapić nedelju dana ne potpisuje odluku o prenameni novca za plate i da zaposleni nisu primili pet plata. U izvoru nema odgovora Grada.",
+   "url": "https://nova.rs/vesti/biznis/apoteke-beograd-grad-izdvojio-100-miliona-dinara-ali-novac-jos-nije-stigao-na-racun-ustanove/",
+   "id": "v1404"
   },
   {
    "datum": "2026-12-31",
@@ -223,6 +313,16 @@
    "sazetak": "VJT u Subotici optužilo je 7. decembra sedmoricu državljana Srbije, a sud optužnicu još nije potvrdio. BIRN navodi da se pojedini podaci koji grupu povezuju sa eksplozivom kod gasovoda u Kanjiži ne slažu sa zapisnikom sa uviđaja.",
    "url": "https://vreme.com/vesti/birn-optuznica-eksploziv-rusija-fsb-kanjiza/",
    "id": "v1395"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "EXPO: obezbeđenje lokacija na dva meseca za 56,3 miliona dinara",
+   "red": 55,
+   "sazetak": "Okvirni sporazum, bez PDV-a, dobila je grupa firmi koju predvodi „Inter Safe Business”. Prema kompaniji „Ekspo Beograd”, od četiri ponude tri su bile prihvatljive, a izabrana je najjeftinija.",
+   "url": "https://n1info.rs/biznis/ekspo-izabran-partner-za-fizicko-tehnicko-obezbedjenje-ekspo-lokacija/",
+   "id": "v1405"
   },
   {
    "datum": "2026-12-30",
@@ -14123,6 +14223,7 @@
    "datum": "2026-12-29",
    "izvori": [
     "https://www.danas.rs/vesti/drustvo/komisija-vrhovnog-javnog-tuzilastva-nenad-stefanovic-izvestaji/",
+    "https://nova.rs/vesti/hronika/da-li-je-vise-javno-tuzilastvo-u-beogradu-zataskavalo-pogibiju-radnika-u-tent-predmet-u-fokusu-ponovo-nakon-pet-godina-zbog-izvestaja-vrhovnog-tuzilastva/",
     "https://nova.rs/vesti/hronika/reagovanje-viseg-javnog-tuzilastva-povodom-drugog-izvestaja-komisije-vrhovnog-javnog-tuzilastva/",
     "https://nova.rs/vesti/hronika/otkrivamo-devet-predmeta-i-nezakonitih-postupanja-nenada-stefanovica-i-njemu-bliskih-tuzilaca-iz-vjt-sta-pise-u-drugom-izvestaju-komisije-vrhovnog-tuzilastva/",
     "https://n1info.rs/vesti/predlog-bia-vise-lici-na-politicki-pamflet-komisija-vrhovnog-tuzilastva-o-slucaju-matovica-i-antica/",
@@ -14140,7 +14241,7 @@
     "https://beograd.vjt.rs/aktuelnosti/reagovanje-29/"
    ],
    "naslov": "Komisija Vrhovnog javnog tužilaštva u dva izveštaja: osnovi sumnje protiv glavnog tužioca VJT u Beogradu Nenada Stefanovića",
-   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe. 29. dec: objavljen je drugi izveštaj, o devet predmeta, među kojima su slučaj „Aman” i optužnica protiv Novice Antića, Ivana Matovića i još četvorice. Komisija navodi da je posledica u više predmeta bila pogodovanje pojedinim okrivljenima, da je Marković preuzimao predmete drugih tužilaca bez jasnih zakonskih razloga i da postoje osnovi sumnje da su učinjena krivična dela. Izveštaj se dostavlja disciplinskom tužiocu i nadležnom javnom tužilaštvu. 30. dec: VJT u Beogradu odbacilo je i drugi izveštaj, tvrdeći da nije potpisan, da je Komisija postupala nezakonito i da je izveštaj objavljen pre nego što im je dostavljen. Odgovornost nije utvrđena.",
+   "opis": "Komisija formirana 27. oktobra utvrdila je u prvom izveštaju (od 9. nov) sistemske nepravilnosti u predmetima „zvučni top”, pretres Filozofskog fakulteta i Rektorata, pomilovanja, „Vista Rica”, povređivanje studenata i napad kod FDU. Predloženi su krivični i disciplinski postupci, postupak za razrešenje i udaljenje glavnog tužioca Nenada Stefanovića i zamenika Miodraga Markovića, a dokumentacija je upućena JTOK-u. VJT u Beogradu odbacuje navode kao neutemeljene i osporava sastav Komisije. 10. nov: Stefanović je TOK-u podneo krivičnu prijavu protiv predsednika Komisije Gorana Ilića zbog zloupotrebe službenog položaja i ometanja pravde, tvrdeći da ga je Ilić 30. oktobra pozvao na ostavku. 12. nov: Stefanović podneo disciplinsku prijavu protiv člana Komisije Branka Stamenkovića; Udruženje tužilaca traži utvrđivanje individualne odgovornosti, a Ministarstvo pravde u tehničkom mandatu dovodi izveštaj u pitanje. 17. nov: JTOK je potvrdio N1 da je po izveštaju formirao predmet i da postupa; VJT u Beogradu optužuje Stamenkovića za pritisak na JTOK i disciplinske organe. 29. dec: objavljen je drugi izveštaj, o devet predmeta, među kojima su slučaj „Aman” i optužnica protiv Novice Antića, Ivana Matovića i još četvorice. Komisija navodi da je posledica u više predmeta bila pogodovanje pojedinim okrivljenima, da je Marković preuzimao predmete drugih tužilaca bez jasnih zakonskih razloga i da postoje osnovi sumnje da su učinjena krivična dela. Izveštaj se dostavlja disciplinskom tužiocu i nadležnom javnom tužilaštvu. Među devet predmeta je i pogibija radnika u termoelektrani TENT B 2021; taj predmet, prema portalu Nova.rs, ide JTOK-u. 30. dec: VJT u Beogradu odbacilo je i drugi izveštaj, tvrdeći da nije potpisan, da je Komisija postupala nezakonito i da je izveštaj objavljen pre nego što im je dostavljen. Odgovornost nije utvrđena.",
    "osobe": "Nenad Stefanović · Miodrag Marković · Vrhovno javno tužilaštvo · JTOK · VJT u Beogradu",
    "red": 88,
    "status": "zvanicno",
