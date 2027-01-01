@@ -1,5 +1,5 @@
 {
- "generisano": "2027-01-01T06:49+00:00",
+ "generisano": "2027-01-01T15:16+00:00",
  "stanje": {
   "azurirano": "2027-01-01",
   "izbori": "2026-10-25",
@@ -64,6 +64,76 @@
   "vlada": "Nije formirana, mandatar Dejan Šoškić; v.d. predsednika Republike Aleksandar Čupić predložio ga je Skupštini 23. dec 2026, posle konsultacija sa izbornim listama. Način izbora ministara još nije utvrđen: prvi model nije izglasan, a razmatra se i treći (31. dec). Šoškić očekuje da preuzme dužnost do sredine januara, a Jovo Bakić da odluka o ministrima bude doneta do kraja januara. Za izbor Vlade potrebno je 126 glasova, a datum sednice nije objavljen. Rok od 90 dana za izbor Vlade ističe 15. feb 2027."
  },
  "vesti": [
+  {
+   "datum": "2027-01-01",
+   "izvor": "Nova.rs / IN Medija",
+   "kategorija": "hapsenje",
+   "naslov": "IN Medija: bivši predsednik opštine Inđija Marko Gašić pušten iz pritvora, sud još nije potvrdio",
+   "red": 82,
+   "sazetak": "Redakcija nezvanično navodi da je Gašić pušten 31. decembra, a da je Uroš Trifunović i dalje u pritvoru. Isto je u programu Informera rekao Aleksandar Vučić, koji tvrdi da Gašić nema elektronski nadzor. Viši sud u Novom Sadu nije odgovorio do objavljivanja teksta; pritvor je mogao da traje do 7. januara.",
+   "url": "https://nova.rs/vesti/hronika/vucic-saopstio-da-je-bivsi-predsednik-indjije-marko-gasic-pusten-iz-pritvora-nema-nanogicu/",
+   "id": "v1406"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "N1 / Beta",
+   "kategorija": "program",
+   "naslov": "El Sarag: nova vlast prvo otvara dosijee, pa gradi novu službu umesto BIA",
+   "red": 78,
+   "sazetak": "Poslanica Studentske liste kaže da bi zaposleni iz BIA mogli da se prijave na konkurs za novu službu. Najavljuje i da će Sud i Javno tužilaštvo za visoku korupciju biti nadležni za bivšeg predsednika Republike, poslanike, članove vlade i državne sekretare. Datum izbora vlade nije htela da prognozira.",
+   "url": "https://n1info.rs/vesti/sara-el-sarag-bia-se-mora-ukinuti/",
+   "id": "v1407"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "RTV / Danas",
+   "kategorija": "institucije",
+   "naslov": "Saičić u Bariču: pomoć države mogla bi da bude intenzivnija i efikasnija",
+   "red": 74,
+   "sazetak": "Izabrani predsednik razgovarao je sa meštanima i založio se da se brže obezbeđuje materijal za obnovu kuća. Istog dana prisustvovao je i sednici štaba za vanredne situacije opštine Obrenovac.",
+   "url": "https://www.rtv.rs/sr_lat/politika/radomir-saicic-u-baricu-pomoc-drzave-mora-da-bude-intenzivnija-i-efikasnija_1771120.html",
+   "id": "v1408"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "N1",
+   "kategorija": "izbori",
+   "naslov": "Redovni pokrajinski i lokalni izbori u najmanje 65 gradova i opština očekuju se krajem 2027.",
+   "red": 66,
+   "sazetak": "Na redu su, između ostalih, Kragujevac, Kraljevo, Kruševac, Leskovac i Novi Pazar. Prema nezvaničnim najavama iz Studentske liste, razmatra se promena propisa da bi se u svim lokalnim samoupravama glasalo istog dana; predlog nije podnet.",
+   "url": "https://n1info.rs/vesti/u-2027-godini-redovni-pokrajinski-i-lokalni-izbori-u-65-gradova-i-opstina-u-srbiji/",
+   "id": "v1409"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "Studenti",
+   "kategorija": "bezbednost",
+   "naslov": "Studentska lista: studenti su izloženi pretnjama i medijskim kampanjama",
+   "red": 62,
+   "sazetak": "Poslanički klub u saopštenju navodi da se imena i fotografije studenata zloupotrebljavaju u medijima i poručuje da je obaveza poslanika da ih zaštite. Konkretni slučajevi i počinioci nisu navedeni.",
+   "url": "https://studenti.org.rs/vesti/sl-niste-sami/",
+   "id": "v1410"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "Insajder / Tanjug",
+   "kategorija": "institucije",
+   "naslov": "Alta banka: do kraja godine isplaćeno 324,55 miliona evra osiguranih depozita",
+   "red": 60,
+   "sazetak": "Banka Poštanska štedionica objavila je da je do 31. decembra u 14 časova isplaćeno 95,43 odsto ukupnog iznosa, za 27.546 deponenata. Isplata se nastavlja u 2027.",
+   "url": "https://insajder.net/vesti/banka-postanska-stedionica-isplatila-9543-odsto-osiguranih-depozita-alta-banke-tokom-2026-godine",
+   "id": "v1411"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "N1",
+   "kategorija": "bezbednost",
+   "naslov": "Novi Sad: pomen žrtvama 26 meseci od pada nadstrešnice",
+   "red": 58,
+   "sazetak": "Par stotina građana okupilo se na poziv zborova kod Železničke stanice i održalo 16 minuta tišine, uz transparent „0 odgovornih”. Dodatni minut posvećen je žrtvama eksplozije u Bariču.",
+   "url": "https://n1info.rs/vesti/u-novom-sadu-obelezeno-26-meseci-od-pada-nadstresnice/",
+   "id": "v1412"
+  },
   {
    "datum": "2026-12-31",
    "izvor": "Insajder / RIK",
@@ -273,6 +343,16 @@
    "sazetak": "Zamenica šefa poslaničke grupe ocenila je da skupštine u mnogim gradovima i opštinama više ne odražavaju volju građana. Redovni lokalni izbori u 2027. treba da budu održani u više od 65 lokalnih samouprava.",
    "url": "https://nova.rs/vesti/politika/aleksandra-stimac-spremamo-se-uveliko-za-lokalne-i-pokrajinske-izbore/",
    "id": "v1403"
+  },
+  {
+   "datum": "2026-12-31",
+   "izvor": "Vreme / Južne vesti",
+   "kategorija": "bezbednost",
+   "naslov": "Niš: predmet protiv trojice policajaca zbog požara na Tvrđavi posle skupa SNS-a",
+   "red": 63,
+   "sazetak": "Osnovno javno tužilaštvo u Nišu potvrdilo je Južnim vestima da vodi predmet protiv šefa jednog odseka i dvojice kolega zbog sumnje da nisu prijavili krivično delo i učinioca. Bedem je goreo 5. oktobra, tokom bakljade i vatrometa. Odgovornost nije utvrđena.",
+   "url": "https://vreme.com/vesti/pozar-niska-tvrdjava-sns-istraga/",
+   "id": "v1413"
   },
   {
    "datum": "2026-12-31",
@@ -943,6 +1023,16 @@
    "sazetak": "MUP mora da mu isplati 900.000 dinara odštete i da objavi presudu u medijima. Sud je utvrdio da su ga od 2011. do 2015. zlostavljali nadređeni Dragan Timotijević i Nevenko Marić. Simonović je radio na slučajevima ubistava novinara Ćuruvije i Pantića.",
    "url": "https://insajder.net/vesti/apelacioni-sud-utvrdio-da-je-penzionisani-policajac-pretpeo-zlostavljanje-na-radu",
    "id": "v1332"
+  },
+  {
+   "datum": "2026-12-29",
+   "izvor": "Telegraf / RTV",
+   "kategorija": "institucije",
+   "naslov": "Inđija: Milana Vuković (SNS) izabrana za predsednicu opštine posle ostavke Marka Gašića",
+   "red": 56,
+   "sazetak": "Za nju je glasalo 25 odbornika, a osam opozicionih bilo je protiv. Zamenik je Goran Lemajić, takođe iz SNS-a. Izabrano je i novo Opštinsko veće.",
+   "url": "https://www.telegraf.rs/vesti/srbija/4460374-indjija-dobila-predsednicu-opstine-nakon-ostavke-marka-gasica",
+   "id": "v1414"
   },
   {
    "datum": "2026-12-29",
@@ -15842,10 +15932,12 @@
     "https://n1info.rs/vesti/visi-sud-u-novom-sadu-odredio-pritvor-predsedniku-opstine-indjija-i-direktoru-jp-indjija-put/",
     "https://n1info.rs/vesti/pritvor-i-zabrana-prilaska-za-preostalo-troje-uhapsenih-s-predsednikom-opstine-indjija/",
     "https://n1info.rs/vesti/predsednik-opstine-indjija-iz-pritvora-podneo-ostavku/",
-    "https://razglas-news.com/2026/12/07/marko-gasic-podneo-ostavku-na-mesto-predsednika-opstine-indija/"
+    "https://razglas-news.com/2026/12/07/marko-gasic-podneo-ostavku-na-mesto-predsednika-opstine-indija/",
+    "https://nova.rs/vesti/hronika/vucic-saopstio-da-je-bivsi-predsednik-indjije-marko-gasic-pusten-iz-pritvora-nema-nanogicu/",
+    "https://www.telegraf.rs/vesti/srbija/4460374-indjija-dobila-predsednicu-opstine-nakon-ostavke-marka-gasica"
    ],
    "naslov": "Uhapšen predsednik opštine Inđija zbog sumnje na zloupotrebe u JP „Inđija put”",
-   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) i UKP uhapsili su šest osumnjičenih, za jednim se traga. M.G. i U.T. kao direktori JP „Inđija put” se terete za zloupotrebu službenog položaja: 2023–2025. nameštene nabavke za saobraćajnu signalizaciju i isplata za radove koji nisu izvedeni; troje za pomaganje, jedna osoba za pranje novca. Određeno zadržavanje do 48 sati. 9. nov: VJT je donelo naredbu o sprovođenju istrage protiv sedam lica i posle saslušanja predložilo pritvor za M.G. i U.T. (opasnost od uticaja na svedoke i ponavljanja dela), a za T.J. zabranu komuniciranja sa svedocima; preostala trojica biće saslušana u roku od 48 sati. Istog dana Viši sud u Novom Sadu odredio je Gašiću i Trifunoviću pritvor do 30 dana, a T.J. zabranu komuniciranja sa svedocima na tri meseca (nepravnosnažno). 10. nov: Viši sud u Novom Sadu odredio je pritvor do 30 dana i D.Đ. (pomaganje), a V.Đ. i M.D. zabranu prilaska svedocima na tri meseca. 7. dec: prema Danasu (prenose N1 i Razglas), Gašić je iz pritvora podneo ostavku na mesto predsednika opštine; Trifunović je ostavku podneo dve nedelje ranije. Pritvor Gašiću ističe 8. decembra.",
+   "opis": "VJT u Novom Sadu (Posebno odeljenje za suzbijanje korupcije) i UKP uhapsili su šest osumnjičenih, za jednim se traga. M.G. i U.T. kao direktori JP „Inđija put” se terete za zloupotrebu službenog položaja: 2023–2025. nameštene nabavke za saobraćajnu signalizaciju i isplata za radove koji nisu izvedeni; troje za pomaganje, jedna osoba za pranje novca. Određeno zadržavanje do 48 sati. 9. nov: VJT je donelo naredbu o sprovođenju istrage protiv sedam lica i posle saslušanja predložilo pritvor za M.G. i U.T. (opasnost od uticaja na svedoke i ponavljanja dela), a za T.J. zabranu komuniciranja sa svedocima; preostala trojica biće saslušana u roku od 48 sati. Istog dana Viši sud u Novom Sadu odredio je Gašiću i Trifunoviću pritvor do 30 dana, a T.J. zabranu komuniciranja sa svedocima na tri meseca (nepravnosnažno). 10. nov: Viši sud u Novom Sadu odredio je pritvor do 30 dana i D.Đ. (pomaganje), a V.Đ. i M.D. zabranu prilaska svedocima na tri meseca. 7. dec: prema Danasu (prenose N1 i Razglas), Gašić je iz pritvora podneo ostavku na mesto predsednika opštine; Trifunović je ostavku podneo dve nedelje ranije. Istog dana Viši sud produžio je obojici pritvor za još 30 dana, najduže do 7. januara 2027. 29. dec: za predsednicu opštine izabrana je Milana Vuković (SNS). 31. dec: prema nezvaničnim saznanjima IN Medije i izjavi Aleksandra Vučića, Gašić je pušten iz pritvora, a Trifunović je ostao u pritvoru; sud to nije potvrdio do objavljivanja teksta. Odgovornost nije utvrđena.",
    "osobe": "Marko Gašić (predsednik opštine Inđija, SNS) · Uroš Trifunović (direktor JP „Inđija put”) · VJT Novi Sad",
    "red": 90,
    "status": "zvanicno",
