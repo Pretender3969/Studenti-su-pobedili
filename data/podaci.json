@@ -1,5 +1,5 @@
 {
- "generisano": "2027-01-02T06:50+00:00",
+ "generisano": "2027-01-02T15:14+00:00",
  "stanje": {
   "azurirano": "2027-01-02",
   "izbori": "2026-10-25",
@@ -73,6 +73,56 @@
    "sazetak": "Ministarstvo građevinarstva izdalo je 3. novembra, devet dana posle izbora, lokacijske uslove za kule sa 422 stana. Država je zemljište procenila na 620 evra po kvadratu, a ekonomista Božo Drašković smatra da vredi oko 71 milion evra. Ugovor o kupoprodaji udela iz 2023. nije objavljen, a ministarstvo i Grad nisu odgovorili redakciji.",
    "url": "https://radar.nova.rs/ekonomija/beograd-na-vodi-beogradski-sajam-bencik/",
    "id": "v1415"
+  },
+  {
+   "datum": "2027-01-02",
+   "izvor": "N1 / FoNet",
+   "kategorija": "program",
+   "naslov": "Reljanović: u 2027. preispitivanje svih partijskih zapošljavanja u javnom sektoru",
+   "red": 80,
+   "sazetak": "Predsednik skupštinskog Odbora za rad najavljuje proveru fiktivnih radnih mesta, kvalifikacija zaposlenih, načina postavljanja rukovodilaca i njihovog finansijskog poslovanja. Novi zakon o radu mogao bi u skupštinsku proceduru oko godinu dana posle formiranja vlade, a promene u određivanju minimalne zarade očekuje od 2028.",
+   "url": "https://n1info.rs/vesti/reljanovic-u-2027-preispitacemo-sva-partijska-zaposljavanja-u-javnom-sektoru/",
+   "id": "v1421"
+  },
+  {
+   "datum": "2027-01-02",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Krivične prijave zbog esDnevnika, među prijavljenima i ministar prosvete Dejan Vuk Stanković",
+   "red": 76,
+   "sazetak": "Novosadska firma „Medija-Networks” traži da se ispita navodni hakerski proboj i prodaja baze esDnevnika, a posebnom prijavom tereti ministra i pet funkcionera zbog obavezne dvofaktorske autentifikacije preko privatnih telefona nastavnika. Autentičnost podataka ponuđenih na hakerskom forumu nije potvrđena.",
+   "url": "https://vreme.com/vesti/tvorac-prvog-esdnevnika-podneo-krivicne-prijave-zbog-navodne-prodaje-podataka/",
+   "id": "v1422"
+  },
+  {
+   "datum": "2027-01-02",
+   "izvor": "N1 / Beta",
+   "kategorija": "institucije",
+   "naslov": "Kokanović: Ministarstvo duguje poljoprivrednicima od 15 do 18 milijardi dinara",
+   "red": 72,
+   "sazetak": "Predsednik skupštinskog Odbora za poljoprivredu kaže da je reč o neisplaćenim premijama i subvencijama za 2026. Navodi da je u Direkciji za vode ostalo nepotrošeno šest milijardi dinara i da ministar Dragan Glamočić nije odgovorio na dva zahteva da se taj novac preusmeri. Od nove vlade očekuje rebalans budžeta.",
+   "url": "https://n1info.rs/vesti/kokanovic-ministarstvo-duguje-poljoprivrednicima-od-15-do-18-milijardi-dinara/",
+   "id": "v1423"
+  },
+  {
+   "datum": "2027-01-02",
+   "izvor": "N1 / ANEM",
+   "kategorija": "mediji",
+   "naslov": "ANEM: istraživački novinari ocenili svoju bezbednost dvojkom",
+   "red": 60,
+   "sazetak": "U analizi ANEM-a i Centra za razvoj lokalnih medija govorilo je četvoro novinara i urednika iz BIRN-a, CINS-a, Radara i KRIK-a. Troje je na skali od jedan do pet dalo ocenu dva, a novinarka KRIK-a najnižu. Navode učestale pritiske i izostanak kažnjavanja napada.",
+   "url": "https://n1info.rs/vesti/anem-bezbednost-istrazivackih-novinara-u-srbiji-na-dnu-lestvice/",
+   "id": "v1424"
+  },
+  {
+   "datum": "2027-01-02",
+   "izvor": "Nova.rs",
+   "kategorija": "bezbednost",
+   "naslov": "Srbija centar traži istragu o smenama inspektora u slučaju „Konjuh”",
+   "red": 56,
+   "sazetak": "Stranka tvrdi da je 15 policajaca koji su radili na otkriću pet tona marihuane sklonjeno sa svojih mesta, kao i tužiteljka koja je vodila predmet, i da na njihovo pismo iz septembra premijer Đuro Macut nije odgovorio. Reč je o navodima stranke; odgovor Vlade i tužilaštva u tekstu nije naveden.",
+   "url": "https://nova.rs/vesti/politika/srce-smenjeni-inspektori-koji-su-otkrili-pet-tona-marihuane-u-konjuhu/",
+   "id": "v1425"
   },
   {
    "datum": "2027-01-01",
@@ -14295,6 +14345,21 @@
    "id": "h180"
   },
   {
+   "datum": "2027-01-02",
+   "izvori": [
+    "https://vreme.com/vesti/tvorac-prvog-esdnevnika-podneo-krivicne-prijave-zbog-navodne-prodaje-podataka/",
+    "https://vreme.com/vesti/nco-group-navodna-prodaja-podataka-esdnevnik/",
+    "https://n1info.rs/vesti/podneta-krivicnu-prijavu-zbog-hakovanja-esdnevnika-i-prodaje-podataka-na-dark-webu/"
+   ],
+   "naslov": "Krivične prijave zbog esDnevnika protiv ministra prosvete i dobavljača sistema",
+   "opis": "Firma „Medija-Networks” saopštila je da je Posebnom odeljenju za visokotehnološki kriminal VJT u Beogradu prijavila navodni proboj i prodaju baze esDnevnika, uz zahtev da se utvrdi odgovornost hakera, dobavljača i rukovodstva Ministarstva prosvete. Posebnom prijavom tereti ministra i pet funkcionera zbog dvofaktorske autentifikacije preko privatnih telefona nastavnika. Grupa „NCO Group” nudi podatke na prodaju, ali je kao dokaz objavila samo četiri zamaskirana para adresa i lozinki, pa autentičnost nije potvrđena. Isti podnosilac je ranije prijavio i nabavku esDnevnika iz 2018. Reč je o navodima podnosioca; u izvorima nema odgovora prijavljenih ni tužilaštva.",
+   "osobe": "Dejan Vuk Stanković · Stefan Dragićević · Jasmin Hodžić · Anđelka Mirković · Ivan Ćilerdžić · Danka Nešović · Medija-Networks · Tesla Software · Ministarstvo prosvete",
+   "red": 62,
+   "status": "navod",
+   "tip": "prijava",
+   "id": "h181"
+  },
+  {
    "datum": "2026-12-31",
    "iznos": "≈ 12,3 mil. € (vrednost ugovora)",
    "izvori": [
@@ -17374,9 +17439,9 @@
    "id": "o22"
   },
   {
-   "azurirano": "2026-12-28",
+   "azurirano": "2027-01-02",
    "datum": "2026-11-19",
-   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: Komisija je zasedala prvi put posle duže pauze i odobrila produženje svih ugovora u javnom sektoru koji ističu 31. decembra. 28. dec: Reljanović je tražio da se preispita svako zapošljavanje na neodređeno u javnom sektoru posle 25. oktobra, uz kontrolu diploma i proveru tužilaštva.",
+   "napomena": "3. dec: skupštinski Odbor za rad saopštio je da je dobio veliki broj prijava o zapošljavanju i unapređivanju po partijskoj pripadnosti posle izbora i pozvao Komisiju Vlade za davanje saglasnosti za zapošljavanje da do konstituisanja nove vlade obustavi saglasnosti, osim u izuzetnim slučajevima. 16. dec: Odbor je od Komisije zatražio informaciju o ukupnom broju odobrenih novih zapošljavanja kod korisnika javnih sredstava. Obustava još nije sprovedena. 23. dec: Mario Reljanović zatražio je da Komisija hitno produži ugovore zaposlenima na određeno vreme i najavio njihov prijem za stalno, osim fiktivno i politički zaposlenih. 25. dec: Komisija je zasedala prvi put posle duže pauze i odobrila produženje svih ugovora u javnom sektoru koji ističu 31. decembra. 28. dec: Reljanović je tražio da se preispita svako zapošljavanje na neodređeno u javnom sektoru posle 25. oktobra, uz kontrolu diploma i proveru tužilaštva. 2. jan: Reljanović je najavio da će tokom 2027. biti preispitana sva partijska zapošljavanja, fiktivna radna mesta i način postavljanja rukovodilaca, uz proveru njihovog finansijskog poslovanja.",
    "naslov": "Obustava partijskog zapošljavanja i zapošljavanje u javnom sektoru samo putem javnih konkursa",
    "opis": "Studentska lista traži hitnu obustavu svih novih zapošljavanja u javnim preduzećima i ustanovama do nezavisne provere kadrovskog stanja i sistematizacije, a potom zapošljavanje isključivo kroz javne i transparentne konkurse na osnovu stručnosti; najavljuje i odgovornost rukovodilaca koji su sprovodili partijska zapošljavanja.",
    "status": "najavljeno",
