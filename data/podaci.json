@@ -1,7 +1,7 @@
 {
- "generisano": "2027-01-01T15:16+00:00",
+ "generisano": "2027-01-02T06:50+00:00",
  "stanje": {
-  "azurirano": "2027-01-01",
+  "azurirano": "2027-01-02",
   "izbori": "2026-10-25",
   "mandati": 140,
   "predsednicki": {
@@ -65,6 +65,16 @@
  },
  "vesti": [
   {
+   "datum": "2027-01-02",
+   "izvor": "Radar",
+   "kategorija": "korupcija",
+   "naslov": "Radar: zemljište Sajma za dve kule Beograda na vodi procenjeno na 7,8 miliona evra",
+   "red": 84,
+   "sazetak": "Ministarstvo građevinarstva izdalo je 3. novembra, devet dana posle izbora, lokacijske uslove za kule sa 422 stana. Država je zemljište procenila na 620 evra po kvadratu, a ekonomista Božo Drašković smatra da vredi oko 71 milion evra. Ugovor o kupoprodaji udela iz 2023. nije objavljen, a ministarstvo i Grad nisu odgovorili redakciji.",
+   "url": "https://radar.nova.rs/ekonomija/beograd-na-vodi-beogradski-sajam-bencik/",
+   "id": "v1415"
+  },
+  {
    "datum": "2027-01-01",
    "izvor": "Nova.rs / IN Medija",
    "kategorija": "hapsenje",
@@ -86,6 +96,16 @@
   },
   {
    "datum": "2027-01-01",
+   "izvor": "N1",
+   "kategorija": "institucije",
+   "naslov": "Srdanović: direktori izabrani na konkursima posle 9. septembra biće pozvani na javno slušanje",
+   "red": 76,
+   "sazetak": "Poslanik Studentske liste najavljuje da će biti pozvani i upravni odbori i pokrajinska vlada. Povod je 11 konkursa za direktore zdravstvenih ustanova u Vojvodini. Sindikat Doma zdravlja Novi Sad zamera kratak rok za prijave, oko osam dana, i uslov od pet godina rukovodećeg iskustva.",
+   "url": "https://n1info.rs/vesti/trka-za-direktorske-fotelje-u-vojvodjanskom-zdravstvu-sta-je-sporno-u-konkursima/",
+   "id": "v1416"
+  },
+  {
+   "datum": "2027-01-01",
    "izvor": "RTV / Danas",
    "kategorija": "institucije",
    "naslov": "Saičić u Bariču: pomoć države mogla bi da bude intenzivnija i efikasnija",
@@ -93,6 +113,26 @@
    "sazetak": "Izabrani predsednik razgovarao je sa meštanima i založio se da se brže obezbeđuje materijal za obnovu kuća. Istog dana prisustvovao je i sednici štaba za vanredne situacije opštine Obrenovac.",
    "url": "https://www.rtv.rs/sr_lat/politika/radomir-saicic-u-baricu-pomoc-drzave-mora-da-bude-intenzivnija-i-efikasnija_1771120.html",
    "id": "v1408"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "Nova.rs",
+   "kategorija": "institucije",
+   "naslov": "Tužiteljka Stojiljković Pomoriški: podelom Trećeg tužilaštva žele moj odlazak, moguće i kontrolu nad predmetima o EXPO",
+   "red": 72,
+   "sazetak": "Glavna tužiteljka Trećeg osnovnog javnog tužilaštva kaže da je to njena procena cilja takozvanih Mrdićevih zakona. Primena odredaba o podeli tužilaštva odložena je do 1. marta 2027. Traži i da se ispita trošenje budžetskog novca na rekonstrukciju zgrade u koju tužilaštvo nije useljeno.",
+   "url": "https://nova.rs/vesti/hronika/intervju-tuiteljka-ivana-stojiljkovi-pomoriki-o-mrdievim-zakonima-cilj-je-moje-uklanjanje-ne-iskljuujem-ni-pokuaj-preuzimanja-kontrole-nad-predmetima-o-expo/",
+   "id": "v1417"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Siniša Mali: na računu budžeta 31. decembra bilo 352,3 milijarde dinara",
+   "red": 68,
+   "sazetak": "Ministar finansija u tehničkom mandatu objavio je podatak na Instagramu i naveo da je to odgovor na tvrdnje da će novac biti potrošen pre primopredaje vlasti. Nezavisna potvrda iznosa u izvoru nije navedena.",
+   "url": "https://vreme.com/ekonomija/sinisa-mali-budzet-srbije-352-milijarde-dinara/",
+   "id": "v1418"
   },
   {
    "datum": "2027-01-01",
@@ -133,6 +173,16 @@
    "sazetak": "Par stotina građana okupilo se na poziv zborova kod Železničke stanice i održalo 16 minuta tišine, uz transparent „0 odgovornih”. Dodatni minut posvećen je žrtvama eksplozije u Bariču.",
    "url": "https://n1info.rs/vesti/u-novom-sadu-obelezeno-26-meseci-od-pada-nadstresnice/",
    "id": "v1412"
+  },
+  {
+   "datum": "2027-01-01",
+   "izvor": "Vreme",
+   "kategorija": "institucije",
+   "naslov": "Vlada u tehničkom mandatu produžila smanjenje akciza na gorivo do 17. januara",
+   "red": 52,
+   "sazetak": "Akcize na benzin i gasna ulja ostaju niže za 25 odsto. Odluka je doneta 29. decembra, a mera je trebalo da istekne 3. januara.",
+   "url": "https://vreme.com/ekonomija/vlada-produzila-smanjenje-akciza-na-gorivo-do-januara/",
+   "id": "v1419"
   },
   {
    "datum": "2026-12-31",
@@ -643,6 +693,16 @@
    "sazetak": "Pokret tvrdi da je Đorđe Stanković iz Narodnog pokreta Srbije učestvovao u povezivanju članova Studentskog parlamenta radi podrške Draganu Antiću, koji je 12 godina bio rektor. Reč je o navodima pokreta; u izvoru nema odgovora prozvanih.",
    "url": "https://studenti.org.rs/vesti/nis-rektor-interesi/",
    "id": "v1378"
+  },
+  {
+   "datum": "2026-12-30",
+   "izvor": "Insajder",
+   "kategorija": "institucije",
+   "naslov": "Direktor EPS-a: struje će biti i bez poskupljenja, tražimo i oko 15 milijardi dinara naknade štete",
+   "red": 63,
+   "sazetak": "Dušan Živković brani zahtev za poskupljenje od 21,8 odsto, o kojem odlučuje Agencija za energetiku. Naknadu traži zbog struje koju je EPS skuplje kupovao nego što ju je prodavao Elektrodistribuciji. Tvrdi da niko nije nalagao prebacivanje računa u Alta banku, gde je ostalo 196 miliona dinara.",
+   "url": "https://insajder.net/vesti/direktor-eps-a-za-insajder-o-zahtevu-za-najvece-poskupljenje-struje-alta-banci-uvoznicima-uglja-video",
+   "id": "v1420"
   },
   {
    "datum": "2026-12-30",
@@ -14221,6 +14281,20 @@
    "id": "h176"
   },
   {
+   "datum": "2027-01-02",
+   "iznos": "7,8 mil. € (državna procena); ≈ 71 mil. € (procena ekonomiste)",
+   "izvori": [
+    "https://radar.nova.rs/ekonomija/beograd-na-vodi-beogradski-sajam-bencik/"
+   ],
+   "naslov": "Radar: državno zemljište Sajma za kule Beograda na vodi procenjeno devet puta ispod tržišne vrednosti",
+   "opis": "Tri parcele od 12.627 kvadratnih metara, na kojima su planirane dve kule sa 422 stana, država je procenila na 7.828.740 evra i unela u kapital državne firme „Sava propertiz 2026”. Ekonomista Božo Drašković procenjuje da zemljište vredi oko 71 milion evra. Republička direkcija za imovinu potvrdila je Radaru da je procena rađena radi unošenja uloga po ugovoru o kupoprodaji udela od 16. marta 2023, koji nije objavljen. Lokacijske uslove izdalo je Ministarstvo građevinarstva 3. novembra, devet dana posle izbora, a građevinska dozvola u tekstu se ne pominje kao izdata. Prema APR-u od 24. decembra, firma je bez direktora. Reč je o nalazima redakcije i proceni ekonomiste; ministarstvo, Grad i „Sava propertiz” nisu odgovorili, a postupak tužilaštva nije pomenut.",
+   "osobe": "Beograd na vodi · Sava propertiz 2026 · Marina Matić · Božo Drašković · Republička direkcija za imovinu · Ministarstvo građevinarstva, saobraćaja i infrastrukture",
+   "red": 74,
+   "status": "navod",
+   "tip": "otkrice",
+   "id": "h180"
+  },
+  {
    "datum": "2026-12-31",
    "iznos": "≈ 12,3 mil. € (vrednost ugovora)",
    "izvori": [
@@ -17220,9 +17294,9 @@
    "id": "o14"
   },
   {
-   "azurirano": "2026-12-29",
+   "azurirano": "2027-01-02",
    "datum": "2026-11-05",
-   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet. 28. dec: poslanik Ilija Srdanović upozorio je da je u Vojvodini, pre izbora nove vlade, raspisano 11 konkursa za direktore i da se tako ozvaničava status dosadašnjih vršilaca dužnosti. 29. dec: Srdanović je najavio proveru svakog od tih konkursa i odluka upravnih odbora, a poslanici su na isti obrazac upozorili i u Nišu.",
+   "napomena": "Najavio kandidat Aleksandar N. Nešković u intervjuu za Vreme. 6. nov: kandidat Miroslav Andrić naveo je okončanje v.d. statusa direktora zdravstvenih ustanova kao prioritet. 28. dec: poslanik Ilija Srdanović upozorio je da je u Vojvodini, pre izbora nove vlade, raspisano 11 konkursa za direktore i da se tako ozvaničava status dosadašnjih vršilaca dužnosti. 29. dec: Srdanović je najavio proveru svakog od tih konkursa i odluka upravnih odbora, a poslanici su na isti obrazac upozorili i u Nišu. 1. jan: Srdanović je najavio da će svaki direktor izabran na konkursima raspisanim posle 9. septembra biti pozvan na javno slušanje u Skupštini.",
    "naslov": "Reorganizacija uprava zdravstvenih ustanova i regularni konkursi",
    "opis": "Po formiranju vlade reorganizacija upravljačkog kadra u zdravstvenim ustanovama, u skladu sa zakonom, i raspisivanje konkursa za direktore.",
    "status": "najavljeno",
